@@ -7403,11 +7403,12 @@ JD: ${job.jd.slice(0, 2000)}`;
       const base = `https://api.adzuna.com/v1/api/jobs/${country}/search`;
       const params = `?app_id=${adzunaAppId}&app_key=${adzunaAppKey}&results_per_page=50&what=${what}${where}&content-type=application/json`;
       try {
-        const [r1, r2] = await Promise.all([
+        const [r1, r2, r3] = await Promise.all([
           fetch(`${base}/1${params}`).then(r => r.ok ? r.json() : { results: [] }).catch(() => ({ results: [] })),
-          fetch(`${base}/2${params}`).then(r => r.ok ? r.json() : { results: [] }).catch(() => ({ results: [] }))
+          fetch(`${base}/2${params}`).then(r => r.ok ? r.json() : { results: [] }).catch(() => ({ results: [] })),
+          fetch(`${base}/3${params}`).then(r => r.ok ? r.json() : { results: [] }).catch(() => ({ results: [] }))
         ]);
-        return [...(r1.results || []), ...(r2.results || [])].map(j => ({
+        return [...(r1.results || []), ...(r2.results || []), ...(r3.results || [])].map(j => ({
           job_id: `adzuna_${j.id}`,
           job_title: j.title || '',
           employer_name: j.company?.display_name || '',
@@ -7447,7 +7448,7 @@ JD: ${job.jd.slice(0, 2000)}`;
 
       try {
         const query = loc ? `${q} in ${loc}` : q;
-        const url = `https://jsearch.p.rapidapi.com/search?query=${encodeURIComponent(query)}&num_pages=3&date_posted=all`;
+        const url = `https://jsearch.p.rapidapi.com/search?query=${encodeURIComponent(query)}&num_pages=5&date_posted=all`;
         const [res, adzunaJobs] = await Promise.all([
           fetch(url, { headers: { 'x-rapidapi-host': 'jsearch.p.rapidapi.com', 'x-rapidapi-key': jdApiKey } }),
           fetchAdzuna(q, loc)
