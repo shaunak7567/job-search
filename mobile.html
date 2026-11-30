@@ -4719,6 +4719,8 @@
 
     function initJobSearch() {
       mApiKey = localStorage.getItem('jd-api-key') || '';
+      adzunaAppId = localStorage.getItem('adzuna-app-id') || '';
+      adzunaAppKey = localStorage.getItem('adzuna-app-key') || '';
       S.savedSearches = S.savedSearches || [];
       document.getElementById('jd-api-setup').style.display = mApiKey ? 'none' : 'block';
       renderMSaved();
@@ -4741,6 +4743,30 @@
     function showMCachedBanner(ts) { const ex = document.getElementById('m-cached-banner'); if (ex) ex.remove(); const b = document.createElement('div'); b.id = 'm-cached-banner'; b.className = 'm-cached-banner'; b.innerHTML = `<span>📦 Cached · ${timeAgo(new Date(ts).toISOString())}</span><button class="m-cached-clear" onclick="mClearCache()">Refresh</button>`; document.getElementById('m-jd-results').insertAdjacentElement('beforebegin', b); }
 
     function mSaveApiKey() { const k = document.getElementById('m-api-key').value.trim(); if (!k) return; mApiKey = k; localStorage.setItem('jd-api-key', k); document.getElementById('jd-api-setup').style.display = 'none'; toast('Key saved ✓'); }
+    async function fetchAdzunaM(q, loc) {
+      if (!adzunaAppId || !adzunaAppKey) return [];
+      const country = (() => { const l = (loc||'').toLowerCase(); if (/canada|toronto|vancouver|montreal|calgary/.test(l)) return 'ca'; if (/uk|london|england/.test(l)) return 'gb'; if (/australia|sydney|melbourne/.test(l)) return 'au'; return 'us'; })();
+      const what = encodeURIComponent(q);
+      const where = loc ? `&where=${encodeURIComponent(loc)}` : '';
+      const base = `https://api.adzuna.com/v1/api/jobs/${country}/search`;
+      const params = `?app_id=${adzunaAppId}&app_key=${adzunaAppKey}&results_per_page=50&what=${what}${where}&content-type=application/json`;
+      try {
+        const [r1, r2] = await Promise.all([
+          fetch(`${base}/1${params}`).then(r => r.ok ? r.json() : {results:[]}).catch(()=>({results:[]})),
+          fetch(`${base}/2${params}`).then(r => r.ok ? r.json() : {results:[]}).catch(()=>({results:[]}))
+        ]);
+        return [...(r1.results||[]),...(r2.results||[])].map(j => ({
+          job_id: `adzuna_${j.id}`, job_title: j.title||'', employer_name: j.company?.display_name||'',
+          job_city: j.location?.area?.[2]||j.location?.display_name||'', job_country: country.toUpperCase(),
+          job_description: j.description||'', job_apply_link: j.redirect_url||'', job_url: j.redirect_url||'',
+          job_posted_at_datetime_utc: j.created||'',
+          job_posted_at_timestamp: j.created ? Math.floor(new Date(j.created).getTime()/1000) : 0,
+          job_is_remote: (j.title||'').toLowerCase().includes('remote')||(j.location?.display_name||'').toLowerCase().includes('remote'),
+          source: 'adzuna'
+        }));
+      } catch(e) { return []; }
+    }
+
     async function mSearch() {
       if (!mApiKey) { document.getElementById('jd-api-setup').style.display = 'block'; return; }
       const q = document.getElementById('m-jq').value.trim(), loc = document.getElementById('m-jloc').value.trim();
@@ -4754,10 +4780,18 @@
       document.getElementById('m-filters').style.display = 'none';
       try {
         const query = loc ? `${q} in ${loc}` : q;
-        const res = await fetch(`https://jsearch.p.rapidapi.com/search?query=${encodeURIComponent(query)}&num_pages=2&date_posted=all`, { headers: { 'x-rapidapi-host': 'jsearch.p.rapidapi.com', 'x-rapidapi-key': mApiKey } });
+        const [res, adzunaJobs] = await Promise.all([
+          fetch(`https://jsearch.p.rapidapi.com/search?query=${encodeURIComponent(query)}&num_pages=2&date_posted=all`, { headers: { 'x-rapidapi-host': 'jsearch.p.rapidapi.com', 'x-rapidapi-key': mApiKey } }),
+          fetchAdzunaM(q, loc)
+        ]);
         if (!res.ok) throw new Error('API error ' + res.status);
         const data = await res.json();
-        mJdResults = data.data || [];
+        const jsearchJobs = data.data || [];
+        const seen = new Set();
+        mJdResults = [...jsearchJobs, ...adzunaJobs].filter(j => {
+          const key = `${(j.employer_name||'').toLowerCase()}|${(j.job_title||'').toLowerCase()}`;
+          if (seen.has(key)) return false; seen.add(key); return true;
+        });
         mJdFilters = { all: true, easy: false, remote: false, new: false }; mSyncFilterUI();
         renderMResults();
         document.getElementById('m-filters').style.display = 'flex';
