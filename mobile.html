@@ -4751,11 +4751,12 @@
       const base = `https://api.adzuna.com/v1/api/jobs/${country}/search`;
       const params = `?app_id=${adzunaAppId}&app_key=${adzunaAppKey}&results_per_page=50&what=${what}${where}&content-type=application/json`;
       try {
-        const [r1, r2] = await Promise.all([
+        const [r1, r2, r3] = await Promise.all([
           fetch(`${base}/1${params}`).then(r => r.ok ? r.json() : {results:[]}).catch(()=>({results:[]})),
-          fetch(`${base}/2${params}`).then(r => r.ok ? r.json() : {results:[]}).catch(()=>({results:[]}))
+          fetch(`${base}/2${params}`).then(r => r.ok ? r.json() : {results:[]}).catch(()=>({results:[]})),
+          fetch(`${base}/3${params}`).then(r => r.ok ? r.json() : {results:[]}).catch(()=>({results:[]}))
         ]);
-        return [...(r1.results||[]),...(r2.results||[])].map(j => ({
+        return [...(r1.results||[]),...(r2.results||[]),...(r3.results||[])].map(j => ({
           job_id: `adzuna_${j.id}`, job_title: j.title||'', employer_name: j.company?.display_name||'',
           job_city: j.location?.area?.[2]||j.location?.display_name||'', job_country: country.toUpperCase(),
           job_description: j.description||'', job_apply_link: j.redirect_url||'', job_url: j.redirect_url||'',
@@ -4781,7 +4782,7 @@
       try {
         const query = loc ? `${q} in ${loc}` : q;
         const [res, adzunaJobs] = await Promise.all([
-          fetch(`https://jsearch.p.rapidapi.com/search?query=${encodeURIComponent(query)}&num_pages=2&date_posted=all`, { headers: { 'x-rapidapi-host': 'jsearch.p.rapidapi.com', 'x-rapidapi-key': mApiKey } }),
+          fetch(`https://jsearch.p.rapidapi.com/search?query=${encodeURIComponent(query)}&num_pages=3&date_posted=all`, { headers: { 'x-rapidapi-host': 'jsearch.p.rapidapi.com', 'x-rapidapi-key': mApiKey } }),
           fetchAdzunaM(q, loc)
         ]);
         if (!res.ok) throw new Error('API error ' + res.status);
