@@ -5536,6 +5536,21 @@
             </div>
           </div>
 
+          <!-- ADZUNA SETUP -->
+          <div class="jd-setup" id="adzuna-setup-box" style="margin-top:10px">
+            <div class="jd-setup-title">🔍 Adzuna — Optional (Broader Coverage)</div>
+            <div class="jd-setup-sub">
+              Adds jobs from Workday, Greenhouse, Lever &amp; more. Free — 1,000 searches/month.<br>
+              1. Sign up at <a href="https://developer.adzuna.com" target="_blank"
+                class="api-link">developer.adzuna.com</a> → Create App &nbsp;·&nbsp; 2. Paste App ID + App Key below.
+            </div>
+            <div class="jd-setup-row" style="gap:8px;flex-wrap:wrap">
+              <input class="api-input" id="adzuna-app-id" type="text" placeholder="App ID" style="max-width:160px">
+              <input class="api-input" id="adzuna-app-key" type="password" placeholder="App Key">
+              <button class="api-save-btn" onclick="saveAdzunaKeys()">Save</button>
+            </div>
+          </div>
+
           <!-- CONTACT FINDER SETUP -->
           <div class="cf-setup" id="cf-setup-box">
             <div class="cf-setup-title">🔗 Contact Finder — API Key</div>
@@ -7270,10 +7285,14 @@ JD: ${job.jd.slice(0, 2000)}`;
     let jdResults = [];
     let jdFilters = { easy: false, remote: false, new: false, all: true };
     let jdApiKey = '';
+    let adzunaAppId = '', adzunaAppKey = '';
     let jdMatchCache = {}; // jobId -> match result
 
     function initDiscovery() {
       jdApiKey = localStorage.getItem('jd-api-key') || '';
+      adzunaAppId = localStorage.getItem('adzuna-app-id') || '';
+      adzunaAppKey = localStorage.getItem('adzuna-app-key') || '';
+      if (adzunaAppId && adzunaAppKey) document.getElementById('adzuna-setup-box').style.display = 'none';
       S.savedSearches = S.savedSearches || [];
       if (jdApiKey) document.getElementById('jd-setup-box').style.display = 'none';
       renderSavedSearches();
@@ -7357,6 +7376,54 @@ JD: ${job.jd.slice(0, 2000)}`;
       toast('API key saved ✓');
     }
 
+    function saveAdzunaKeys() {
+      const id = document.getElementById('adzuna-app-id').value.trim();
+      const key = document.getElementById('adzuna-app-key').value.trim();
+      if (!id || !key) { toast('Enter both App ID and App Key'); return; }
+      adzunaAppId = id; adzunaAppKey = key;
+      localStorage.setItem('adzuna-app-id', id);
+      localStorage.setItem('adzuna-app-key', key);
+      document.getElementById('adzuna-setup-box').style.display = 'none';
+      toast('Adzuna keys saved ✓');
+    }
+
+    function getAdzunaCountry(loc) {
+      const l = (loc || '').toLowerCase();
+      if (/canada|toronto|vancouver|montreal|calgary|ottawa|edmonton|winnipeg/.test(l)) return 'ca';
+      if (/uk|united kingdom|london|manchester|birmingham|glasgow|england/.test(l)) return 'gb';
+      if (/australia|sydney|melbourne|brisbane|perth/.test(l)) return 'au';
+      return 'us';
+    }
+
+    async function fetchAdzuna(q, loc) {
+      if (!adzunaAppId || !adzunaAppKey) return [];
+      const country = getAdzunaCountry(loc);
+      const what = encodeURIComponent(q);
+      const where = loc ? `&where=${encodeURIComponent(loc)}` : '';
+      const base = `https://api.adzuna.com/v1/api/jobs/${country}/search`;
+      const params = `?app_id=${adzunaAppId}&app_key=${adzunaAppKey}&results_per_page=50&what=${what}${where}&content-type=application/json`;
+      try {
+        const [r1, r2] = await Promise.all([
+          fetch(`${base}/1${params}`).then(r => r.ok ? r.json() : { results: [] }).catch(() => ({ results: [] })),
+          fetch(`${base}/2${params}`).then(r => r.ok ? r.json() : { results: [] }).catch(() => ({ results: [] }))
+        ]);
+        return [...(r1.results || []), ...(r2.results || [])].map(j => ({
+          job_id: `adzuna_${j.id}`,
+          job_title: j.title || '',
+          employer_name: j.company?.display_name || '',
+          job_city: j.location?.area?.[2] || j.location?.display_name || '',
+          job_country: country.toUpperCase(),
+          job_description: j.description || '',
+          job_apply_link: j.redirect_url || '',
+          job_url: j.redirect_url || '',
+          job_posted_at_datetime_utc: j.created || '',
+          job_posted_at_timestamp: j.created ? Math.floor(new Date(j.created).getTime() / 1000) : 0,
+          job_is_remote: (j.title || '').toLowerCase().includes('remote') || (j.location?.display_name || '').toLowerCase().includes('remote'),
+          source: 'adzuna'
+        }));
+      } catch (e) { console.warn('Adzuna error:', e); return []; }
+    }
+
     async function searchJobs() {
       if (!jdApiKey) { document.getElementById('jd-setup-box').style.display = 'block'; toast('Add your API key first'); return; }
       const q = document.getElementById('jd-q').value.trim();
@@ -7374,19 +7441,26 @@ JD: ${job.jd.slice(0, 2000)}`;
         document.getElementById('jd-btn').disabled = true;
         document.getElementById('jd-btn').textContent = 'Searching…';
       }
-      document.getElementById('jd-results').innerHTML = `<div class="jd-loading"><div class="jd-spinner"></div>Pulling live jobs from 100+ boards…</div>`;
+      document.getElementById('jd-results').innerHTML = `<div class="jd-loading"><div class="jd-spinner"></div>Pulling live jobs from JSearch + Adzuna…</div>`;
       document.getElementById('jd-filters').style.display = 'none';
       document.getElementById('jd-results-meta').style.display = 'none';
 
       try {
         const query = loc ? `${q} in ${loc}` : q;
         const url = `https://jsearch.p.rapidapi.com/search?query=${encodeURIComponent(query)}&num_pages=3&date_posted=all`;
-        const res = await fetch(url, {
-          headers: { 'x-rapidapi-host': 'jsearch.p.rapidapi.com', 'x-rapidapi-key': jdApiKey }
-        });
+        const [res, adzunaJobs] = await Promise.all([
+          fetch(url, { headers: { 'x-rapidapi-host': 'jsearch.p.rapidapi.com', 'x-rapidapi-key': jdApiKey } }),
+          fetchAdzuna(q, loc)
+        ]);
         if (!res.ok) throw new Error(`API error ${res.status}`);
         const data = await res.json();
-        jdResults = data.data || [];
+        const jsearchJobs = data.data || [];
+        // Merge and deduplicate by employer+title
+        const seen = new Set();
+        jdResults = [...jsearchJobs, ...adzunaJobs].filter(j => {
+          const key = `${(j.employer_name || '').toLowerCase()}|${(j.job_title || '').toLowerCase()}`;
+          if (seen.has(key)) return false; seen.add(key); return true;
+        });
         if (silent) {
           document.getElementById('jd-q').value = q;
           document.getElementById('jd-loc').value = loc || '';
