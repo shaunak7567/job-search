@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -493,20 +493,248 @@
 
 
     /* ── RSAC 2026 EXHIBITORS ── */
-    .rx-bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:16px; }
-    .rx-bar input[type=text], .rx-bar select {
-      background:var(--surface2); border:1px solid var(--border); color:inherit; border-radius:6px;
-      padding:8px 10px; font-size:13px; font-family:inherit; }
-    .rx-bar input[type=text] { flex:1; min-width:220px; }
-    .rx-chk { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--text-muted); cursor:pointer; user-select:none; }
-    .rx-count { font-family:'DM Mono',monospace; font-size:11px; color:var(--text-muted); margin-bottom:8px; }
-    .rx-star { background:none; border:none; cursor:pointer; font-size:16px; color:var(--text-muted); padding:0 4px; }
-    .rx-star.on { color:var(--accent); }
-    .rx-ft { display:inline-block; margin-left:6px; font-size:10px; font-family:'DM Mono',monospace; padding:1px 6px;
-      border-radius:10px; background:rgba(71,255,179,0.12); color:#47ffb3; }
-    .rx-lnk { color:var(--text-muted); font-size:12px; text-decoration:none; margin-right:10px; white-space:nowrap; }
-    .rx-lnk:hover { color:var(--accent); }
-    .rx-wrap { background:var(--surface); border:1px solid var(--border); border-radius:8px; overflow:hidden; }
+    .rx-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .rx-bar input[type=text],
+    .rx-bar select {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: inherit;
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 13px;
+      font-family: inherit;
+    }
+
+    .rx-bar input[type=text] {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .rx-chk {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .rx-count {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .rx-star {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      color: var(--text-muted);
+      padding: 0 4px;
+    }
+
+    .rx-star.on {
+      color: var(--accent);
+    }
+
+    .rx-ft {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 10px;
+      font-family: 'DM Mono', monospace;
+      padding: 1px 6px;
+      border-radius: 10px;
+      background: rgba(71, 255, 179, 0.12);
+      color: #47ffb3;
+    }
+
+    .rx-lnk {
+      color: var(--text-muted);
+      font-size: 12px;
+      text-decoration: none;
+      margin-right: 10px;
+      white-space: nowrap;
+    }
+
+    .rx-lnk:hover {
+      color: var(--accent);
+    }
+
+    .rx-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .rx-scan {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .rx-scan-title {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #47b3ff;
+      margin-bottom: 10px;
+    }
+
+    .rx-scan-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .rx-scan-row input {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: inherit;
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 13px;
+      font-family: inherit;
+    }
+
+    .rx-btn {
+      background: #47b3ff;
+      color: #000;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .rx-btn.ghost {
+      background: var(--surface2);
+      color: inherit;
+      border: 1px solid var(--border);
+      font-weight: 500;
+    }
+
+    .rx-btn:disabled {
+      opacity: .5;
+      cursor: default;
+    }
+
+    .rx-note {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-family: 'DM Mono', monospace;
+      margin-top: 8px;
+    }
+
+    .rx-roles {
+      background: rgba(71, 179, 255, 0.14);
+      color: #47b3ff;
+      border: 1px solid rgba(71, 179, 255, 0.35);
+      border-radius: 12px;
+      padding: 3px 10px;
+      font-size: 11px;
+      font-family: 'DM Mono', monospace;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .rx-mini {
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      border-radius: 12px;
+      padding: 3px 9px;
+      font-size: 11px;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+
+    .rx-mini:hover {
+      color: #47b3ff;
+      border-color: #47b3ff;
+    }
+
+    .rx-none {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-family: 'DM Mono', monospace;
+      margin-right: 6px;
+    }
+
+    .ltable tr.rx-has td:first-child {
+      box-shadow: inset 3px 0 0 #47b3ff;
+    }
+
+    .ltable tr.rx-sub td {
+      background: var(--bg);
+      padding: 4px 12px 12px;
+    }
+
+    .ltable tr.rx-sub:hover td {
+      background: var(--bg);
+    }
+
+    .rx-job {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .rx-job:last-child {
+      border-bottom: none;
+    }
+
+    .rx-job-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .rx-job a.rx-jt {
+      color: inherit;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .rx-job a.rx-jt:hover {
+      color: #47b3ff;
+    }
+
+    .rx-job-meta {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-family: 'DM Mono', monospace;
+      margin-top: 2px;
+    }
+
+    .jd-card.rsac-hit {
+      border-color: rgba(71, 179, 255, 0.55);
+      box-shadow: inset 3px 0 0 #47b3ff;
+    }
+
+    .jd-tag.rsac {
+      background: rgba(71, 179, 255, 0.14);
+      color: #47b3ff;
+    }
 
     .view {
       display: none;
@@ -5616,6 +5844,7 @@
             <button class="filter-chip easy on" id="f-easy" onclick="toggleFilter('easy')">⚡ Easy Apply Only</button>
             <button class="filter-chip on" id="f-remote" onclick="toggleFilter('remote')">🌐 Remote</button>
             <button class="filter-chip on" id="f-new" onclick="toggleFilter('new')">🟢 Posted This Week</button>
+            <button class="filter-chip" id="f-rsac" onclick="toggleFilter('rsac')">🛡 RSAC Exhibitors</button>
             <button class="filter-chip on" id="f-all" onclick="toggleFilter('all')">All Results</button>
           </div>
 
@@ -5630,9 +5859,11 @@
         <div class="view" id="view-rsac">
           <div class="view-header">
             <div class="view-title" style="color:#47b3ff">🛡 RSAC 2026 EXHIBITORS</div>
-            <div class="view-sub">RSAC 2026 Conference · Moscone Center, SF · Expo Mar 23–26, 2026. Star the companies you
+            <div class="view-sub">RSAC 2026 Conference · Moscone Center, SF · Expo Mar 23–26, 2026. Star the companies
+              you
               want to target; stars are saved in this browser. <a class="api-link" target="_blank"
-                href="https://path.rsaconference.com/flow/rsac/us26/exhibitors/page/exhibitors">Official catalog ↗</a></div>
+                href="https://path.rsaconference.com/flow/rsac/us26/exhibitors/page/exhibitors">Official catalog ↗</a>
+            </div>
           </div>
           <div class="rx-bar">
             <input type="text" id="rx-q" placeholder="Search exhibitors..." oninput="renderRsac()">
@@ -5646,6 +5877,23 @@
             </select>
             <label class="rx-chk"><input type="checkbox" id="rx-ft" onchange="renderRsac()">First-time only</label>
             <label class="rx-chk"><input type="checkbox" id="rx-star" onchange="renderRsac()">★ Targets only</label>
+            <label class="rx-chk"><input type="checkbox" id="rx-has" onchange="renderRsac()">Has open roles</label>
+          </div>
+          <div class="rx-scan">
+            <div class="rx-scan-title">Find open roles at these companies</div>
+            <div class="rx-scan-row">
+              <input type="text" id="rx-role" placeholder="Role keywords (e.g. Principal Engineer)"
+                style="flex:1;min-width:220px" onchange="rsacSavePrefs()">
+              <input type="text" id="rx-loc" placeholder="Location (e.g. Bay Area, Remote)" style="width:220px"
+                onchange="rsacSavePrefs()">
+              <button class="rx-btn" id="rx-scan-star" onclick="rsacScan('star')">Scan starred</button>
+              <button class="rx-btn ghost" id="rx-scan-vis" onclick="rsacScan('visible')">Scan visible list</button>
+              <button class="rx-btn ghost" id="rx-scan-stop" onclick="rsacStop=true" style="display:none">Stop</button>
+            </div>
+            <div class="rx-note" id="rx-scan-status">Uses your JSearch / Adzuna keys from 🔍 Find Jobs. Each company = 1
+              JSearch
+              call (free tier ≈ 200/month), so scans are capped at 25 companies and skip ones checked in the last 24h.
+            </div>
           </div>
           <div class="rx-count" id="rx-count"></div>
           <div class="rx-wrap" id="rx-list"></div>
@@ -7533,16 +7781,17 @@ JD: ${job.jd.slice(0, 2000)}`;
 
     function toggleFilter(f) {
       if (f === 'all') { jdFilters = { easy: false, remote: false, new: false, all: true }; }
-      else { jdFilters.all = false; jdFilters[f] = !jdFilters[f]; if (!jdFilters.easy && !jdFilters.remote && !jdFilters.new) jdFilters.all = true; }
+      else { jdFilters.all = false; jdFilters[f] = !jdFilters[f]; if (!jdFilters.easy && !jdFilters.remote && !jdFilters.new && !jdFilters.rsac) jdFilters.all = true; }
       syncFilterUI(); renderJDResults();
     }
-    function syncFilterUI() { ['easy', 'remote', 'new', 'all'].forEach(f => { document.getElementById('f-' + f)?.classList.toggle('on', !!jdFilters[f]); }); }
+    function syncFilterUI() { ['easy', 'remote', 'new', 'rsac', 'all'].forEach(f => { document.getElementById('f-' + f)?.classList.toggle('on', !!jdFilters[f]); }); }
     function getFilteredResults() {
       if (jdFilters.all) return jdResults;
       return jdResults.filter(j => {
         if (jdFilters.easy && !isEasyApply(j)) return false;
         if (jdFilters.remote && !isRemote(j)) return false;
         if (jdFilters.new && !isNew(j)) return false;
+        if (jdFilters.rsac && !(typeof rsacHit === 'function' && rsacHit(j))) return false;
         return true;
       });
     }
@@ -7653,7 +7902,8 @@ Respond ONLY with valid JSON, no markdown:
 
     function renderJDResults() {
       const filtered = getFilteredResults();
-      document.getElementById('jd-count').textContent = `${filtered.length} jobs found`;
+      const rsacN = typeof rsacHit === 'function' ? jdResults.filter(x => rsacHit(x)).length : 0;
+      document.getElementById('jd-count').textContent = `${filtered.length} jobs found` + (rsacN ? ` · ${rsacN} at RSAC 2026 exhibitors` : '');
       if (!filtered.length) {
         document.getElementById('jd-results').innerHTML = `<div class="jd-empty"><div class="jd-empty-i">🔍</div>No jobs match these filters.<br>Try removing some filters.</div>`;
         return;
@@ -7676,13 +7926,14 @@ Respond ONLY with valid JSON, no markdown:
         } else {
           matchHTML = `<div id="match-${jid}"><div class="match-scoring"><div class="match-spinner"></div>Scoring match…</div></div>`;
         }
-        return `<div class="jd-card">
+        return `<div class="jd-card${typeof rsacHit === 'function' && rsacHit(j) ? ' rsac-hit' : ''}">
       ${applied ? '<div class="already-badge">✓ In Pipeline</div>' : ''}
       <div class="jd-card-top"><div class="jd-card-left">
         <div class="jd-card-co">${j.employer_name || 'Unknown Company'}</div>
         <div class="jd-card-title">${j.job_title || 'Role'}</div>
         <div class="jd-card-tags">
           ${easy ? '<span class="jd-tag easy-apply">⚡ Easy Apply</span>' : ''}
+          ${typeof rsacHit === 'function' && rsacHit(j) ? '<span class="jd-tag rsac">🛡 RSAC 2026 exhibitor</span>' : ''}
           ${remote ? '<span class="jd-tag remote">🌐 Remote</span>' : ''}
           ${fresh ? '<span class="jd-tag new">🟢 This Week</span>' : ''}
           ${j.job_city ? `<span class="jd-tag">${j.job_city}${j.job_country ? ', ' + j.job_country : ''}</span>` : ''}
@@ -8422,14 +8673,44 @@ Current context: ${chatContext ? `User is looking at ${chatContext}` : 'No speci
   </div>
   <script>
     // ── RSAC 2026 EXHIBITORS ──────────────────────────────────────
-    const RSAC_EX = [["12Port Inc","Early Stage Expo",0],["1Password","Exhibitor",0],["A-LIGN","Bronze Sponsor",0],["A2SECURE I RISKBLADE","International Pavilion - Spain",0],["AAEON","Exhibitor",0],["Absolute Security","Exhibitor",0],["AbuseIPDB","Early Stage Expo",0],["Acalvio Technologies","Exhibitor",0],["Accedere","Exhibitor",0],["AccuKnox","Exhibitor",1],["Act Security","Early Stage Expo",0],["Action1","Exhibitor",0],["ActiveState","Exhibitor",1],["AD Consulting SPA","International Pavilion - Italian Trade Agency",0],["Adaptiva","Exhibitor",0],["Adaptive Security","Exhibitor",1],["Aembit","Exhibitor",0],["AEWIN TECH INC.","Exhibitor",0],["Agile Momentum","International Pavilion - Singapore",0],["AhnLab","Bronze Sponsor",0],["AIBound","Early Stage Expo",0],["AIC","Exhibitor",0],["Aikido Security","Exhibitor",0],["AIONCLOUD","Exhibitor",0],["Airia","Exhibitor",1],["AirMDR","Exhibitor",1],["AiStrike","Exhibitor",0],["AIVESP","International Pavilion - Italian Trade Agency",0],["Akamai","Gold Sponsor",0],["Akto","Exhibitor",0],["AlgoSec","Exhibitor",0],["Alice","Exhibitor",1],["AlixPartners","Exhibitor",0],["alphaMountain.ai","Exhibitor",1],["Amazon Web Services","Exhibitor",0],["American Portwell Technology, Inc.","Exhibitor",0],["Anomali","Exhibitor",0],["Anvilogic","Exhibitor",0],["AnyInsight.ai","Early Stage Expo",0],["Apiiro","Exhibitor",0],["Apono","Exhibitor",1],["Appdome","Exhibitor",0],["AppGate","Exhibitor",0],["Applivery","International Pavilion - Spain",0],["AppOmni","Bronze Sponsor",0],["AppSentinels Inc","Next Stage",0],["AppViewX","Bronze Sponsor",0],["Apricorn","Exhibitor",0],["AQtive Guard by SandboxAQ","Exhibitor",0],["Aqua Security","Exhibitor",0],["Arcanna AI","Exhibitor",1],["Arch0","Early Stage Expo",0],["Archer","Exhibitor",0],["ARCON TechSolutions","Exhibitor",0],["Arctic Wolf Den","Sponsored Experience",0],["Arctic Wolf Networks","Exhibitor",0],["AREXDATA","International Pavilion - Spain",0],["Armis","Platinum Sponsor",0],["Astrix Security","Exhibitor",0],["AT&T Business","Gold Sponsor",0],["Attack of the AI Sprawl | Experience the Film with Reco","Sponsored Experience",0],["Aurascape","Exhibitor",0],["Aurva","Early Stage Expo",0],["AuthLite","Exhibitor",0],["Avertro","Next Stage",0],["AWARE7 GmbH","International Pavilion - Germany",0],["Axiomtek","Exhibitor",0],["AxisNow","International Pavilion - Singapore",0],["Axoflow","Exhibitor",0],["Axonius","Platinum Sponsor",0],["Axur","Exhibitor",0],["Backline","Early Stage Expo",0],["Backslash Security","Next Stage",0],["Barndoor AI","Early Stage Expo",0],["BASE4 Security","International Pavilion - Spain",0],["Beacon Security","Exhibitor",1],["BeyGoo","International Pavilion - Spain",0],["BeyondTrust","Exhibitor",0],["BigID","Bronze Sponsor",0],["Bindplane","Exhibitor",1],["bitCorp","International Pavilion - Italian Trade Agency",0],["Bitdefender","Silver Sponsor",0],["Bitwarden","Exhibitor",0],["Black Duck","Silver Sponsor",0],["Blast","Exhibitor",1],["BlinkOps","Silver Sponsor",0],["Blumira","Exhibitor",0],["Booz Allen","Exhibitor",0],["BotCity","Exhibitor",1],["BrainStorm Inc.","Exhibitor",1],["BrandShield","Exhibitor",0],["BreachLock","Exhibitor",0],["Bright Security","Exhibitor",0],["Brinqa","Exhibitor",0],["Broadcom","Gold Sponsor",0],["BSI Group","Exhibitor",0],["Build Your Own Agent with Databricks","Sponsored Experience",0],["Bureau Veritas","Exhibitor",0],["Capital One Software","Bronze Sponsor",0],["Capital One Software Coffee Barcade","Sponsored Experience",0],["Casco","Exhibitor",0],["Cefiros","International Pavilion - Spain",0],["Cegeka","International Pavilion - Flanders Investment & Trade",0],["Center for Internet Security","Exhibitor",0],["Chainguard","Exhibitor",0],["Chainloop","Early Stage Expo",0],["CHANGING Information Technology Inc.","International Pavilion - Taiwan",0],["Check Point Software","Platinum Sponsor",0],["Checkmarx","Exhibitor",0],["CHT Security","International Pavilion - Taiwan",0],["Cisco","Diamond Sponsor",0],["CLEAR","Sponsored Experience",0],["Clearly AI","Early Stage Expo",0],["Cline","Early Stage Expo",0],["Cloud Security Alliance","Exhibitor",0],["Cloudflare","Platinum Sponsor",0],["CloudSEK Research Pte. Ltd.","Exhibitor",0],["Cobalt","Exhibitor",0],["Cogent Security","Early Stage Expo",0],["Cognyte","Exhibitor",0],["Cohesity","Silver Sponsor",0],["ColorTokens","Bronze Sponsor",0],["Command the Corner. Claim the Robot.","Sponsored Experience",0],["Commvault","Gold Sponsor",0],["Conceal","Exhibitor",1],["Concentric AI","Exhibitor",0],["Confidencial","Exhibitor",0],["Corelight","Silver Sponsor",0],["Cotool","Early Stage Expo",0],["Cracken","Exhibitor",1],["Cribl","Silver Sponsor",0],["Criminal IP","Exhibitor",0],["Crogl","Exhibitor",1],["Crosshub","International Pavilion - Korea",0],["CrowdStrike","Diamond Sponsor",0],["cside","Exhibitor",0],["Cy4Data Labs","Exhibitor",0],["Cyata","Early Stage Expo",0],["Cyber Sierra","International Pavilion - Singapore",0],["CYBERANI","International Pavilion - Saudi Arabia",0],["CyberArk","Silver Sponsor",0],["Cyberhaven","Exhibitor",0],["CyberSG TIG Collaboration Centre and SGTech (Singapore Pavilion)","International Pavilion - Singapore",0],["Cyble","Exhibitor",0],["Cycode","Exhibitor",0],["CyCraft Technology","International Pavilion - Taiwan",0],["Cyderes","Exhibitor",0],["CYE","Exhibitor",0],["Cyemptive","International Pavilion - Netherlands",0],["Cyera","Exhibitor",0],["CYJAX","Exhibitor",1],["Cyware","Exhibitor",0],["d-Matrix","Exhibitor",0],["D3 Security","Exhibitor",0],["Darktrace","Bronze Sponsor",0],["Databahn","Exhibitor",0],["Databricks","Exhibitor",1],["Datadog","Bronze Sponsor",0],["DataKrypto","Early Stage Expo",0],["DATAPATROL","Exhibitor",1],["DataStealth","Exhibitor",0],["DataSunrise Data and AI Security","Exhibitor",0],["Dawnguard","International Pavilion - Netherlands",0],["DeepKeep","Exhibitor",0],["DeleteMe","Exhibitor",0],["Delinea","Silver Sponsor",0],["Descope, Inc.","Exhibitor",1],["Detectify","Exhibitor",0],["Deutsche Telekom","Exhibitor",0],["Devel Group","Exhibitor",1],["digiDations","International Pavilion - Singapore",0],["DNSFilter","Exhibitor",0],["Doppel","Exhibitor",0],["DoveRunner","Exhibitor",0],["Dragos","Exhibitor",0],["Drata","Exhibitor",0],["Dropzone AI","Exhibitor",0],["DuploCloud","Exhibitor",0],["Dynamo Ai","Exhibitor",1],["DYNANIC","Early Stage Expo",0],["EasyDMARC","Exhibitor",0],["Echo","Exhibitor",1],["Eclypsium","Exhibitor",0],["Edgewatch","International Pavilion - Spain",0],["Elastic","Gold Sponsor",0],["Embed Security","Early Stage Expo",0],["Endace","Exhibitor",0],["Endor Labs","Exhibitor",0],["Enea","Exhibitor",0],["enQase","Exhibitor",1],["Enthec Solutions","International Pavilion - Spain",0],["Entro Security","Exhibitor",0],["Entrust Corporation","Gold Sponsor",0],["Ermes Cyber Security Spa","International Pavilion - Italian Trade Agency",0],["eSentire","Exhibitor",0],["ESET","Gold Sponsor",0],["Eve Security","Early Stage Expo",0],["Everpure","Exhibitor",0],["Exabeam","Gold Sponsor",0],["Executive Women's Forum","Exhibitor",0],["Exein","Exhibitor",1],["Expel, Inc.","Gold Sponsor",0],["ExtraHop","Platinum Sponsor",0],["F5, Inc.","Silver Sponsor",0],["Fable Security","Exhibitor",1],["FAIR Institute","Exhibitor",0],["Falcon Grand Prix","Sponsored Experience",0],["Fasoo","Exhibitor",0],["Fastly","Exhibitor",0],["FEITIAN","Exhibitor",0],["Filigran","Exhibitor",0],["FireMon","Exhibitor",0],["FireTail","Early Stage Expo",0],["Flanders Investment & Trade","International Pavilion - Flanders Investment & Trade",0],["Flashpoint","Exhibitor",0],["Fleak","Early Stage Expo",0],["Fluid Attacks","Exhibitor",0],["Forescout Technologies, Inc.","Exhibitor",0],["Formal","Exhibitor",1],["Fortinet, Inc.","Platinum Sponsor",0],["Fortra","Silver Sponsor",0],["Forward Networks","Bronze Sponsor",0],["Fudo Security","Exhibitor",0],["Futurex","Exhibitor",0],["Gambit Security","Exhibitor",1],["GC CyberSecurity","Exhibitor",0],["Gecko Security","Early Stage Expo",0],["Gen0Sec","Early Stage Expo",0],["Genians","Exhibitor",0],["German Ministry for Economic Affairs and Energy","International Pavilion - Germany",0],["GhostEye","Early Stage Expo",0],["GitGuardian","Exhibitor",0],["GitHub","Exhibitor",0],["GitLab","Bronze Sponsor",0],["GlobalSign","Exhibitor",0],["Gold Security (GoldKey Alliance)","Exhibitor",1],["Golf.dev","Exhibitor",1],["Google Security","Platinum Sponsor",0],["Gradiant","International Pavilion - Spain",0],["Gravwell, Inc","Exhibitor",0],["Gray Swan","Next Stage",0],["Graylog","Exhibitor",0],["GTB Technologies","Bronze Sponsor",0],["Guardare","Exhibitor",1],["Gurucul","Exhibitor",0],["Hack The Box","Exhibitor",1],["HackerOne","Exhibitor",0],["HackNotice","Exhibitor",0],["Halcyon","Bronze Sponsor",0],["Harness","Bronze Sponsor",0],["HashiCorp, an IBM Company","Exhibitor",0],["Heimdall Data","Exhibitor",0],["HeroDevs","Exhibitor",0],["HEROIC.com","Exhibitor",0],["Hewlett Packard Enterprise","Exhibitor",0],["Hexnode","Exhibitor",0],["HiddenLayer","Bronze Sponsor",0],["Horizon3.ai","Exhibitor",0],["Hoxhunt","Exhibitor",0],["Huntress","Exhibitor",0],["Hush Security","Early Stage Expo",0],["Hyperproof","Exhibitor",0],["IBASE Technology Inc.","Exhibitor",0],["IBM","Platinum Sponsor",0],["iboss","Silver Sponsor",0],["ID Quantique an IonQ Company","Exhibitor",1],["IDEMIA Public Security","Exhibitor",0],["Identity Rules","Early Stage Expo",0],["iDox.ai","Exhibitor",1],["IEI Technology USA","Exhibitor",0],["Illumio","Platinum Sponsor",0],["Immersive","Exhibitor",0],["Impart Security","Exhibitor",1],["imper.ai","Exhibitor",1],["Incode Technologies","Exhibitor",0],["Indurex","International Pavilion - Netherlands",0],["Infinidat","Exhibitor",0],["Infisical","Exhibitor",1],["Infoblox","Exhibitor",0],["Infosec Institute","Exhibitor",0],["InnerActiv","Exhibitor",0],["InprOTech","International Pavilion - Spain",0],["Insane Cyber","Exhibitor",0],["INSSIDE","International Pavilion - Spain",0],["Intezer","Exhibitor",0],["Intigriti","International Pavilion - Flanders Investment & Trade",0],["Introw","Exhibitor",1],["IONIX","Exhibitor",0],["IPinfo","Exhibitor",1],["IronCircle","Exhibitor",0],["IRONSCALES","Exhibitor",0],["Iru, Inc.","Exhibitor",0],["ISACA","Exhibitor",0],["ISC2","Exhibitor",0],["Island","Gold Sponsor",0],["ISSA International","Exhibitor",0],["iT.eam","International Pavilion - Netherlands",0],["Italian Trade Agency","International Pavilion - Italian Trade Agency",0],["Ivanti","Silver Sponsor",0],["iZOOlogic","Exhibitor",1],["Jamf","Exhibitor",0],["Janus Cyber","International Pavilion - Taiwan",0],["Jazz","Exhibitor",0],["JFrog","Silver Sponsor",0],["Kaseya","Exhibitor",0],["Keeper Security","Exhibitor",0],["Key2XS","International Pavilion - Netherlands",0],["Keycard Labs, Inc.","Exhibitor",1],["Keyfactor","Silver Sponsor",0],["KEYSIGHT","Exhibitor",0],["Keystrike","Next Stage",0],["Kindo","Exhibitor",1],["Kiteworks","Exhibitor",0],["Klyro","Early Stage Expo",0],["KnowBe4","Silver Sponsor",0],["Knox","Exhibitor",0],["KOBIL","International Pavilion - Germany",0],["KOREA INFORMATION CERTIFICATE AUTHORITY, INC.","International Pavilion - Korea",0],["Korea Pavilion","International Pavilion - Korea",0],["KU Leuven","International Pavilion - Flanders Investment & Trade",0],["Kymatio","International Pavilion - Spain",0],["Kyndryl","Bronze Sponsor",0],["Lanner Electronics Inc","Exhibitor",0],["LastPass","Exhibitor",0],["Legion Security","Exhibitor",1],["LevelBlue","Exhibitor",0],["LIBRAESVA","Exhibitor",0],["LightBeam","Exhibitor",0],["LimaCharlie","Exhibitor",0],["Linx Security","Exhibitor",1],["LIONIC CORP.","International Pavilion - Taiwan",0],["LocateRisk GmbH","International Pavilion - Germany",0],["LogicGate","Exhibitor",0],["Logpresso","International Pavilion - Korea",0],["Lumu Technologies","Bronze Sponsor",0],["Lunar, powered by Webz.io","Exhibitor",0],["Lydsec Keypasco","Exhibitor",0],["ManageEngine","Gold Sponsor",0],["Matters.AI","Exhibitor",1],["MazeBolt","Exhibitor",0],["Mend.io","Exhibitor",0],["Mesh Security","Exhibitor",0],["Meter","Exhibitor",1],["Microsoft Security","Diamond Sponsor",0],["Miggo Security","Exhibitor",1],["Mimecast","Gold Sponsor",0],["MIND","Exhibitor",1],["Mindflow","Exhibitor",1],["MindFort AI","Early Stage Expo",0],["Mindgard","Exhibitor",0],["Minimus","Exhibitor",0],["miniOrange","Exhibitor",0],["Mirror Security","Exhibitor",0],["MokN","Exhibitor",1],["Mondoo","Bronze Sponsor",0],["Morado","Early Stage Expo",0],["MTRIX America Inc.","Exhibitor",0],["MTRIX GmbH","International Pavilion - Germany",0],["MyCISO","Early Stage Expo",0],["N-able","Exhibitor",0],["Nagomi Security","Next Stage",0],["NAKIVO","Exhibitor",1],["Napatech","Exhibitor",0],["NASA SEWP","Exhibitor",0],["National Cybersecurity Authority in the Kingdom of Saudi Arabia","International Pavilion - Saudi Arabia",0],["Native","Early Stage Expo",0],["NCP engineering","Exhibitor",0],["NEOX Networks","International Pavilion - Germany",0],["NetApp","Exhibitor",0],["NetBrain","Exhibitor",0],["Netcraft","Exhibitor",0],["Netenrich","Exhibitor",0],["Netherlands Pavilion","International Pavilion - Netherlands",0],["NetRise","Exhibitor",1],["NETSCOUT","Exhibitor",0],["Netskope","Silver Sponsor",0],["NetWitness","Exhibitor",0],["Netwrix","Exhibitor",0],["NeuralTrust","International Pavilion - Spain",0],["Nextron Systems","Exhibitor",1],["Nile","Exhibitor",0],["NinjaOne","Exhibitor",0],["NINJIO Cybersecurity Awareness Training","Exhibitor",0],["Nokia","Exhibitor",0],["Noma Security","Exhibitor",1],["Nord Security","Exhibitor",0],["NOSCOPE","Exhibitor",1],["Novee Security","Exhibitor",1],["Nozomi Networks","Exhibitor",0],["NRI Secure","Exhibitor",0],["NSFOCUS","Exhibitor",0],["Nucleus Security","Exhibitor",0],["NUNSYS USA","International Pavilion - Spain",0],["OASIS Open","Exhibitor",0],["Oasis Security","Exhibitor",0],["Object First","Exhibitor",0],["Okta","Gold Sponsor",0],["Oleria","Exhibitor",0],["OmniTrust","Exhibitor",1],["ON2IT","International Pavilion - Netherlands",0],["One Identity","Exhibitor",0],["ONEKEY","International Pavilion - Germany",0],["OneSpan Inc","Exhibitor",1],["OneTrust","Bronze Sponsor",0],["Onyx Security","Exhibitor",1],["Openlayer","Exhibitor",1],["OpenSSL Corporation","Exhibitor",0],["OpenText Cybersecurity","Gold Sponsor",0],["Operant Networks","Early Stage Expo",0],["Opsin, Inc.","Early Stage Expo",0],["OPSWAT","Exhibitor",0],["Optery","Exhibitor",0],["Optimal IdM","Exhibitor",0],["Optiv","Exhibitor",0],["Optro","Exhibitor",0],["Orca Cloud Café","Sponsored Experience",0],["Orca Security","Exhibitor",0],["Osto Cybersecurity Inc.","Early Stage Expo",0],["OX Security","Exhibitor",0],["P0 Security","Exhibitor",0],["Palosade","Early Stage Expo",0],["Patch My PC","Exhibitor",1],["Pathlock","Exhibitor",1],["Penlink","Exhibitor",1],["Pentera","Bronze Sponsor",0],["Pentest Copilot","Early Stage Expo",0],["Persona","Exhibitor",1],["Phantom'sLab","International Pavilion - Netherlands",0],["Picus Security","Exhibitor",0],["Pindrop","Exhibitor",0],["PlexTrac","Exhibitor",0],["Pluralsight","Exhibitor",0],["Polywell Computers Inc.","Exhibitor",0],["PowerDMARC","Early Stage Expo",0],["pQCee","International Pavilion - Singapore",0],["PQShield","Exhibitor",0],["Proactivanet","International Pavilion - Spain",0],["ProcessUnity","Exhibitor",0],["ProjectDiscovery","Exhibitor",1],["Prompt Security, a SentinelOne Company","Exhibitor",0],["Promptfoo","Exhibitor",1],["Proofpoint","Silver Sponsor",0],["Prophet Security","Exhibitor",0],["Protectt.ai Labs Pvt. Ltd.","Exhibitor",0],["Protos Labs","International Pavilion - Singapore",0],["Prowler","Early Stage Expo",0],["PsyberCog Labs Inc.","Early Stage Expo",0],["QCoreSecure","Exhibitor",1],["Qevlar AI","Exhibitor",1],["Quantinuum","Exhibitor",0],["Quantro Security, Inc.","Early Stage Expo",0],["QuilrAI","Exhibitor",0],["QuintessenceLabs","Exhibitor",0],["Quside","International Pavilion - Spain",0],["Rackmount.IT","Exhibitor",0],["Radiant","Exhibitor",0],["Radware","Exhibitor",0],["Random Power","International Pavilion - Italian Trade Agency",0],["Rapid7","Exhibitor",0],["RapidFort","Exhibitor",0],["Raven","Early Stage Expo",0],["Ravenna","Exhibitor",0],["Raxis","Exhibitor",1],["Ray Security","Early Stage Expo",0],["RealDefense","Exhibitor",1],["Realm Labs","Early Stage Expo",0],["Recorded Future","Exhibitor",0],["Red Canary, a Zscaler Company","Exhibitor",0],["Red Hat","Exhibitor",0],["Redblock Security","Next Stage",0],["Redborder","International Pavilion - Spain",0],["RedCarbon S.r.l.","International Pavilion - Italian Trade Agency",0],["Redflags","Exhibitor",0],["RedSeal","Exhibitor",0],["ReliaQuest","Silver Sponsor",0],["Relyance AI","Exhibitor",0],["Resemble AI","Early Stage Expo",0],["ReversingLabs","Bronze Sponsor",0],["Ridge Security Technology Inc.","Exhibitor",0],["Riptides","Early Stage Expo",0],["RSA Security","Silver Sponsor",0],["RSAC Security Operations Center Sponsored by Cisco and Splunk, a Cisco company","Sponsored Experience",0],["Rubrik","Platinum Sponsor",0],["RunReveal","Exhibitor",1],["Sacumen","Exhibitor",0],["SAFE","Exhibitor",0],["SafeLogic","Exhibitor",0],["SAFEPAAS","Exhibitor",0],["SailPoint","Silver Sponsor",0],["SAMI","International Pavilion - Saudi Arabia",0],["Samsung Electronics America","Exhibitor",0],["SANS Institute","Exhibitor",0],["SASE OpsLab","Exhibitor",1],["Saviynt","Bronze Sponsor",0],["Scantist AI","International Pavilion - Singapore",0],["Seal Security","Exhibitor",0],["Seceon","Exhibitor",0],["SECPAAS_CYBER TAIWAN PAVILION","International Pavilion - Taiwan",1],["SecPod","Bronze Sponsor",0],["Securden, Inc.","Exhibitor",0],["Secure Code Warrior","Exhibitor",0],["SecureFlag","Exhibitor",0],["SecurEnds INC","Exhibitor",0],["Security Journey","Exhibitor",0],["SecurityScorecard","Silver Sponsor",0],["Securonix","Exhibitor",0],["Securosys","Exhibitor",1],["Seezo","Early Stage Expo",0],["Segura®","Exhibitor",0],["Semgrep","Exhibitor",0],["Semperis","Exhibitor",0],["SentinelOne","Platinum Sponsor",0],["Sentra","Exhibitor",0],["Seraphic","Exhibitor",1],["SerNet","International Pavilion - Germany",0],["ServiceNow","Exhibitor",0],["SGS","Exhibitor",0],["Siber Systems, Inc.","Exhibitor",1],["Silverfort","Exhibitor",0],["Simbian","Exhibitor",0],["SIRAR","International Pavilion - Saudi Arabia",0],["SISA","Exhibitor",0],["SITE","International Pavilion - Saudi Arabia",0],["six24 Cyber Labs","Early Stage Expo",0],["Sky BlackBox","Early Stage Expo",0],["Skyhawk Security","Exhibitor",0],["Skyrelis","Early Stage Expo",0],["Smallstep","Exhibitor",0],["SMARTFENSE","International Pavilion - Spain",0],["SmartSuite","Exhibitor",1],["SmishAlert","Early Stage Expo",0],["Snyk","Gold Sponsor",0],["Socket","Exhibitor",1],["SOCRadar","Exhibitor",0],["SOFFID IAM","International Pavilion - Spain",0],["SOFTwarfare","Exhibitor",0],["SolidCore.ai","Early Stage Expo",0],["Sonar","Exhibitor",0],["Sonatype","Bronze Sponsor",0],["Sophos","Exhibitor",0],["SpecterOps","Bronze Sponsor",0],["SPECTRA","Early Stage Expo",0],["Spektion","Early Stage Expo",0],["Splunk at Triangle Terrace","Sponsored Experience",0],["Splunk, a Cisco Company","Platinum Sponsor",0],["Sprinto Inc","Exhibitor",1],["Sprocket Security","Exhibitor",0],["SpyCloud","Exhibitor",0],["SSNC","International Pavilion - Korea",0],["Steg.AI","Exhibitor",0],["Stellar Cyber","Exhibitor",0],["Storagean, Inc.","International Pavilion - Korea",0],["Straiker","Early Stage Expo",0],["Stream.Security","Exhibitor",0],["Strike","Exhibitor",1],["StrongestLayer","Early Stage Expo",0],["StrongKeep","International Pavilion - Singapore",0],["Sublime Security","Exhibitor",0],["Sumo Logic","Silver Sponsor",0],["SurePath AI","Exhibitor",0],["Swimlane","Exhibitor",0],["Swissbit","Exhibitor",0],["Sygnia","Exhibitor",1],["Symphion, Inc.","Exhibitor",1],["Synqly","Exhibitor",1],["Syteca","Exhibitor",0],["Tailscale","Exhibitor",0],["TeamT5","International Pavilion - Taiwan",0],["Tego AI","Early Stage Expo",0],["Teleport","Exhibitor",0],["Tenable","Platinum Sponsor",0],["Teramind","Diamond Sponsor",0],["TestifySec","Next Stage",0],["Thales","Silver Sponsor",0],["The Optro Launchpad","Sponsored Experience",0],["Thinkst Canary","Bronze Sponsor",0],["Thoropass™","Exhibitor",0],["ThreatBreaker","Early Stage Expo",0],["ThreatConnect","Exhibitor",0],["Threatcop Inc.","Early Stage Expo",0],["ThreatLocker","Gold Sponsor",0],["ThreatModeler","Exhibitor",0],["Tidal Cyber","Exhibitor",0],["Tines","Exhibitor",0],["Token Security","Exhibitor",0],["Tonic Security","Early Stage Expo",0],["Torq","Exhibitor",0],["Tracebit","Next Stage",0],["Trade Commission of Spain - ICEX","International Pavilion - Spain",0],["Transcend Information Inc.","Exhibitor",0],["Tranxfer","International Pavilion - Spain",0],["Trustero","Exhibitor",0],["Trustmi","Exhibitor",1],["Tufin","Bronze Sponsor",0],["Turbot","Exhibitor",1],["Tuskira","Exhibitor",0],["TuxCare","Exhibitor",1],["TÜV Informationstechnik GmbH","International Pavilion - Germany",0],["TÜV SÜD","International Pavilion - Germany",0],["Ubiquiti Inc.","Diamond Sponsor",0],["Unbound","Early Stage Expo",0],["Unosecur GmbH","International Pavilion - Germany",0],["UPAS Corporation","International Pavilion - Taiwan",0],["UpGuard","Bronze Sponsor",0],["Utimaco Inc","Bronze Sponsor",0],["Valence Security","Exhibitor",0],["Vanta","Exhibitor",0],["Varonis","Platinum Sponsor",0],["Veeam Software","Gold Sponsor",0],["Vega Security","Exhibitor",1],["Vehere Technologies Pvt. Ltd.","Exhibitor",0],["Venice Security","Exhibitor",1],["Veracode","Exhibitor",0],["Verax","Exhibitor",1],["Versa Networks","Exhibitor",0],["Veza from ServiceNow","Bronze Sponsor",0],["VIAVI Solutions","Exhibitor",1],["Vijil","Early Stage Expo",0],["VirtualMetric BV","International Pavilion - Netherlands",0],["Virtue Security","Exhibitor",0],["Vorlon","Next Stage",0],["Wallarm","Exhibitor",0],["Wasabi Technologies","Exhibitor",0],["WEEDSAND","Exhibitor",0],["Whistic","Exhibitor",0],["WideField Security","Early Stage Expo",0],["WiSECURE","International Pavilion - Taiwan",0],["WitnessAI","Exhibitor",0],["Wiz","Gold Sponsor",0],["Wiz No AI Zone","Sponsored Experience",0],["wolfSSL","Exhibitor",0],["Wolters Kluwer TeamMate","Exhibitor",0],["X-PHY Inc","Exhibitor",0],["XBOW","Exhibitor",1],["Xeris AI","Early Stage Expo",0],["Xint by Theori","Exhibitor",1],["XM Cyber","Exhibitor",0],["Yottasecure, Inc","Early Stage Expo",0],["Yubico","Silver Sponsor",0],["Zafran Security","Exhibitor",0],["Zenity","Exhibitor",0],["Zentera Systems, Inc.","Exhibitor",0],["Zepo Intelligence","International Pavilion - Spain",0],["Zerac","Early Stage Expo",0],["zerothird","Exhibitor",0],["Ziggiz","Early Stage Expo",0],["Zimperium","Exhibitor",0],["Zscaler","Gold Sponsor",0],["Zynap","Exhibitor",1]];
-    function rsacTargets() { try { return new Set(JSON.parse(localStorage.getItem('rsac-targets') || '[]')); } catch (e) { return new Set(); } }
-    function rsacToggle(name) {
-      const t = rsacTargets(); t.has(name) ? t.delete(name) : t.add(name);
-      try { localStorage.setItem('rsac-targets', JSON.stringify([...t])); } catch (e) { }
-      renderRsac();
+    const RSAC_EX = [["12Port Inc", "Early Stage Expo", 0], ["1Password", "Exhibitor", 0], ["A-LIGN", "Bronze Sponsor", 0], ["A2SECURE I RISKBLADE", "International Pavilion - Spain", 0], ["AAEON", "Exhibitor", 0], ["Absolute Security", "Exhibitor", 0], ["AbuseIPDB", "Early Stage Expo", 0], ["Acalvio Technologies", "Exhibitor", 0], ["Accedere", "Exhibitor", 0], ["AccuKnox", "Exhibitor", 1], ["Act Security", "Early Stage Expo", 0], ["Action1", "Exhibitor", 0], ["ActiveState", "Exhibitor", 1], ["AD Consulting SPA", "International Pavilion - Italian Trade Agency", 0], ["Adaptiva", "Exhibitor", 0], ["Adaptive Security", "Exhibitor", 1], ["Aembit", "Exhibitor", 0], ["AEWIN TECH INC.", "Exhibitor", 0], ["Agile Momentum", "International Pavilion - Singapore", 0], ["AhnLab", "Bronze Sponsor", 0], ["AIBound", "Early Stage Expo", 0], ["AIC", "Exhibitor", 0], ["Aikido Security", "Exhibitor", 0], ["AIONCLOUD", "Exhibitor", 0], ["Airia", "Exhibitor", 1], ["AirMDR", "Exhibitor", 1], ["AiStrike", "Exhibitor", 0], ["AIVESP", "International Pavilion - Italian Trade Agency", 0], ["Akamai", "Gold Sponsor", 0], ["Akto", "Exhibitor", 0], ["AlgoSec", "Exhibitor", 0], ["Alice", "Exhibitor", 1], ["AlixPartners", "Exhibitor", 0], ["alphaMountain.ai", "Exhibitor", 1], ["Amazon Web Services", "Exhibitor", 0], ["American Portwell Technology, Inc.", "Exhibitor", 0], ["Anomali", "Exhibitor", 0], ["Anvilogic", "Exhibitor", 0], ["AnyInsight.ai", "Early Stage Expo", 0], ["Apiiro", "Exhibitor", 0], ["Apono", "Exhibitor", 1], ["Appdome", "Exhibitor", 0], ["AppGate", "Exhibitor", 0], ["Applivery", "International Pavilion - Spain", 0], ["AppOmni", "Bronze Sponsor", 0], ["AppSentinels Inc", "Next Stage", 0], ["AppViewX", "Bronze Sponsor", 0], ["Apricorn", "Exhibitor", 0], ["AQtive Guard by SandboxAQ", "Exhibitor", 0], ["Aqua Security", "Exhibitor", 0], ["Arcanna AI", "Exhibitor", 1], ["Arch0", "Early Stage Expo", 0], ["Archer", "Exhibitor", 0], ["ARCON TechSolutions", "Exhibitor", 0], ["Arctic Wolf Den", "Sponsored Experience", 0], ["Arctic Wolf Networks", "Exhibitor", 0], ["AREXDATA", "International Pavilion - Spain", 0], ["Armis", "Platinum Sponsor", 0], ["Astrix Security", "Exhibitor", 0], ["AT&T Business", "Gold Sponsor", 0], ["Attack of the AI Sprawl | Experience the Film with Reco", "Sponsored Experience", 0], ["Aurascape", "Exhibitor", 0], ["Aurva", "Early Stage Expo", 0], ["AuthLite", "Exhibitor", 0], ["Avertro", "Next Stage", 0], ["AWARE7 GmbH", "International Pavilion - Germany", 0], ["Axiomtek", "Exhibitor", 0], ["AxisNow", "International Pavilion - Singapore", 0], ["Axoflow", "Exhibitor", 0], ["Axonius", "Platinum Sponsor", 0], ["Axur", "Exhibitor", 0], ["Backline", "Early Stage Expo", 0], ["Backslash Security", "Next Stage", 0], ["Barndoor AI", "Early Stage Expo", 0], ["BASE4 Security", "International Pavilion - Spain", 0], ["Beacon Security", "Exhibitor", 1], ["BeyGoo", "International Pavilion - Spain", 0], ["BeyondTrust", "Exhibitor", 0], ["BigID", "Bronze Sponsor", 0], ["Bindplane", "Exhibitor", 1], ["bitCorp", "International Pavilion - Italian Trade Agency", 0], ["Bitdefender", "Silver Sponsor", 0], ["Bitwarden", "Exhibitor", 0], ["Black Duck", "Silver Sponsor", 0], ["Blast", "Exhibitor", 1], ["BlinkOps", "Silver Sponsor", 0], ["Blumira", "Exhibitor", 0], ["Booz Allen", "Exhibitor", 0], ["BotCity", "Exhibitor", 1], ["BrainStorm Inc.", "Exhibitor", 1], ["BrandShield", "Exhibitor", 0], ["BreachLock", "Exhibitor", 0], ["Bright Security", "Exhibitor", 0], ["Brinqa", "Exhibitor", 0], ["Broadcom", "Gold Sponsor", 0], ["BSI Group", "Exhibitor", 0], ["Build Your Own Agent with Databricks", "Sponsored Experience", 0], ["Bureau Veritas", "Exhibitor", 0], ["Capital One Software", "Bronze Sponsor", 0], ["Capital One Software Coffee Barcade", "Sponsored Experience", 0], ["Casco", "Exhibitor", 0], ["Cefiros", "International Pavilion - Spain", 0], ["Cegeka", "International Pavilion - Flanders Investment & Trade", 0], ["Center for Internet Security", "Exhibitor", 0], ["Chainguard", "Exhibitor", 0], ["Chainloop", "Early Stage Expo", 0], ["CHANGING Information Technology Inc.", "International Pavilion - Taiwan", 0], ["Check Point Software", "Platinum Sponsor", 0], ["Checkmarx", "Exhibitor", 0], ["CHT Security", "International Pavilion - Taiwan", 0], ["Cisco", "Diamond Sponsor", 0], ["CLEAR", "Sponsored Experience", 0], ["Clearly AI", "Early Stage Expo", 0], ["Cline", "Early Stage Expo", 0], ["Cloud Security Alliance", "Exhibitor", 0], ["Cloudflare", "Platinum Sponsor", 0], ["CloudSEK Research Pte. Ltd.", "Exhibitor", 0], ["Cobalt", "Exhibitor", 0], ["Cogent Security", "Early Stage Expo", 0], ["Cognyte", "Exhibitor", 0], ["Cohesity", "Silver Sponsor", 0], ["ColorTokens", "Bronze Sponsor", 0], ["Command the Corner. Claim the Robot.", "Sponsored Experience", 0], ["Commvault", "Gold Sponsor", 0], ["Conceal", "Exhibitor", 1], ["Concentric AI", "Exhibitor", 0], ["Confidencial", "Exhibitor", 0], ["Corelight", "Silver Sponsor", 0], ["Cotool", "Early Stage Expo", 0], ["Cracken", "Exhibitor", 1], ["Cribl", "Silver Sponsor", 0], ["Criminal IP", "Exhibitor", 0], ["Crogl", "Exhibitor", 1], ["Crosshub", "International Pavilion - Korea", 0], ["CrowdStrike", "Diamond Sponsor", 0], ["cside", "Exhibitor", 0], ["Cy4Data Labs", "Exhibitor", 0], ["Cyata", "Early Stage Expo", 0], ["Cyber Sierra", "International Pavilion - Singapore", 0], ["CYBERANI", "International Pavilion - Saudi Arabia", 0], ["CyberArk", "Silver Sponsor", 0], ["Cyberhaven", "Exhibitor", 0], ["CyberSG TIG Collaboration Centre and SGTech (Singapore Pavilion)", "International Pavilion - Singapore", 0], ["Cyble", "Exhibitor", 0], ["Cycode", "Exhibitor", 0], ["CyCraft Technology", "International Pavilion - Taiwan", 0], ["Cyderes", "Exhibitor", 0], ["CYE", "Exhibitor", 0], ["Cyemptive", "International Pavilion - Netherlands", 0], ["Cyera", "Exhibitor", 0], ["CYJAX", "Exhibitor", 1], ["Cyware", "Exhibitor", 0], ["d-Matrix", "Exhibitor", 0], ["D3 Security", "Exhibitor", 0], ["Darktrace", "Bronze Sponsor", 0], ["Databahn", "Exhibitor", 0], ["Databricks", "Exhibitor", 1], ["Datadog", "Bronze Sponsor", 0], ["DataKrypto", "Early Stage Expo", 0], ["DATAPATROL", "Exhibitor", 1], ["DataStealth", "Exhibitor", 0], ["DataSunrise Data and AI Security", "Exhibitor", 0], ["Dawnguard", "International Pavilion - Netherlands", 0], ["DeepKeep", "Exhibitor", 0], ["DeleteMe", "Exhibitor", 0], ["Delinea", "Silver Sponsor", 0], ["Descope, Inc.", "Exhibitor", 1], ["Detectify", "Exhibitor", 0], ["Deutsche Telekom", "Exhibitor", 0], ["Devel Group", "Exhibitor", 1], ["digiDations", "International Pavilion - Singapore", 0], ["DNSFilter", "Exhibitor", 0], ["Doppel", "Exhibitor", 0], ["DoveRunner", "Exhibitor", 0], ["Dragos", "Exhibitor", 0], ["Drata", "Exhibitor", 0], ["Dropzone AI", "Exhibitor", 0], ["DuploCloud", "Exhibitor", 0], ["Dynamo Ai", "Exhibitor", 1], ["DYNANIC", "Early Stage Expo", 0], ["EasyDMARC", "Exhibitor", 0], ["Echo", "Exhibitor", 1], ["Eclypsium", "Exhibitor", 0], ["Edgewatch", "International Pavilion - Spain", 0], ["Elastic", "Gold Sponsor", 0], ["Embed Security", "Early Stage Expo", 0], ["Endace", "Exhibitor", 0], ["Endor Labs", "Exhibitor", 0], ["Enea", "Exhibitor", 0], ["enQase", "Exhibitor", 1], ["Enthec Solutions", "International Pavilion - Spain", 0], ["Entro Security", "Exhibitor", 0], ["Entrust Corporation", "Gold Sponsor", 0], ["Ermes Cyber Security Spa", "International Pavilion - Italian Trade Agency", 0], ["eSentire", "Exhibitor", 0], ["ESET", "Gold Sponsor", 0], ["Eve Security", "Early Stage Expo", 0], ["Everpure", "Exhibitor", 0], ["Exabeam", "Gold Sponsor", 0], ["Executive Women's Forum", "Exhibitor", 0], ["Exein", "Exhibitor", 1], ["Expel, Inc.", "Gold Sponsor", 0], ["ExtraHop", "Platinum Sponsor", 0], ["F5, Inc.", "Silver Sponsor", 0], ["Fable Security", "Exhibitor", 1], ["FAIR Institute", "Exhibitor", 0], ["Falcon Grand Prix", "Sponsored Experience", 0], ["Fasoo", "Exhibitor", 0], ["Fastly", "Exhibitor", 0], ["FEITIAN", "Exhibitor", 0], ["Filigran", "Exhibitor", 0], ["FireMon", "Exhibitor", 0], ["FireTail", "Early Stage Expo", 0], ["Flanders Investment & Trade", "International Pavilion - Flanders Investment & Trade", 0], ["Flashpoint", "Exhibitor", 0], ["Fleak", "Early Stage Expo", 0], ["Fluid Attacks", "Exhibitor", 0], ["Forescout Technologies, Inc.", "Exhibitor", 0], ["Formal", "Exhibitor", 1], ["Fortinet, Inc.", "Platinum Sponsor", 0], ["Fortra", "Silver Sponsor", 0], ["Forward Networks", "Bronze Sponsor", 0], ["Fudo Security", "Exhibitor", 0], ["Futurex", "Exhibitor", 0], ["Gambit Security", "Exhibitor", 1], ["GC CyberSecurity", "Exhibitor", 0], ["Gecko Security", "Early Stage Expo", 0], ["Gen0Sec", "Early Stage Expo", 0], ["Genians", "Exhibitor", 0], ["German Ministry for Economic Affairs and Energy", "International Pavilion - Germany", 0], ["GhostEye", "Early Stage Expo", 0], ["GitGuardian", "Exhibitor", 0], ["GitHub", "Exhibitor", 0], ["GitLab", "Bronze Sponsor", 0], ["GlobalSign", "Exhibitor", 0], ["Gold Security (GoldKey Alliance)", "Exhibitor", 1], ["Golf.dev", "Exhibitor", 1], ["Google Security", "Platinum Sponsor", 0], ["Gradiant", "International Pavilion - Spain", 0], ["Gravwell, Inc", "Exhibitor", 0], ["Gray Swan", "Next Stage", 0], ["Graylog", "Exhibitor", 0], ["GTB Technologies", "Bronze Sponsor", 0], ["Guardare", "Exhibitor", 1], ["Gurucul", "Exhibitor", 0], ["Hack The Box", "Exhibitor", 1], ["HackerOne", "Exhibitor", 0], ["HackNotice", "Exhibitor", 0], ["Halcyon", "Bronze Sponsor", 0], ["Harness", "Bronze Sponsor", 0], ["HashiCorp, an IBM Company", "Exhibitor", 0], ["Heimdall Data", "Exhibitor", 0], ["HeroDevs", "Exhibitor", 0], ["HEROIC.com", "Exhibitor", 0], ["Hewlett Packard Enterprise", "Exhibitor", 0], ["Hexnode", "Exhibitor", 0], ["HiddenLayer", "Bronze Sponsor", 0], ["Horizon3.ai", "Exhibitor", 0], ["Hoxhunt", "Exhibitor", 0], ["Huntress", "Exhibitor", 0], ["Hush Security", "Early Stage Expo", 0], ["Hyperproof", "Exhibitor", 0], ["IBASE Technology Inc.", "Exhibitor", 0], ["IBM", "Platinum Sponsor", 0], ["iboss", "Silver Sponsor", 0], ["ID Quantique an IonQ Company", "Exhibitor", 1], ["IDEMIA Public Security", "Exhibitor", 0], ["Identity Rules", "Early Stage Expo", 0], ["iDox.ai", "Exhibitor", 1], ["IEI Technology USA", "Exhibitor", 0], ["Illumio", "Platinum Sponsor", 0], ["Immersive", "Exhibitor", 0], ["Impart Security", "Exhibitor", 1], ["imper.ai", "Exhibitor", 1], ["Incode Technologies", "Exhibitor", 0], ["Indurex", "International Pavilion - Netherlands", 0], ["Infinidat", "Exhibitor", 0], ["Infisical", "Exhibitor", 1], ["Infoblox", "Exhibitor", 0], ["Infosec Institute", "Exhibitor", 0], ["InnerActiv", "Exhibitor", 0], ["InprOTech", "International Pavilion - Spain", 0], ["Insane Cyber", "Exhibitor", 0], ["INSSIDE", "International Pavilion - Spain", 0], ["Intezer", "Exhibitor", 0], ["Intigriti", "International Pavilion - Flanders Investment & Trade", 0], ["Introw", "Exhibitor", 1], ["IONIX", "Exhibitor", 0], ["IPinfo", "Exhibitor", 1], ["IronCircle", "Exhibitor", 0], ["IRONSCALES", "Exhibitor", 0], ["Iru, Inc.", "Exhibitor", 0], ["ISACA", "Exhibitor", 0], ["ISC2", "Exhibitor", 0], ["Island", "Gold Sponsor", 0], ["ISSA International", "Exhibitor", 0], ["iT.eam", "International Pavilion - Netherlands", 0], ["Italian Trade Agency", "International Pavilion - Italian Trade Agency", 0], ["Ivanti", "Silver Sponsor", 0], ["iZOOlogic", "Exhibitor", 1], ["Jamf", "Exhibitor", 0], ["Janus Cyber", "International Pavilion - Taiwan", 0], ["Jazz", "Exhibitor", 0], ["JFrog", "Silver Sponsor", 0], ["Kaseya", "Exhibitor", 0], ["Keeper Security", "Exhibitor", 0], ["Key2XS", "International Pavilion - Netherlands", 0], ["Keycard Labs, Inc.", "Exhibitor", 1], ["Keyfactor", "Silver Sponsor", 0], ["KEYSIGHT", "Exhibitor", 0], ["Keystrike", "Next Stage", 0], ["Kindo", "Exhibitor", 1], ["Kiteworks", "Exhibitor", 0], ["Klyro", "Early Stage Expo", 0], ["KnowBe4", "Silver Sponsor", 0], ["Knox", "Exhibitor", 0], ["KOBIL", "International Pavilion - Germany", 0], ["KOREA INFORMATION CERTIFICATE AUTHORITY, INC.", "International Pavilion - Korea", 0], ["Korea Pavilion", "International Pavilion - Korea", 0], ["KU Leuven", "International Pavilion - Flanders Investment & Trade", 0], ["Kymatio", "International Pavilion - Spain", 0], ["Kyndryl", "Bronze Sponsor", 0], ["Lanner Electronics Inc", "Exhibitor", 0], ["LastPass", "Exhibitor", 0], ["Legion Security", "Exhibitor", 1], ["LevelBlue", "Exhibitor", 0], ["LIBRAESVA", "Exhibitor", 0], ["LightBeam", "Exhibitor", 0], ["LimaCharlie", "Exhibitor", 0], ["Linx Security", "Exhibitor", 1], ["LIONIC CORP.", "International Pavilion - Taiwan", 0], ["LocateRisk GmbH", "International Pavilion - Germany", 0], ["LogicGate", "Exhibitor", 0], ["Logpresso", "International Pavilion - Korea", 0], ["Lumu Technologies", "Bronze Sponsor", 0], ["Lunar, powered by Webz.io", "Exhibitor", 0], ["Lydsec Keypasco", "Exhibitor", 0], ["ManageEngine", "Gold Sponsor", 0], ["Matters.AI", "Exhibitor", 1], ["MazeBolt", "Exhibitor", 0], ["Mend.io", "Exhibitor", 0], ["Mesh Security", "Exhibitor", 0], ["Meter", "Exhibitor", 1], ["Microsoft Security", "Diamond Sponsor", 0], ["Miggo Security", "Exhibitor", 1], ["Mimecast", "Gold Sponsor", 0], ["MIND", "Exhibitor", 1], ["Mindflow", "Exhibitor", 1], ["MindFort AI", "Early Stage Expo", 0], ["Mindgard", "Exhibitor", 0], ["Minimus", "Exhibitor", 0], ["miniOrange", "Exhibitor", 0], ["Mirror Security", "Exhibitor", 0], ["MokN", "Exhibitor", 1], ["Mondoo", "Bronze Sponsor", 0], ["Morado", "Early Stage Expo", 0], ["MTRIX America Inc.", "Exhibitor", 0], ["MTRIX GmbH", "International Pavilion - Germany", 0], ["MyCISO", "Early Stage Expo", 0], ["N-able", "Exhibitor", 0], ["Nagomi Security", "Next Stage", 0], ["NAKIVO", "Exhibitor", 1], ["Napatech", "Exhibitor", 0], ["NASA SEWP", "Exhibitor", 0], ["National Cybersecurity Authority in the Kingdom of Saudi Arabia", "International Pavilion - Saudi Arabia", 0], ["Native", "Early Stage Expo", 0], ["NCP engineering", "Exhibitor", 0], ["NEOX Networks", "International Pavilion - Germany", 0], ["NetApp", "Exhibitor", 0], ["NetBrain", "Exhibitor", 0], ["Netcraft", "Exhibitor", 0], ["Netenrich", "Exhibitor", 0], ["Netherlands Pavilion", "International Pavilion - Netherlands", 0], ["NetRise", "Exhibitor", 1], ["NETSCOUT", "Exhibitor", 0], ["Netskope", "Silver Sponsor", 0], ["NetWitness", "Exhibitor", 0], ["Netwrix", "Exhibitor", 0], ["NeuralTrust", "International Pavilion - Spain", 0], ["Nextron Systems", "Exhibitor", 1], ["Nile", "Exhibitor", 0], ["NinjaOne", "Exhibitor", 0], ["NINJIO Cybersecurity Awareness Training", "Exhibitor", 0], ["Nokia", "Exhibitor", 0], ["Noma Security", "Exhibitor", 1], ["Nord Security", "Exhibitor", 0], ["NOSCOPE", "Exhibitor", 1], ["Novee Security", "Exhibitor", 1], ["Nozomi Networks", "Exhibitor", 0], ["NRI Secure", "Exhibitor", 0], ["NSFOCUS", "Exhibitor", 0], ["Nucleus Security", "Exhibitor", 0], ["NUNSYS USA", "International Pavilion - Spain", 0], ["OASIS Open", "Exhibitor", 0], ["Oasis Security", "Exhibitor", 0], ["Object First", "Exhibitor", 0], ["Okta", "Gold Sponsor", 0], ["Oleria", "Exhibitor", 0], ["OmniTrust", "Exhibitor", 1], ["ON2IT", "International Pavilion - Netherlands", 0], ["One Identity", "Exhibitor", 0], ["ONEKEY", "International Pavilion - Germany", 0], ["OneSpan Inc", "Exhibitor", 1], ["OneTrust", "Bronze Sponsor", 0], ["Onyx Security", "Exhibitor", 1], ["Openlayer", "Exhibitor", 1], ["OpenSSL Corporation", "Exhibitor", 0], ["OpenText Cybersecurity", "Gold Sponsor", 0], ["Operant Networks", "Early Stage Expo", 0], ["Opsin, Inc.", "Early Stage Expo", 0], ["OPSWAT", "Exhibitor", 0], ["Optery", "Exhibitor", 0], ["Optimal IdM", "Exhibitor", 0], ["Optiv", "Exhibitor", 0], ["Optro", "Exhibitor", 0], ["Orca Cloud Café", "Sponsored Experience", 0], ["Orca Security", "Exhibitor", 0], ["Osto Cybersecurity Inc.", "Early Stage Expo", 0], ["OX Security", "Exhibitor", 0], ["P0 Security", "Exhibitor", 0], ["Palosade", "Early Stage Expo", 0], ["Patch My PC", "Exhibitor", 1], ["Pathlock", "Exhibitor", 1], ["Penlink", "Exhibitor", 1], ["Pentera", "Bronze Sponsor", 0], ["Pentest Copilot", "Early Stage Expo", 0], ["Persona", "Exhibitor", 1], ["Phantom'sLab", "International Pavilion - Netherlands", 0], ["Picus Security", "Exhibitor", 0], ["Pindrop", "Exhibitor", 0], ["PlexTrac", "Exhibitor", 0], ["Pluralsight", "Exhibitor", 0], ["Polywell Computers Inc.", "Exhibitor", 0], ["PowerDMARC", "Early Stage Expo", 0], ["pQCee", "International Pavilion - Singapore", 0], ["PQShield", "Exhibitor", 0], ["Proactivanet", "International Pavilion - Spain", 0], ["ProcessUnity", "Exhibitor", 0], ["ProjectDiscovery", "Exhibitor", 1], ["Prompt Security, a SentinelOne Company", "Exhibitor", 0], ["Promptfoo", "Exhibitor", 1], ["Proofpoint", "Silver Sponsor", 0], ["Prophet Security", "Exhibitor", 0], ["Protectt.ai Labs Pvt. Ltd.", "Exhibitor", 0], ["Protos Labs", "International Pavilion - Singapore", 0], ["Prowler", "Early Stage Expo", 0], ["PsyberCog Labs Inc.", "Early Stage Expo", 0], ["QCoreSecure", "Exhibitor", 1], ["Qevlar AI", "Exhibitor", 1], ["Quantinuum", "Exhibitor", 0], ["Quantro Security, Inc.", "Early Stage Expo", 0], ["QuilrAI", "Exhibitor", 0], ["QuintessenceLabs", "Exhibitor", 0], ["Quside", "International Pavilion - Spain", 0], ["Rackmount.IT", "Exhibitor", 0], ["Radiant", "Exhibitor", 0], ["Radware", "Exhibitor", 0], ["Random Power", "International Pavilion - Italian Trade Agency", 0], ["Rapid7", "Exhibitor", 0], ["RapidFort", "Exhibitor", 0], ["Raven", "Early Stage Expo", 0], ["Ravenna", "Exhibitor", 0], ["Raxis", "Exhibitor", 1], ["Ray Security", "Early Stage Expo", 0], ["RealDefense", "Exhibitor", 1], ["Realm Labs", "Early Stage Expo", 0], ["Recorded Future", "Exhibitor", 0], ["Red Canary, a Zscaler Company", "Exhibitor", 0], ["Red Hat", "Exhibitor", 0], ["Redblock Security", "Next Stage", 0], ["Redborder", "International Pavilion - Spain", 0], ["RedCarbon S.r.l.", "International Pavilion - Italian Trade Agency", 0], ["Redflags", "Exhibitor", 0], ["RedSeal", "Exhibitor", 0], ["ReliaQuest", "Silver Sponsor", 0], ["Relyance AI", "Exhibitor", 0], ["Resemble AI", "Early Stage Expo", 0], ["ReversingLabs", "Bronze Sponsor", 0], ["Ridge Security Technology Inc.", "Exhibitor", 0], ["Riptides", "Early Stage Expo", 0], ["RSA Security", "Silver Sponsor", 0], ["RSAC Security Operations Center Sponsored by Cisco and Splunk, a Cisco company", "Sponsored Experience", 0], ["Rubrik", "Platinum Sponsor", 0], ["RunReveal", "Exhibitor", 1], ["Sacumen", "Exhibitor", 0], ["SAFE", "Exhibitor", 0], ["SafeLogic", "Exhibitor", 0], ["SAFEPAAS", "Exhibitor", 0], ["SailPoint", "Silver Sponsor", 0], ["SAMI", "International Pavilion - Saudi Arabia", 0], ["Samsung Electronics America", "Exhibitor", 0], ["SANS Institute", "Exhibitor", 0], ["SASE OpsLab", "Exhibitor", 1], ["Saviynt", "Bronze Sponsor", 0], ["Scantist AI", "International Pavilion - Singapore", 0], ["Seal Security", "Exhibitor", 0], ["Seceon", "Exhibitor", 0], ["SECPAAS_CYBER TAIWAN PAVILION", "International Pavilion - Taiwan", 1], ["SecPod", "Bronze Sponsor", 0], ["Securden, Inc.", "Exhibitor", 0], ["Secure Code Warrior", "Exhibitor", 0], ["SecureFlag", "Exhibitor", 0], ["SecurEnds INC", "Exhibitor", 0], ["Security Journey", "Exhibitor", 0], ["SecurityScorecard", "Silver Sponsor", 0], ["Securonix", "Exhibitor", 0], ["Securosys", "Exhibitor", 1], ["Seezo", "Early Stage Expo", 0], ["Segura®", "Exhibitor", 0], ["Semgrep", "Exhibitor", 0], ["Semperis", "Exhibitor", 0], ["SentinelOne", "Platinum Sponsor", 0], ["Sentra", "Exhibitor", 0], ["Seraphic", "Exhibitor", 1], ["SerNet", "International Pavilion - Germany", 0], ["ServiceNow", "Exhibitor", 0], ["SGS", "Exhibitor", 0], ["Siber Systems, Inc.", "Exhibitor", 1], ["Silverfort", "Exhibitor", 0], ["Simbian", "Exhibitor", 0], ["SIRAR", "International Pavilion - Saudi Arabia", 0], ["SISA", "Exhibitor", 0], ["SITE", "International Pavilion - Saudi Arabia", 0], ["six24 Cyber Labs", "Early Stage Expo", 0], ["Sky BlackBox", "Early Stage Expo", 0], ["Skyhawk Security", "Exhibitor", 0], ["Skyrelis", "Early Stage Expo", 0], ["Smallstep", "Exhibitor", 0], ["SMARTFENSE", "International Pavilion - Spain", 0], ["SmartSuite", "Exhibitor", 1], ["SmishAlert", "Early Stage Expo", 0], ["Snyk", "Gold Sponsor", 0], ["Socket", "Exhibitor", 1], ["SOCRadar", "Exhibitor", 0], ["SOFFID IAM", "International Pavilion - Spain", 0], ["SOFTwarfare", "Exhibitor", 0], ["SolidCore.ai", "Early Stage Expo", 0], ["Sonar", "Exhibitor", 0], ["Sonatype", "Bronze Sponsor", 0], ["Sophos", "Exhibitor", 0], ["SpecterOps", "Bronze Sponsor", 0], ["SPECTRA", "Early Stage Expo", 0], ["Spektion", "Early Stage Expo", 0], ["Splunk at Triangle Terrace", "Sponsored Experience", 0], ["Splunk, a Cisco Company", "Platinum Sponsor", 0], ["Sprinto Inc", "Exhibitor", 1], ["Sprocket Security", "Exhibitor", 0], ["SpyCloud", "Exhibitor", 0], ["SSNC", "International Pavilion - Korea", 0], ["Steg.AI", "Exhibitor", 0], ["Stellar Cyber", "Exhibitor", 0], ["Storagean, Inc.", "International Pavilion - Korea", 0], ["Straiker", "Early Stage Expo", 0], ["Stream.Security", "Exhibitor", 0], ["Strike", "Exhibitor", 1], ["StrongestLayer", "Early Stage Expo", 0], ["StrongKeep", "International Pavilion - Singapore", 0], ["Sublime Security", "Exhibitor", 0], ["Sumo Logic", "Silver Sponsor", 0], ["SurePath AI", "Exhibitor", 0], ["Swimlane", "Exhibitor", 0], ["Swissbit", "Exhibitor", 0], ["Sygnia", "Exhibitor", 1], ["Symphion, Inc.", "Exhibitor", 1], ["Synqly", "Exhibitor", 1], ["Syteca", "Exhibitor", 0], ["Tailscale", "Exhibitor", 0], ["TeamT5", "International Pavilion - Taiwan", 0], ["Tego AI", "Early Stage Expo", 0], ["Teleport", "Exhibitor", 0], ["Tenable", "Platinum Sponsor", 0], ["Teramind", "Diamond Sponsor", 0], ["TestifySec", "Next Stage", 0], ["Thales", "Silver Sponsor", 0], ["The Optro Launchpad", "Sponsored Experience", 0], ["Thinkst Canary", "Bronze Sponsor", 0], ["Thoropass™", "Exhibitor", 0], ["ThreatBreaker", "Early Stage Expo", 0], ["ThreatConnect", "Exhibitor", 0], ["Threatcop Inc.", "Early Stage Expo", 0], ["ThreatLocker", "Gold Sponsor", 0], ["ThreatModeler", "Exhibitor", 0], ["Tidal Cyber", "Exhibitor", 0], ["Tines", "Exhibitor", 0], ["Token Security", "Exhibitor", 0], ["Tonic Security", "Early Stage Expo", 0], ["Torq", "Exhibitor", 0], ["Tracebit", "Next Stage", 0], ["Trade Commission of Spain - ICEX", "International Pavilion - Spain", 0], ["Transcend Information Inc.", "Exhibitor", 0], ["Tranxfer", "International Pavilion - Spain", 0], ["Trustero", "Exhibitor", 0], ["Trustmi", "Exhibitor", 1], ["Tufin", "Bronze Sponsor", 0], ["Turbot", "Exhibitor", 1], ["Tuskira", "Exhibitor", 0], ["TuxCare", "Exhibitor", 1], ["TÜV Informationstechnik GmbH", "International Pavilion - Germany", 0], ["TÜV SÜD", "International Pavilion - Germany", 0], ["Ubiquiti Inc.", "Diamond Sponsor", 0], ["Unbound", "Early Stage Expo", 0], ["Unosecur GmbH", "International Pavilion - Germany", 0], ["UPAS Corporation", "International Pavilion - Taiwan", 0], ["UpGuard", "Bronze Sponsor", 0], ["Utimaco Inc", "Bronze Sponsor", 0], ["Valence Security", "Exhibitor", 0], ["Vanta", "Exhibitor", 0], ["Varonis", "Platinum Sponsor", 0], ["Veeam Software", "Gold Sponsor", 0], ["Vega Security", "Exhibitor", 1], ["Vehere Technologies Pvt. Ltd.", "Exhibitor", 0], ["Venice Security", "Exhibitor", 1], ["Veracode", "Exhibitor", 0], ["Verax", "Exhibitor", 1], ["Versa Networks", "Exhibitor", 0], ["Veza from ServiceNow", "Bronze Sponsor", 0], ["VIAVI Solutions", "Exhibitor", 1], ["Vijil", "Early Stage Expo", 0], ["VirtualMetric BV", "International Pavilion - Netherlands", 0], ["Virtue Security", "Exhibitor", 0], ["Vorlon", "Next Stage", 0], ["Wallarm", "Exhibitor", 0], ["Wasabi Technologies", "Exhibitor", 0], ["WEEDSAND", "Exhibitor", 0], ["Whistic", "Exhibitor", 0], ["WideField Security", "Early Stage Expo", 0], ["WiSECURE", "International Pavilion - Taiwan", 0], ["WitnessAI", "Exhibitor", 0], ["Wiz", "Gold Sponsor", 0], ["Wiz No AI Zone", "Sponsored Experience", 0], ["wolfSSL", "Exhibitor", 0], ["Wolters Kluwer TeamMate", "Exhibitor", 0], ["X-PHY Inc", "Exhibitor", 0], ["XBOW", "Exhibitor", 1], ["Xeris AI", "Early Stage Expo", 0], ["Xint by Theori", "Exhibitor", 1], ["XM Cyber", "Exhibitor", 0], ["Yottasecure, Inc", "Early Stage Expo", 0], ["Yubico", "Silver Sponsor", 0], ["Zafran Security", "Exhibitor", 0], ["Zenity", "Exhibitor", 0], ["Zentera Systems, Inc.", "Exhibitor", 0], ["Zepo Intelligence", "International Pavilion - Spain", 0], ["Zerac", "Early Stage Expo", 0], ["zerothird", "Exhibitor", 0], ["Ziggiz", "Early Stage Expo", 0], ["Zimperium", "Exhibitor", 0], ["Zscaler", "Gold Sponsor", 0], ["Zynap", "Exhibitor", 1]];
+    const RSAC_ALIASES = {
+      'Amazon Web Services': ['Amazon', 'AWS', 'Amazon.com'], 'Google Security': ['Google', 'Google Cloud', 'Mandiant'],
+      'Microsoft Security': ['Microsoft', 'Microsoft Corporation'], 'Hewlett Packard Enterprise': ['HPE'],
+      'Broadcom': ['Symantec', 'VMware', 'Carbon Black'], 'Booz Allen': ['Booz Allen Hamilton'], 'AT&T Business': ['AT&T'],
+      'Cisco': ['Cisco Systems'], 'Check Point Software': ['Check Point Software Technologies']
+    };
+    const RSAC_SUFFIX = /\s+(inc|incorporated|llc|ltd|limited|corp|corporation|co|company|gmbh|bv|b v|spa|s r l|srl|pte|pvt|plc|ag|sa|labs?|technologies|technology|software|security|networks|systems|solutions|group|holdings|holding|ai|io)$/;
+    function rsacNorm(s) {
+      return String(s || '').toLowerCase().replace(/[®™]/g, '').replace(/,?\s+an?\s+[\w .-]+\s+company$/, '')
+        .replace(/\s+(from|powered by)\s+.*$/, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim();
     }
-    function rsacEsc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+    function rsacCore(s) { let n = rsacNorm(s), prev; do { prev = n; n = n.replace(RSAC_SUFFIX, '').trim(); } while (n && n !== prev); return n || rsacNorm(s); }
+    function rsacDisplay(name) { return String(name).replace(/,?\s+an?\s+[\w .-]+\s+[Cc]ompany$/, '').replace(/\s+from\s+.*$/, '').replace(/[®™]/g, '').trim(); }
+    const RSAC_KEYS = (() => {
+      const m = new Map();
+      RSAC_EX.forEach(([n, c]) => {
+        if (c === 'Sponsored Experience' || /pavilion/i.test(n)) return;
+        [rsacNorm(n), rsacCore(n), ...(RSAC_ALIASES[n] || []).map(rsacNorm)].forEach(k => { if (k.length >= 2 && !m.has(k)) m.set(k, n); });
+      });
+      return m;
+    })();
+    // Returns the RSAC exhibitor name a job's employer belongs to, or ''.
+    function rsacHit(j) {
+      const e = typeof j === 'string' ? j : (j && j.employer_name) || '';
+      if (!e) return '';
+      return RSAC_KEYS.get(rsacNorm(e)) || RSAC_KEYS.get(rsacCore(e)) || '';
+    }
+
+    function rsacLS(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+    function rsacSetLS(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { toast('Browser storage is full'); } }
+    function rsacTargets() { return new Set(rsacLS('rsac-targets', [])); }
+    function rsacToggleI(i) {
+      const n = RSAC_EX[i][0], t = rsacTargets(); t.has(n) ? t.delete(n) : t.add(n);
+      rsacSetLS('rsac-targets', [...t]); renderRsac();
+    }
+    function rsacEsc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+    function rsacSafeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : ''; }
     function rsacMatchType(c, f) {
       if (!f) return true;
       if (f === 'sponsor') return / Sponsor$/.test(c);
@@ -8437,26 +8718,200 @@ Current context: ${chatContext ? `User is looking at ${chatContext}` : 'No speci
       if (f === 'intl') return c.startsWith('International Pavilion');
       return c === f;
     }
+
+    // ── role search ──
+    let rsacRoles = rsacLS('rsac-roles', {});   // company -> {ts, q, loc, jobs:[], err}
+    const rsacOpen = new Set(), rsacBusy = new Set();
+    let rsacStop = false, rsacScanning = false;
+    function rsacPrefs() {
+      const r = document.getElementById('rx-role'), l = document.getElementById('rx-loc');
+      return { role: (r?.value || '').trim(), loc: (l?.value || '').trim() };
+    }
+    function rsacSavePrefs() { const p = rsacPrefs(); rsacSetLS('rsac-prefs', p); }
+    function rsacInitPrefs() {
+      const r = document.getElementById('rx-role'); if (!r || r.dataset.init) return; r.dataset.init = '1';
+      const p = rsacLS('rsac-prefs', null);
+      r.value = p?.role || document.getElementById('jd-q')?.value || '';
+      document.getElementById('rx-loc').value = p?.loc ?? (document.getElementById('jd-loc')?.value || '');
+    }
+    function rsacKeys() {
+      return { js: localStorage.getItem('jd-api-key') || '', azId: localStorage.getItem('adzuna-app-id') || '', azKey: localStorage.getItem('adzuna-app-key') || '' };
+    }
+    function rsacInPipeline(co, title) {
+      const c = rsacCore(co), t = String(title || '').toLowerCase();
+      return (typeof S !== 'undefined' && S.jobs || []).some(x => rsacCore(x.co) === c && String(x.role || '').toLowerCase() === t);
+    }
+
+    async function rsacFetchCompany(name) {
+      const { role, loc } = rsacPrefs();
+      const k = rsacKeys();
+      const disp = rsacDisplay(name);
+      const raw = []; let err = '';
+      if (k.js) {
+        try {
+          const q = `${role ? role + ' ' : ''}${disp}${loc ? ' in ' + loc : ''}`;
+          const r = await fetch(`https://jsearch.p.rapidapi.com/search?query=${encodeURIComponent(q)}&num_pages=1&date_posted=month`,
+            { headers: { 'x-rapidapi-host': 'jsearch.p.rapidapi.com', 'x-rapidapi-key': k.js } });
+          if (r.status === 429) throw new Error('JSearch quota / rate limit reached');
+          if (!r.ok) throw new Error('JSearch error ' + r.status);
+          const d = await r.json();
+          (d.data || []).forEach(j => raw.push({
+            co: j.employer_name, t: j.job_title, u: j.job_apply_link || j.job_google_link || '',
+            c: [j.job_city, j.job_state].filter(Boolean).join(', '), r: !!j.job_is_remote,
+            p: j.job_posted_at_datetime_utc || '', min: j.job_min_salary || 0, max: j.job_max_salary || 0,
+            src: j.job_publisher || 'JSearch', d: (j.job_description || '').slice(0, 2500)
+          }));
+        } catch (e) { err = e.message; }
+      }
+      if (k.azId && k.azKey) {
+        try {
+          let country = 'us'; try { country = getAdzunaCountry(loc); } catch (e) { }
+          const ps = new URLSearchParams({ app_id: k.azId, app_key: k.azKey, results_per_page: '50', company: disp, 'content-type': 'application/json' });
+          if (role) ps.set('what', role);
+          if (loc && !/^remote$/i.test(loc)) ps.set('where', loc);
+          const r = await fetch(`https://api.adzuna.com/v1/api/jobs/${country}/search/1?${ps}`);
+          if (r.ok) {
+            const d = await r.json();
+            (d.results || []).forEach(j => raw.push({
+              co: j.company?.display_name || '', t: j.title || '', u: j.redirect_url || '', c: j.location?.display_name || '',
+              r: /remote/i.test((j.title || '') + ' ' + (j.location?.display_name || '')), p: j.created || '',
+              min: j.salary_min || 0, max: j.salary_max || 0, src: 'Adzuna', d: (j.description || '').slice(0, 2500)
+            }));
+          }
+        } catch (e) { }
+      }
+      // keep only postings whose employer really is this exhibitor; dedupe by title + location
+      const seen = new Set();
+      const jobs = raw.filter(j => rsacHit(j.co) === name).filter(j => {
+        const key = (j.t + '|' + j.c).toLowerCase(); if (seen.has(key)) return false; seen.add(key); return true;
+      }).map(j => ({ ...j, t: String(j.t).replace(/<[^>]+>/g, ''), d: String(j.d).replace(/<[^>]+>/g, '') }));
+      rsacRoles[name] = { ts: Date.now(), q: role, loc, jobs, err: jobs.length ? '' : err };
+      rsacSetLS('rsac-roles', rsacRoles);
+      return { jobs, err };
+    }
+
+    async function rsacSearchOne(i) {
+      const name = RSAC_EX[i][0], k = rsacKeys();
+      if (!k.js && !(k.azId && k.azKey)) { toast('Add a JSearch or Adzuna key in 🔍 Find Jobs first'); return; }
+      rsacSavePrefs();
+      rsacBusy.add(name); renderRsac();
+      const { jobs, err } = await rsacFetchCompany(name);
+      rsacBusy.delete(name);
+      if (jobs.length) rsacOpen.add(name);
+      renderRsac();
+      toast(jobs.length ? `${jobs.length} open role${jobs.length > 1 ? 's' : ''} at ${rsacDisplay(name)}` : (err || `No matching roles at ${rsacDisplay(name)}`));
+    }
+
+    async function rsacScan(scope) {
+      if (rsacScanning) return;
+      const k = rsacKeys();
+      if (!k.js && !(k.azId && k.azKey)) { toast('Add a JSearch or Adzuna key in 🔍 Find Jobs first'); return; }
+      rsacSavePrefs();
+      const { role, loc } = rsacPrefs();
+      const names = scope === 'star' ? RSAC_EX.map(r => r[0]).filter(n => rsacTargets().has(n)) : rsacFiltered().map(r => r[0]);
+      if (!names.length) { toast(scope === 'star' ? 'Star some companies first' : 'No companies in the list'); return; }
+      const fresh = n => { const r = rsacRoles[n]; return r && !r.err && r.q === role && r.loc === loc && Date.now() - r.ts < 864e5; };
+      const todo = names.filter(n => !fresh(n)).slice(0, 25);
+      const status = document.getElementById('rx-scan-status');
+      if (!todo.length) { status.textContent = 'All of these were checked in the last 24h for this role/location.'; renderRsac(); return; }
+      rsacScanning = true; rsacStop = false;
+      ['rx-scan-star', 'rx-scan-vis'].forEach(id => document.getElementById(id).disabled = true);
+      document.getElementById('rx-scan-stop').style.display = '';
+      let found = 0, hits = 0, lastErr = '';
+      for (let x = 0; x < todo.length && !rsacStop; x++) {
+        const n = todo[x];
+        status.textContent = `Searching ${x + 1}/${todo.length}: ${rsacDisplay(n)}… (${hits} companies with roles so far)`;
+        rsacBusy.add(n); renderRsac();
+        const { jobs, err } = await rsacFetchCompany(n);
+        rsacBusy.delete(n);
+        if (jobs.length) { found += jobs.length; hits++; }
+        if (err) lastErr = err;
+        renderRsac();
+        if (/quota|rate limit/i.test(err)) break;
+        await new Promise(r => setTimeout(r, 400));
+      }
+      rsacScanning = false;
+      ['rx-scan-star', 'rx-scan-vis'].forEach(id => document.getElementById(id).disabled = false);
+      document.getElementById('rx-scan-stop').style.display = 'none';
+      const skipped = names.length - todo.length;
+      status.textContent = `Done: ${found} role${found === 1 ? '' : 's'} at ${hits} compan${hits === 1 ? 'y' : 'ies'}.` + (skipped ? ` ${skipped} skipped (checked recently or over the 25 cap).` : '') + (lastErr ? ` Last error: ${lastErr}` : '');
+      if (hits) document.getElementById('rx-has').checked = true;
+      renderRsac();
+    }
+
+    function rsacToggleOpen(i) { const n = RSAC_EX[i][0]; rsacOpen.has(n) ? rsacOpen.delete(n) : rsacOpen.add(n); renderRsac(); }
+
+    function rsacTrack(i, ji) {
+      const name = RSAC_EX[i][0], j = rsacRoles[name]?.jobs?.[ji]; if (!j || typeof S === 'undefined') return;
+      const url = rsacSafeUrl(j.u); if (url) window.open(url, '_blank');
+      if (rsacInPipeline(j.co, j.t)) { toast('Already in your pipeline'); return; }
+      const fmt = v => '$' + Math.round(v / 1000) + 'k';
+      const job = {
+        id: Date.now().toString(), co: j.co || rsacDisplay(name), role: j.t || 'Role', stage: 'applied',
+        loc: j.r ? 'Remote' : (j.c || ''), dateApp: new Date().toISOString().slice(0, 10),
+        fu: typeof getFUDate === 'function' ? getFUDate(5) : '', sal: j.min ? `${fmt(j.min)}–${fmt(j.max || j.min)}` : '',
+        jurl: url, li: '', jd: j.d || '', notes: `Via RSAC 2026 exhibitor search · ${j.src || ''}`,
+        matchScore: null, contacts: [], interviews: [], aiPkg: null, ts: Date.now()
+      };
+      S.jobs.push(job); save(); updateStats();
+      toast(`✓ ${job.co} — ${job.role} added to pipeline`);
+      if (typeof autoGeneratePackage === 'function') autoGeneratePackage(job.id);
+      renderRsac();
+    }
+
+    function rsacFiltered() {
+      const q = (document.getElementById('rx-q')?.value || '').trim().toLowerCase();
+      const f = document.getElementById('rx-type')?.value || '';
+      const ftOnly = document.getElementById('rx-ft')?.checked, starOnly = document.getElementById('rx-star')?.checked;
+      const hasOnly = document.getElementById('rx-has')?.checked;
+      const t = rsacTargets();
+      return RSAC_EX.filter(([n, c, ft]) =>
+        (!q || n.toLowerCase().includes(q) || c.toLowerCase().includes(q)) && rsacMatchType(c, f) &&
+        (!ftOnly || ft) && (!starOnly || t.has(n)) && (!hasOnly || (rsacRoles[n]?.jobs?.length > 0)));
+    }
+
+    function rsacRolesCell(i, n) {
+      if (rsacBusy.has(n)) return '<span class="rx-none">searching…</span>';
+      const r = rsacRoles[n];
+      if (r && r.jobs.length) return `<button class="rx-roles" onclick="rsacToggleOpen(${i})">${r.jobs.length} role${r.jobs.length > 1 ? 's' : ''} ${rsacOpen.has(n) ? '▴' : '▾'}</button>`;
+      if (r) return `<span class="rx-none" title="${rsacEsc(r.err || ('Searched ' + new Date(r.ts).toLocaleDateString()))}">${r.err ? 'error' : 'none'}</span><button class="rx-mini" title="Search again" onclick="rsacSearchOne(${i})">↻</button>`;
+      return `<button class="rx-mini" onclick="rsacSearchOne(${i})">🔍 Find roles</button>`;
+    }
+
+    function rsacJobsRow(i, n) {
+      const r = rsacRoles[n]; if (!r || !rsacOpen.has(n) || !r.jobs.length) return '';
+      const fmt = v => '$' + Math.round(v / 1000) + 'k';
+      const items = r.jobs.map((j, ji) => {
+        const url = rsacSafeUrl(j.u), inP = rsacInPipeline(j.co, j.t);
+        const meta = [j.r ? '🌐 Remote' : j.c, j.min ? `${fmt(j.min)}–${fmt(j.max || j.min)}` : '',
+        j.p && typeof timeAgo === 'function' ? 'posted ' + timeAgo(j.p) : '', j.src].filter(Boolean).map(rsacEsc).join(' · ');
+        return `<div class="rx-job"><div class="rx-job-main">${url ? `<a class="rx-jt" target="_blank" rel="noopener" href="${rsacEsc(url)}">${rsacEsc(j.t)} ↗</a>` : `<span class="rx-jt">${rsacEsc(j.t)}</span>`}
+          <div class="rx-job-meta">${meta}</div></div>
+          ${inP ? '<span class="rx-none">✓ In pipeline</span>' : `<button class="rx-btn" onclick="rsacTrack(${i},${ji})">⚡ Apply → Track</button>`}</div>`;
+      }).join('');
+      const when = new Date(r.ts).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+      return `<tr class="rx-sub"><td></td><td colspan="4">${items}<div class="rx-note">Searched ${rsacEsc(when)} for “${rsacEsc(r.q || 'any role')}”${r.loc ? ' in ' + rsacEsc(r.loc) : ''}</div></td></tr>`;
+    }
+
     function renderRsac() {
       const list = document.getElementById('rx-list'); if (!list) return;
-      const q = (document.getElementById('rx-q').value || '').trim().toLowerCase();
-      const f = document.getElementById('rx-type').value;
-      const ftOnly = document.getElementById('rx-ft').checked;
-      const starOnly = document.getElementById('rx-star').checked;
+      rsacInitPrefs();
       const t = rsacTargets();
-      const rows = RSAC_EX.filter(([n, c, ft]) =>
-        (!q || n.toLowerCase().includes(q) || c.toLowerCase().includes(q)) &&
-        rsacMatchType(c, f) && (!ftOnly || ft) && (!starOnly || t.has(n)));
+      const idx = new Map(RSAC_EX.map((r, i) => [r[0], i]));
+      const rows = rsacFiltered();
+      const withRoles = RSAC_EX.filter(r => rsacRoles[r[0]]?.jobs?.length).length;
       document.getElementById('rx-count').textContent =
-        `${rows.length} of ${RSAC_EX.length} exhibitors · ${t.size} starred`;
+        `${rows.length} of ${RSAC_EX.length} exhibitors · ${t.size} starred · ${withRoles} with open roles found`;
       if (!rows.length) { list.innerHTML = '<div style="padding:24px;color:var(--text-muted);font-size:13px">No exhibitors match.</div>'; return; }
-      list.innerHTML = `<table class="ltable"><thead><tr><th></th><th>Company</th><th>Listing type</th><th>Look up</th></tr></thead><tbody>${rows.map(([n, c, ft]) => {
-        const e = rsacEsc(n), u = encodeURIComponent(n), on = t.has(n);
-        return `<tr><td style="width:32px"><button class="rx-star ${on ? 'on' : ''}" title="${on ? 'Unstar' : 'Star as target'}" onclick='rsacToggle(${rsacEsc(JSON.stringify(n))})'>${on ? '★' : '☆'}</button></td>`
-          + `<td><strong>${e}</strong>${ft ? '<span class="rx-ft">FIRST-TIME</span>' : ''}</td>`
+      list.innerHTML = `<table class="ltable"><thead><tr><th></th><th>Company</th><th>Listing type</th><th>Open roles</th><th>Look up</th></tr></thead><tbody>${rows.map(([n, c, ft]) => {
+        const i = idx.get(n), u = encodeURIComponent(rsacDisplay(n)), on = t.has(n), has = rsacRoles[n]?.jobs?.length > 0;
+        return `<tr class="${has ? 'rx-has' : ''}"><td style="width:32px"><button class="rx-star ${on ? 'on' : ''}" title="${on ? 'Unstar' : 'Star as target'}" onclick="rsacToggleI(${i})">${on ? '★' : '☆'}</button></td>`
+          + `<td><strong>${rsacEsc(n)}</strong>${ft ? '<span class="rx-ft">FIRST-TIME</span>' : ''}</td>`
           + `<td style="color:var(--text-muted)">${rsacEsc(c)}</td>`
+          + `<td>${rsacRolesCell(i, n)}</td>`
           + `<td><a class="rx-lnk" target="_blank" rel="noopener" href="https://www.google.com/search?q=${u}+careers">Careers ↗</a>`
-          + `<a class="rx-lnk" target="_blank" rel="noopener" href="https://www.linkedin.com/jobs/search/?keywords=${u}">LinkedIn jobs ↗</a></td></tr>`;
+          + `<a class="rx-lnk" target="_blank" rel="noopener" href="https://www.linkedin.com/jobs/search/?keywords=${u}">LinkedIn jobs ↗</a></td></tr>`
+          + rsacJobsRow(i, n);
       }).join('')}</tbody></table>`;
     }
   </script>
