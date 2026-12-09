@@ -5241,6 +5241,36 @@
         transform: rotate(360deg);
       }
     }
+
+    /* ─── INTERVIEW PREP (LeetCode company-wise) ─── */
+    .lc-intro { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px; margin-bottom: 18px; font-size: 13px; line-height: 1.6; color: var(--text-muted); }
+    .lc-intro strong { color: var(--text); }
+    .lc-intro a { color: var(--accent); }
+    .lc-bar { display: flex; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+    .lc-select { background: var(--surface2); border: 1px solid var(--border); border-radius: 5px; padding: 9px 12px; color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 13px; outline: none; }
+    .lc-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; align-items: center; }
+    .lc-chips-label { font-size: 11px; color: var(--text-muted); font-family: 'DM Mono', monospace; margin-right: 4px; }
+    .lc-chip { font-size: 11px; padding: 4px 10px; border-radius: 12px; background: var(--surface2); border: 1px solid var(--border); color: var(--text); cursor: pointer; font-family: 'DM Mono', monospace; }
+    .lc-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .lc-meta { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; font-size: 12px; color: var(--text-muted); font-family: 'DM Mono', monospace; margin-bottom: 10px; }
+    .lc-meta a { color: var(--accent3); }
+    .lc-status { font-size: 13px; color: var(--text-muted); padding: 20px 0; }
+    .lc-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .lc-table th { text-align: left; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--text-muted); font-family: 'DM Mono', monospace; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+    .lc-table td { padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .lc-table tr:hover td { background: var(--surface); }
+    .lc-table a { color: var(--text); text-decoration: none; font-weight: 500; }
+    .lc-table a:hover { color: var(--accent); }
+    .lc-diff { font-size: 10px; padding: 2px 7px; border-radius: 3px; font-family: 'DM Mono', monospace; font-weight: 600; }
+    .lc-diff.EASY { background: rgba(71, 255, 179, 0.1); color: #47ffb3; }
+    .lc-diff.MEDIUM { background: rgba(255, 159, 71, 0.12); color: var(--week3); }
+    .lc-diff.HARD { background: rgba(255, 71, 71, 0.12); color: var(--accent2); }
+    .lc-freq { display: flex; align-items: center; gap: 8px; min-width: 110px; }
+    .lc-freq-bar { flex: 1; height: 4px; background: var(--surface2); border-radius: 2px; overflow: hidden; }
+    .lc-freq-fill { height: 100%; background: var(--accent); }
+    .lc-freq span { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--text-muted); width: 34px; text-align: right; }
+    .lc-topics { font-size: 11px; color: var(--text-muted); }
+
   </style>
 </head>
 
@@ -5388,6 +5418,9 @@
           <div class="nav-item" data-view="funnel" onclick="switchView('funnel')">
             <div class="dot" style="background:#999"></div>Hiring Funnel Guide
           </div>
+          <div class="nav-item" data-view="leetcode" onclick="switchView('leetcode')">
+            <div class="dot" style="background:var(--week3)"></div>💻 Interview Prep (LeetCode)
+          </div>
         </div>
         <div class="nav-label">Job Discovery</div>
         <div style="padding:0 8px 8px">
@@ -5504,6 +5537,40 @@
             <div class="view-sub">Know every stage so you can optimize for it.</div>
           </div>
           <div class="fn-grid" id="fn-list"></div>
+        </div>
+
+        <!-- INTERVIEW PREP VIEW (LeetCode company-wise problems) -->
+        <div class="view" id="view-leetcode">
+          <div class="view-header">
+            <div class="view-title" style="color:var(--week3)">💻 INTERVIEW PREP</div>
+            <div class="view-sub">LeetCode questions each company actually asks, ranked by how often they come up.</div>
+          </div>
+          <div class="lc-intro">
+            Source: <a href="https://github.com/liquidslr/leetcode-company-wise-problems" target="_blank" rel="noopener"><strong>liquidslr/leetcode-company-wise-problems</strong></a>.
+            It has question lists for 470+ companies, built from LeetCode's company tags. Pick a company and a time window to load its list live from GitHub.
+          </div>
+          <div class="lc-bar">
+            <input class="jd-input" id="lc-company" list="lc-companies" placeholder="Company, e.g. Google, Amazon, Stripe…"
+              onkeydown="if(event.key==='Enter')lcLoad()">
+            <datalist id="lc-companies"></datalist>
+            <select class="lc-select" id="lc-period" onchange="lcLoad()">
+              <option value="1. Thirty Days.csv">Last 30 days</option>
+              <option value="2. Three Months.csv">Last 3 months</option>
+              <option value="3. Six Months.csv">Last 6 months</option>
+              <option value="4. More Than Six Months.csv">Older than 6 months</option>
+              <option value="5. All.csv" selected>All time</option>
+            </select>
+            <select class="lc-select" id="lc-diff" onchange="lcRender()">
+              <option value="">All difficulties</option>
+              <option value="EASY">Easy</option>
+              <option value="MEDIUM">Medium</option>
+              <option value="HARD">Hard</option>
+            </select>
+            <button class="jd-search-btn" onclick="lcLoad()">Load Questions</button>
+          </div>
+          <div class="lc-chips" id="lc-chips"></div>
+          <div class="lc-meta" id="lc-meta"></div>
+          <div id="lc-results"><div class="lc-status">Choose a company to see its questions.</div></div>
         </div>
 
         <!-- AI TOOLS VIEW -->
@@ -7573,7 +7640,7 @@ JD: ${job.jd.slice(0, 2000)}`;
     }
 
     // ─── NAV ──────────────────────────────────────────────────────
-    function switchView(v) { document.querySelectorAll('.view').forEach(x => x.classList.remove('active')); document.querySelectorAll('.nav-item').forEach(x => x.classList.remove('active')); document.getElementById('view-' + v).classList.add('active'); document.querySelector(`[data-view="${v}"]`)?.classList.add('active'); if (v === 'overview') { renderOvWeeks(); updateStats(); renderAlerts(); } if (v === 'pipeline') renderPipeline(); if (v === 'discover') initDiscovery(); if (v === 'aitools') initAITools(); if (v === 'rsac') renderRsac(); }
+    function switchView(v) { document.querySelectorAll('.view').forEach(x => x.classList.remove('active')); document.querySelectorAll('.nav-item').forEach(x => x.classList.remove('active')); document.getElementById('view-' + v).classList.add('active'); document.querySelector(`[data-view="${v}"]`)?.classList.add('active'); if (v === 'overview') { renderOvWeeks(); updateStats(); renderAlerts(); } if (v === 'pipeline') renderPipeline(); if (v === 'discover') initDiscovery(); if (v === 'aitools') initAITools(); if (v === 'rsac') renderRsac(); if (v === 'leetcode') initLeetcode(); }
     function toast(m) { const t = document.getElementById('toast'); t.textContent = m; t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 2000); }
 
     // ─── JOB DISCOVERY ───────────────────────────────────────────
@@ -8914,6 +8981,123 @@ Current context: ${chatContext ? `User is looking at ${chatContext}` : 'No speci
           + rsacJobsRow(i, n);
       }).join('')}</tbody></table>`;
     }
+
+    // ─── INTERVIEW PREP: LeetCode company-wise problems ──────────
+    // Data: https://github.com/liquidslr/leetcode-company-wise-problems (one folder per company, 5 CSVs per folder)
+    const LC_REPO = 'liquidslr/leetcode-company-wise-problems';
+    const LC_BRANCH = 'main';
+    const LC_CACHE_KEY = 'lc-companies-v1';
+    let lcCompanies = [];
+    let lcRows = [];
+    let lcCurrent = '';
+    const lcEsc = (x) => String(x ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const lcNorm = (x) => String(x || '').toLowerCase().replace(/[.,]/g, '').replace(/\b(inc|llc|ltd|corp|corporation|technologies|labs)\b/g, '').replace(/\s+/g, ' ').trim();
+
+    async function initLeetcode() {
+      if (!lcCompanies.length) {
+        try {
+          const c = JSON.parse(localStorage.getItem(LC_CACHE_KEY) || 'null');
+          if (c && Date.now() - c.t < 7 * 864e5 && c.list?.length) lcCompanies = c.list;
+        } catch (e) { }
+        if (!lcCompanies.length) {
+          try {
+            const r = await fetch(`https://api.github.com/repos/${LC_REPO}/contents/?ref=${LC_BRANCH}`);
+            if (!r.ok) throw new Error('GitHub ' + r.status);
+            lcCompanies = (await r.json()).filter(x => x.type === 'dir').map(x => x.name);
+            localStorage.setItem(LC_CACHE_KEY, JSON.stringify({ t: Date.now(), list: lcCompanies }));
+          } catch (e) {
+            document.getElementById('lc-meta').textContent = "Couldn't load the company list from GitHub. You can still type an exact company name.";
+          }
+        }
+        document.getElementById('lc-companies').innerHTML = lcCompanies.map(n => `<option value="${lcEsc(n)}">`).join('');
+      }
+      lcRenderChips();
+    }
+
+    function lcMatch(name) {
+      const n = lcNorm(name);
+      if (!n) return null;
+      if (!lcCompanies.length) return name.trim();
+      return lcCompanies.find(c => lcNorm(c) === n)
+        || lcCompanies.find(c => lcNorm(c).startsWith(n) || n.startsWith(lcNorm(c)))
+        || null;
+    }
+
+    // Quick picks: companies already in the application pipeline that have a question list
+    function lcRenderChips() {
+      const el = document.getElementById('lc-chips');
+      const seen = new Set();
+      const picks = [];
+      (S.jobs || []).forEach(j => { const m = lcMatch(j.co); if (m && !seen.has(m)) { seen.add(m); picks.push(m); } });
+      el.innerHTML = picks.length
+        ? `<span class="lc-chips-label">FROM YOUR PIPELINE:</span>` + picks.map(c => `<span class="lc-chip" data-co="${lcEsc(c)}">${lcEsc(c)}</span>`).join('')
+        : '';
+      el.querySelectorAll('.lc-chip').forEach(ch => ch.onclick = () => { document.getElementById('lc-company').value = ch.dataset.co; lcLoad(); });
+    }
+
+    function lcParseCsv(text) {
+      const rows = []; let row = [], f = '', q = false;
+      for (let i = 0; i < text.length; i++) {
+        const c = text[i];
+        if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+        else if (c === '"') q = true;
+        else if (c === ',') { row.push(f); f = ''; }
+        else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+        else f += c;
+      }
+      if (f || row.length) { row.push(f); rows.push(row); }
+      const head = rows.shift() || [];
+      return rows.filter(r => r.length > 1).map(r => Object.fromEntries(head.map((h, i) => [h.trim(), (r[i] || '').trim()])));
+    }
+
+    async function lcLoad() {
+      const input = document.getElementById('lc-company').value;
+      const res = document.getElementById('lc-results');
+      const meta = document.getElementById('lc-meta');
+      if (!input.trim()) { res.innerHTML = '<div class="lc-status">Choose a company to see its questions.</div>'; return; }
+      const co = lcMatch(input);
+      if (!co) { meta.innerHTML = ''; res.innerHTML = `<div class="lc-status">No question list for “${lcEsc(input)}”. Pick a name from the dropdown suggestions.</div>`; return; }
+      document.getElementById('lc-company').value = co;
+      const file = document.getElementById('lc-period').value;
+      const path = `${encodeURIComponent(co)}/${encodeURIComponent(file)}`;
+      res.innerHTML = '<div class="lc-status">Loading questions…</div>';
+      try {
+        const r = await fetch(`https://raw.githubusercontent.com/${LC_REPO}/${LC_BRANCH}/${path}`);
+        if (!r.ok) throw new Error(r.status === 404 ? 'No list for this time window.' : 'GitHub ' + r.status);
+        lcRows = lcParseCsv(await r.text());
+        lcCurrent = co;
+        lcRender();
+      } catch (e) {
+        lcRows = []; meta.innerHTML = '';
+        res.innerHTML = `<div class="lc-status">Couldn't load questions for ${lcEsc(co)}: ${lcEsc(e.message)}</div>`;
+      }
+    }
+
+    function lcRender() {
+      if (!lcCurrent) return;
+      const diff = document.getElementById('lc-diff').value;
+      const rows = diff ? lcRows.filter(r => r.Difficulty === diff) : lcRows;
+      const cnt = (d) => lcRows.filter(r => r.Difficulty === d).length;
+      const folder = `https://github.com/${LC_REPO}/tree/${LC_BRANCH}/${encodeURIComponent(lcCurrent)}`;
+      document.getElementById('lc-meta').innerHTML =
+        `<strong style="color:var(--text)">${lcEsc(lcCurrent)}</strong> · ${lcRows.length} questions · ` +
+        `<span style="color:#47ffb3">${cnt('EASY')} easy</span> · <span style="color:var(--week3)">${cnt('MEDIUM')} medium</span> · ` +
+        `<span style="color:var(--accent2)">${cnt('HARD')} hard</span> · <a href="${folder}" target="_blank" rel="noopener">View on GitHub ↗</a>`;
+      const res = document.getElementById('lc-results');
+      if (!lcRows.length) { res.innerHTML = '<div class="lc-status">No questions tagged for this company in this time window. Try a longer window.</div>'; return; }
+      if (!rows.length) { res.innerHTML = '<div class="lc-status">No questions match this filter.</div>'; return; }
+      res.innerHTML = `<table class="lc-table"><thead><tr><th>#</th><th>Problem</th><th>Difficulty</th><th>Frequency</th><th>Topics</th></tr></thead><tbody>` +
+        rows.map((r, i) => {
+          const fq = Math.max(0, Math.min(100, parseFloat(r.Frequency) || 0));
+          const link = /^https:\/\/leetcode\.com\//.test(r.Link) ? r.Link : '#';
+          return `<tr><td style="color:var(--text-muted);font-family:'DM Mono',monospace;font-size:11px">${i + 1}</td>` +
+            `<td><a href="${lcEsc(link)}" target="_blank" rel="noopener">${lcEsc(r.Title)}</a></td>` +
+            `<td><span class="lc-diff ${lcEsc(r.Difficulty)}">${lcEsc(r.Difficulty)}</span></td>` +
+            `<td><div class="lc-freq"><div class="lc-freq-bar"><div class="lc-freq-fill" style="width:${fq}%"></div></div><span>${fq.toFixed(0)}</span></div></td>` +
+            `<td class="lc-topics">${lcEsc(r.Topics)}</td></tr>`;
+        }).join('') + '</tbody></table>';
+    }
+
   </script>
 </body>
 
