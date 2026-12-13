@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T14:32:51Z",
+ "updatedAt": "2026-12-13T14:58:32Z",
  "refreshEveryDays": 4,
  "sources": [
   {
@@ -43,7 +43,9 @@
    ],
    "amount": "$35M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 11,
+   "careersUrl": "https://jobs.ashbyhq.com/formal"
   },
   {
    "name": "Kora Security",
@@ -72,7 +74,9 @@
    ],
    "amount": "$20M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mint Security",
@@ -109,7 +113,9 @@
    "hiring": false,
    "amount": "$27M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Aikido Security",
@@ -131,7 +137,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Eon",
@@ -153,7 +161,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Method Security",
@@ -175,7 +185,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cyrebro AI",
@@ -197,7 +209,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Isomorph",
@@ -219,7 +233,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SpartanX",
@@ -256,7 +272,9 @@
    "hiring": false,
    "amount": "$1M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Inqase",
@@ -285,7 +303,9 @@
    ],
    "amount": "Undisclosed",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "AI-Z Group",
@@ -315,7 +335,9 @@
    ],
    "amount": "Undisclosed",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Dante Security",
@@ -350,7 +372,9 @@
    "hiring": false,
    "amount": "$10M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Sequent",
@@ -386,7 +410,9 @@
    "hiring": false,
    "amount": "$2.2M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Q.security",
@@ -422,7 +448,9 @@
    "hiring": false,
    "amount": "$12M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Metano",
@@ -458,7 +486,9 @@
    "hiring": false,
    "amount": "$12M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Extrordinas",
@@ -496,7 +526,9 @@
    "hiring": false,
    "amount": "$1.5M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Pretxt",
@@ -525,7 +557,9 @@
    ],
    "amount": "$5M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Helix",
@@ -561,7 +595,9 @@
    "hiring": false,
    "amount": "$6.2M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Bay",
@@ -596,7 +632,9 @@
    "hiring": true,
    "amount": "$37M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 13,
+   "careersUrl": "https://jobs.ashbyhq.com/bay"
   },
   {
    "name": "Dreeze",
@@ -632,7 +670,9 @@
    "hiring": false,
    "amount": "$33M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Ribon",
@@ -654,7 +694,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Sentra",
@@ -676,7 +718,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Corma",
@@ -713,7 +757,9 @@
    "hiring": false,
    "amount": "$125M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Daylight Security",
@@ -735,7 +781,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 36,
+   "careersUrl": "https://job-boards.greenhouse.io/daylightsecurity"
   },
   {
    "name": "Kindo",
@@ -757,7 +805,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Finite State",
@@ -779,7 +829,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 9,
+   "careersUrl": "https://job-boards.greenhouse.io/finitestate"
   },
   {
    "name": "StepSecurity",
@@ -815,7 +867,9 @@
    "hiring": false,
    "amount": "$20M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "WhiteMatter",
@@ -849,7 +903,9 @@
    "hiring": false,
    "amount": "$20M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Brava Security",
@@ -871,7 +927,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Matters.AI",
@@ -893,7 +951,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Vero Security",
@@ -929,7 +989,9 @@
    "hiring": false,
    "amount": "$11M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Rival Security",
@@ -964,7 +1026,9 @@
    "hiring": false,
    "amount": "$10M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Enginsight",
@@ -986,7 +1050,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Hardshell",
@@ -1022,7 +1088,9 @@
    "hiring": false,
    "amount": "$5M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Heal.dev",
@@ -1044,7 +1112,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CyberKord",
@@ -1066,7 +1136,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Endeem",
@@ -1102,7 +1174,9 @@
    "hiring": false,
    "amount": "$2.5M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Backgrounder",
@@ -1124,7 +1198,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Surelio",
@@ -1161,7 +1237,9 @@
    "hiring": false,
    "amount": "$1.2M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mave",
@@ -1197,7 +1275,9 @@
    "hiring": false,
    "amount": "$28M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Pluto Security",
@@ -1234,7 +1314,9 @@
    "hiring": false,
    "amount": "$34M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Osavul",
@@ -1263,7 +1345,9 @@
    ],
    "amount": "Undisclosed",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Upwind Security",
@@ -1285,7 +1369,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Armadin",
@@ -1307,7 +1393,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 34,
+   "careersUrl": "https://jobs.ashbyhq.com/armadin"
   },
   {
    "name": "Blackwall",
@@ -1329,7 +1417,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "&Truth",
@@ -1351,7 +1441,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Harmonic Security",
@@ -1373,7 +1465,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Reach Security",
@@ -1395,7 +1489,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 6,
+   "careersUrl": "https://jobs.ashbyhq.com/reach"
   },
   {
    "name": "Infisical",
@@ -1417,7 +1513,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 10,
+   "careersUrl": "https://jobs.ashbyhq.com/infisical"
   },
   {
    "name": "Hadrian",
@@ -1439,7 +1537,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "doxx.net",
@@ -1461,7 +1561,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Numeracle",
@@ -1483,7 +1585,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Rein Security",
@@ -1505,7 +1609,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Opsin",
@@ -1527,7 +1633,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Modelyo",
@@ -1549,7 +1657,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "iVerify",
@@ -1571,7 +1681,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 4,
+   "careersUrl": "https://jobs.ashbyhq.com/iverify"
   },
   {
    "name": "AvalonX",
@@ -1593,7 +1705,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Ultra Security",
@@ -1615,7 +1729,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Arms Cyber",
@@ -1637,7 +1753,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Indurex",
@@ -1659,7 +1777,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mintive",
@@ -1681,7 +1801,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 6,
+   "careersUrl": "https://jobs.ashbyhq.com/mintive"
   },
   {
    "name": "Northstar Security",
@@ -1703,7 +1825,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Guardare",
@@ -1725,7 +1849,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Asymptote Labs",
@@ -1761,7 +1887,9 @@
    "hiring": false,
    "amount": "$5.5M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 4,
+   "careersUrl": "https://jobs.ashbyhq.com/asymptotelabs"
   },
   {
    "name": "Fleuret AI",
@@ -1798,7 +1926,9 @@
    "hiring": false,
    "amount": "$4.5M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Hilt",
@@ -1835,7 +1965,9 @@
    "hiring": false,
    "amount": "$4.2M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CodeWall",
@@ -1857,7 +1989,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cygrid",
@@ -1893,7 +2027,9 @@
    "hiring": false,
    "amount": "$3M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Questor AI",
@@ -1915,7 +2051,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Zaperon",
@@ -1952,7 +2090,9 @@
    "hiring": false,
    "amount": "$750K",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Sunnies",
@@ -1974,7 +2114,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Rig Security",
@@ -2011,7 +2153,9 @@
    "hiring": false,
    "amount": "$12M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Outerlimit",
@@ -2047,7 +2191,9 @@
    "hiring": false,
    "amount": "$16M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Arcos",
@@ -2076,7 +2222,9 @@
    ],
    "amount": "$5.9M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Comp AI",
@@ -2105,7 +2253,9 @@
    ],
    "amount": "$34M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "AIUC",
@@ -2134,7 +2284,9 @@
    ],
    "amount": "$40M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Fortaegis Technologies",
@@ -2171,7 +2323,9 @@
    "hiring": false,
    "amount": "$50M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Enigmata",
@@ -2207,7 +2361,9 @@
    "hiring": false,
    "amount": "$6.5M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "HelmGuard",
@@ -2244,7 +2400,9 @@
    "hiring": false,
    "amount": "$7.3M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Lasso Security",
@@ -2281,7 +2439,9 @@
    "hiring": false,
    "amount": "$30M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "AIR Security",
@@ -2318,7 +2478,9 @@
    "hiring": false,
    "amount": "$50M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "xorlab",
@@ -2347,7 +2509,9 @@
    ],
    "amount": "$5.4M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Island",
@@ -2369,7 +2533,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 21,
+   "careersUrl": "https://job-boards.greenhouse.io/island"
   },
   {
    "name": "Cyera",
@@ -2391,7 +2557,9 @@
    "rounds": 6,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Exein",
@@ -2413,7 +2581,9 @@
    "rounds": 4,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "HiddenLayer",
@@ -2435,7 +2605,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 20,
+   "careersUrl": "https://job-boards.greenhouse.io/hiddenlayer"
   },
   {
    "name": "MIND",
@@ -2457,7 +2629,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Reco",
@@ -2479,7 +2653,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Guardio",
@@ -2501,7 +2677,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Huskeys",
@@ -2538,7 +2716,9 @@
    "hiring": false,
    "amount": "$27M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cymphony",
@@ -2560,7 +2740,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Hackuity",
@@ -2582,7 +2764,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Reality Defender",
@@ -2604,7 +2788,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "StrikeReady",
@@ -2626,7 +2812,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ZeroRisk",
@@ -2663,7 +2851,9 @@
    "hiring": false,
    "amount": "$10M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 2,
+   "careersUrl": "https://jobs.ashbyhq.com/zerorisk"
   },
   {
    "name": "RemoteThreat",
@@ -2685,7 +2875,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "FAZE Security",
@@ -2707,7 +2899,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Eve Security",
@@ -2744,7 +2938,9 @@
    "hiring": false,
    "amount": "$4.5M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Kontext",
@@ -2781,7 +2977,9 @@
    "hiring": false,
    "amount": "$4M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "TigerByte Cyber",
@@ -2803,7 +3001,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cavero Quantum",
@@ -2825,7 +3025,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Bynario",
@@ -2862,7 +3064,9 @@
    "hiring": false,
    "amount": "$2.5M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "LeoTrace",
@@ -2899,7 +3103,9 @@
    "hiring": false,
    "amount": "$2M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "OneClickComply",
@@ -2921,7 +3127,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Aeon",
@@ -2943,7 +3151,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "YiGe Cloud",
@@ -2965,7 +3175,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Horizon3.ai",
@@ -2987,7 +3199,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 196,
+   "careersUrl": "https://jobs.ashbyhq.com/horizon3ai"
   },
   {
    "name": "Alice",
@@ -3009,7 +3223,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Zenity",
@@ -3031,7 +3247,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Obsidian Security",
@@ -3053,7 +3271,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 16,
+   "careersUrl": "https://job-boards.greenhouse.io/obsidiansecurity"
   },
   {
    "name": "Oligo Security",
@@ -3075,7 +3295,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Above Security",
@@ -3097,7 +3319,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mindgard",
@@ -3133,7 +3357,9 @@
    "hiring": false,
    "amount": "$30M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Prevalent AI",
@@ -3155,7 +3381,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Arrakis Security",
@@ -3191,7 +3419,9 @@
    "hiring": false,
    "amount": "$8M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cytix",
@@ -3228,7 +3458,9 @@
    "hiring": false,
    "amount": "$7M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Loom Security",
@@ -3250,7 +3482,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Kazimi",
@@ -3287,7 +3521,9 @@
    "hiring": false,
    "amount": "$2.6M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "AegisAI",
@@ -3324,7 +3560,9 @@
    "hiring": false,
    "amount": "$36M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Glow",
@@ -3360,7 +3598,9 @@
    "hiring": false,
    "amount": "$100M",
    "rounds": 3,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 30,
+   "careersUrl": "https://jobs.ashbyhq.com/glow"
   },
   {
    "name": "StrongestLayer",
@@ -3397,7 +3637,9 @@
    "hiring": false,
    "amount": "$4.1M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Ossprey",
@@ -3426,7 +3668,9 @@
    ],
    "amount": "$2.6M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Neo Security",
@@ -3462,7 +3706,9 @@
    "hiring": false,
    "amount": "$75M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Empirical Security",
@@ -3499,7 +3745,9 @@
    "hiring": false,
    "amount": "$25M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 5,
+   "careersUrl": "https://jobs.ashbyhq.com/empirical-security"
   },
   {
    "name": "pQCee",
@@ -3536,7 +3784,9 @@
    "hiring": false,
    "amount": "$3.9M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Beacon Security",
@@ -3573,7 +3823,9 @@
    "hiring": false,
    "amount": "$13M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Oak",
@@ -3610,7 +3862,9 @@
    "hiring": false,
    "amount": "$60M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Spur Intelligence",
@@ -3632,7 +3886,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ThreatLocker",
@@ -3654,7 +3910,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Onyx Security",
@@ -3676,7 +3934,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Eye Security",
@@ -3698,7 +3958,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 27,
+   "careersUrl": "https://jobs.ashbyhq.com/eye-security"
   },
   {
    "name": "Valarian",
@@ -3720,7 +3982,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 11,
+   "careersUrl": "https://jobs.lever.co/valarian"
   },
   {
    "name": "Mate Security",
@@ -3757,7 +4021,9 @@
    "hiring": false,
    "amount": "$35M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Risk Ledger",
@@ -3779,7 +4045,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 11,
+   "careersUrl": "https://job-boards.greenhouse.io/riskledger"
   },
   {
    "name": "Hush Security",
@@ -3816,7 +4084,9 @@
    "hiring": false,
    "amount": "$30M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Twenty",
@@ -3838,7 +4108,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 37,
+   "careersUrl": "https://jobs.ashbyhq.com/twenty"
   },
   {
    "name": "Abstract Security",
@@ -3860,7 +4132,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cranium AI",
@@ -3882,7 +4156,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "QIZ Security",
@@ -3919,7 +4195,9 @@
    "hiring": false,
    "amount": "$17M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Pulse Security",
@@ -3956,7 +4234,9 @@
    "hiring": false,
    "amount": "$8M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Dawnguard",
@@ -3993,7 +4273,9 @@
    "hiring": false,
    "amount": "$3.3M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "8Layers",
@@ -4015,7 +4297,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ZeroDrift",
@@ -4044,7 +4328,9 @@
    ],
    "amount": "$10M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Dream Security",
@@ -4066,7 +4352,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Ent Security",
@@ -4088,7 +4376,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Straiker",
@@ -4110,7 +4400,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "A Security",
@@ -4147,7 +4439,9 @@
    "hiring": false,
    "amount": "$37M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Runlayer",
@@ -4169,7 +4463,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 20,
+   "careersUrl": "https://jobs.ashbyhq.com/runlayer"
   },
   {
    "name": "Aryon Security",
@@ -4206,7 +4502,9 @@
    "hiring": false,
    "amount": "$29M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Nebulock",
@@ -4228,7 +4526,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 9,
+   "careersUrl": "https://jobs.ashbyhq.com/nebulock"
   },
   {
    "name": "Pi Security",
@@ -4250,7 +4550,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 9,
+   "careersUrl": "https://jobs.ashbyhq.com/pi-security"
   },
   {
    "name": "Opal Security",
@@ -4272,7 +4574,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 10,
+   "careersUrl": "https://jobs.ashbyhq.com/opal"
   },
   {
    "name": "NeuralTrust",
@@ -4294,7 +4598,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "NewCore",
@@ -4316,7 +4622,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mitigata",
@@ -4338,7 +4646,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Magnitude",
@@ -4360,7 +4670,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Wultra",
@@ -4382,7 +4694,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Offroad",
@@ -4404,7 +4718,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Willow",
@@ -4426,7 +4742,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Tenet Security",
@@ -4463,7 +4781,9 @@
    "hiring": false,
    "amount": "$6M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Oplane",
@@ -4485,7 +4805,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Emphere",
@@ -4507,7 +4829,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "NanoCo",
@@ -4536,7 +4860,9 @@
    ],
    "amount": "$12M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Ocean",
@@ -4565,7 +4891,9 @@
    ],
    "amount": "$20M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Hacktron",
@@ -4602,7 +4930,9 @@
    "hiring": false,
    "amount": "$2.9M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Exaforce",
@@ -4624,7 +4954,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Frame Security",
@@ -4646,7 +4978,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "XBOW",
@@ -4668,7 +5002,9 @@
    "rounds": 4,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Geordie AI",
@@ -4690,7 +5026,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 12,
+   "careersUrl": "https://jobs.ashbyhq.com/geordieai"
   },
   {
    "name": "MokN",
@@ -4712,7 +5050,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "RevEng.AI",
@@ -4734,7 +5074,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Pillar Security",
@@ -4756,7 +5098,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Lastwall",
@@ -4778,7 +5122,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "White Circle",
@@ -4800,7 +5146,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Quantum Bridge Technologies",
@@ -4822,7 +5170,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "VirtualBrowser",
@@ -4844,7 +5194,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Boost Security",
@@ -4866,7 +5218,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Infrawatch",
@@ -4888,7 +5242,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Herd Security",
@@ -4910,7 +5266,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Orbik Cybersecurity",
@@ -4932,7 +5290,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CRACI",
@@ -4954,7 +5314,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Voxmind",
@@ -4976,7 +5338,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Artemis Security",
@@ -5013,7 +5377,9 @@
    "hiring": false,
    "amount": "$55M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Alien",
@@ -5042,7 +5408,9 @@
    ],
    "amount": "$7.1M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Spectrum Security",
@@ -5079,7 +5447,9 @@
    "hiring": false,
    "amount": "$19M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SignalFisher",
@@ -5101,7 +5471,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SCATR",
@@ -5123,7 +5495,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Trent AI",
@@ -5160,7 +5534,9 @@
    "hiring": false,
    "amount": "$13M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "General Analysis",
@@ -5197,7 +5573,9 @@
    "hiring": false,
    "amount": "$10M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Copperhelm",
@@ -5219,7 +5597,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Capsule Security",
@@ -5256,7 +5636,9 @@
    "hiring": false,
    "amount": "$7M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "AIM Intelligence",
@@ -5278,7 +5660,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SensorFu",
@@ -5300,7 +5684,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Almure",
@@ -5322,7 +5708,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Conntour",
@@ -5351,7 +5739,9 @@
    ],
    "amount": "$7M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Manifold Security",
@@ -5388,7 +5778,9 @@
    "hiring": false,
    "amount": "$8M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "TENEX.AI",
@@ -5410,7 +5802,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 44,
+   "careersUrl": "https://jobs.ashbyhq.com/tenex"
   },
   {
    "name": "Oasis Security",
@@ -5432,7 +5826,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cape",
@@ -5454,7 +5850,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 26,
+   "careersUrl": "https://jobs.ashbyhq.com/cape"
   },
   {
    "name": "WorkOS",
@@ -5476,7 +5874,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 27,
+   "careersUrl": "https://jobs.ashbyhq.com/workos"
   },
   {
    "name": "depthfirst",
@@ -5498,7 +5898,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 28,
+   "careersUrl": "https://jobs.ashbyhq.com/depthfirst"
   },
   {
    "name": "Linx Security",
@@ -5520,7 +5922,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Jazz Security",
@@ -5542,7 +5946,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Censys",
@@ -5564,7 +5970,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 21,
+   "careersUrl": "https://job-boards.greenhouse.io/censys"
   },
   {
    "name": "RunSybil",
@@ -5586,7 +5994,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "JetStream Security",
@@ -5608,7 +6018,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Native Security",
@@ -5630,7 +6042,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Qevlar AI",
@@ -5652,7 +6066,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Fig Security",
@@ -5674,7 +6090,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Clover Security",
@@ -5696,7 +6114,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Bold Security",
@@ -5718,7 +6138,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Eclypsium",
@@ -5740,7 +6162,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Corridor",
@@ -5777,7 +6201,9 @@
    "hiring": false,
    "amount": "$25M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Evervault",
@@ -5799,7 +6225,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 8,
+   "careersUrl": "https://jobs.ashbyhq.com/evervault"
   },
   {
    "name": "Scanner",
@@ -5821,7 +6249,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 1,
+   "careersUrl": "https://job-boards.greenhouse.io/scanner"
   },
   {
    "name": "1stProtect",
@@ -5843,7 +6273,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Tracebit",
@@ -5865,7 +6297,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 6,
+   "careersUrl": "https://jobs.ashbyhq.com/tracebit"
   },
   {
    "name": "Reclaim Security",
@@ -5887,7 +6321,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Escape",
@@ -5924,7 +6360,9 @@
    "hiring": false,
    "amount": "$18M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 6,
+   "careersUrl": "https://jobs.ashbyhq.com/escape"
   },
   {
    "name": "Allure Security",
@@ -5946,7 +6384,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ArmorCode",
@@ -5968,7 +6408,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 12,
+   "careersUrl": "https://job-boards.greenhouse.io/armorcode"
   },
   {
    "name": "Cleafy",
@@ -5990,7 +6432,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Onit Security",
@@ -6027,7 +6471,9 @@
    "hiring": false,
    "amount": "$11M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "VeryAI",
@@ -6049,7 +6495,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Phin Security",
@@ -6071,7 +6519,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Lupin & Holmes",
@@ -6093,7 +6543,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "GYALA",
@@ -6115,7 +6567,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Certiv",
@@ -6137,7 +6591,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cybervergent",
@@ -6159,7 +6615,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Quantro Security",
@@ -6181,7 +6639,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Vega Security",
@@ -6203,7 +6663,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "UpGuard",
@@ -6225,7 +6687,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 13,
+   "careersUrl": "https://jobs.ashbyhq.com/upguard"
   },
   {
    "name": "Zafran Security",
@@ -6247,7 +6711,9 @@
    "rounds": 4,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 26,
+   "careersUrl": "https://jobs.ashbyhq.com/zafran-security"
   },
   {
    "name": "GitGuardian",
@@ -6269,7 +6735,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cogent Security",
@@ -6291,7 +6759,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 54,
+   "careersUrl": "https://jobs.ashbyhq.com/cogent-security"
   },
   {
    "name": "RapidFort",
@@ -6313,7 +6783,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ORION Security",
@@ -6335,7 +6807,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "RADICL",
@@ -6357,7 +6831,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Prophet Security",
@@ -6379,7 +6855,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 10,
+   "careersUrl": "https://jobs.ashbyhq.com/prophet-security"
   },
   {
    "name": "Astelia",
@@ -6401,7 +6879,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Venice Security",
@@ -6423,7 +6903,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "VulnCheck",
@@ -6445,7 +6927,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 11,
+   "careersUrl": "https://job-boards.greenhouse.io/vulncheck"
   },
   {
    "name": "Nucleus Security",
@@ -6467,7 +6951,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Kasada",
@@ -6489,7 +6975,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Backslash Security",
@@ -6511,7 +6999,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Nullify",
@@ -6533,7 +7023,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Copla",
@@ -6555,7 +7047,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ZAST.AI",
@@ -6577,7 +7071,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Claroty",
@@ -6599,7 +7095,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Torq",
@@ -6621,7 +7119,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 37,
+   "careersUrl": "https://job-boards.greenhouse.io/torq"
   },
   {
    "name": "WitnessAI",
@@ -6643,7 +7143,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 10,
+   "careersUrl": "https://jobs.ashbyhq.com/witnessai"
   },
   {
    "name": "Outtake",
@@ -6665,7 +7167,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 15,
+   "careersUrl": "https://jobs.ashbyhq.com/outtake"
   },
   {
    "name": "Memcyco",
@@ -6687,7 +7191,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Project Eleven",
@@ -6723,7 +7229,9 @@
    "hiring": false,
    "amount": "$20M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 3,
+   "careersUrl": "https://jobs.ashbyhq.com/projecteleven"
   },
   {
    "name": "CloudSEK",
@@ -6745,7 +7253,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 16,
+   "careersUrl": "https://job-boards.greenhouse.io/cloudsek"
   },
   {
    "name": "BlueFlag Security",
@@ -6781,7 +7291,9 @@
    "hiring": false,
    "amount": "$17M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Zepo Intelligence",
@@ -6803,7 +7315,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mesh Security",
@@ -6825,7 +7339,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Symbiotic Security",
@@ -6847,7 +7363,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Furl",
@@ -6869,7 +7387,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "NetBird",
@@ -6891,7 +7411,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 15,
+   "careersUrl": "https://jobs.ashbyhq.com/netbird"
   },
   {
    "name": "AiStrike",
@@ -6913,7 +7435,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Fencer",
@@ -6935,7 +7459,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CyberNut",
@@ -6957,7 +7483,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 2,
+   "careersUrl": "https://jobs.ashbyhq.com/cybernut"
   },
   {
    "name": "Asymmetric Security",
@@ -6979,7 +7507,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "IntelliGRC",
@@ -7001,7 +7531,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Aisy",
@@ -7023,7 +7555,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Saviynt",
@@ -7045,7 +7579,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 62,
+   "careersUrl": "https://jobs.lever.co/saviynt"
   },
   {
    "name": "7AI",
@@ -7067,7 +7603,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Verkada",
@@ -7089,7 +7627,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 350,
+   "careersUrl": "https://job-boards.greenhouse.io/verkada"
   },
   {
    "name": "Axiado",
@@ -7111,7 +7651,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Adaptive Security",
@@ -7133,7 +7675,9 @@
    "rounds": 4,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 13,
+   "careersUrl": "https://jobs.ashbyhq.com/adaptivesecurity"
   },
   {
    "name": "Act Security",
@@ -7170,7 +7714,9 @@
    "hiring": false,
    "amount": "$40M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 5,
+   "careersUrl": "https://jobs.ashbyhq.com/act-security"
   },
   {
    "name": "Echo",
@@ -7192,7 +7738,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "imper.ai",
@@ -7214,7 +7762,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Prime Security",
@@ -7236,7 +7786,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Lumia Security",
@@ -7258,7 +7810,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SandGrain",
@@ -7280,7 +7834,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Multifactor",
@@ -7302,7 +7858,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "EVERTRUST",
@@ -7324,7 +7882,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Paramify",
@@ -7346,7 +7906,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Equixly",
@@ -7368,7 +7930,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Logpresso",
@@ -7390,7 +7954,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cognna",
@@ -7412,7 +7978,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Dux Security",
@@ -7434,7 +8002,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Helmet Security",
@@ -7456,7 +8026,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Saporo",
@@ -7478,7 +8050,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Zynap",
@@ -7500,7 +8074,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "TestMachine",
@@ -7522,7 +8098,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cyphlens",
@@ -7544,7 +8122,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Gambit Cyber",
@@ -7566,7 +8146,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Quantum Defen5e",
@@ -7588,7 +8170,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Soverli",
@@ -7610,7 +8194,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Ciphero",
@@ -7632,7 +8218,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mirror Security",
@@ -7654,7 +8242,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Wodan AI",
@@ -7676,7 +8266,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Gardiyan",
@@ -7698,7 +8290,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Anetac",
@@ -7720,7 +8314,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Goldilock",
@@ -7742,7 +8338,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Realm.Security",
@@ -7764,7 +8362,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Grayscale Security",
@@ -7786,7 +8386,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Grizzle Technology",
@@ -7808,7 +8410,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Armis",
@@ -7830,7 +8434,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Sweet Security",
@@ -7852,7 +8458,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 8,
+   "careersUrl": "https://job-boards.greenhouse.io/sweetsecurity"
   },
   {
    "name": "Tenzai",
@@ -7874,7 +8482,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Doppel",
@@ -7896,7 +8506,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 19,
+   "careersUrl": "https://job-boards.greenhouse.io/doppel"
   },
   {
    "name": "Apono",
@@ -7918,7 +8530,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SpecterOps",
@@ -7940,7 +8554,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 5,
+   "careersUrl": "https://job-boards.greenhouse.io/specterops"
   },
   {
    "name": "Bedrock Data",
@@ -7962,7 +8578,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Truffle Security",
@@ -7984,7 +8602,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Teleskope",
@@ -8006,7 +8626,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 8,
+   "careersUrl": "https://jobs.ashbyhq.com/teleskope"
   },
   {
    "name": "Nudge Security",
@@ -8028,7 +8650,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 6,
+   "careersUrl": "https://jobs.ashbyhq.com/nudgesecurity"
   },
   {
    "name": "Opti",
@@ -8050,7 +8674,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Oleria",
@@ -8072,7 +8698,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Humanix",
@@ -8094,7 +8722,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CodeNotary",
@@ -8116,7 +8746,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "NetFoundry",
@@ -8138,7 +8770,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Flare",
@@ -8160,7 +8794,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Feroot Security",
@@ -8182,7 +8818,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "LISA",
@@ -8204,7 +8842,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Blast Security",
@@ -8226,7 +8866,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Malanta",
@@ -8248,7 +8890,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Seezo",
@@ -8270,7 +8914,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Japan Cyber Defense",
@@ -8292,7 +8938,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Secure.com",
@@ -8314,7 +8962,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Liminal Security",
@@ -8336,7 +8986,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Rilevera",
@@ -8358,7 +9010,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Miamin",
@@ -8380,7 +9034,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Sublime Security",
@@ -8402,7 +9058,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ConductorOne",
@@ -8424,7 +9082,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Filigran",
@@ -8446,7 +9106,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 17,
+   "careersUrl": "https://jobs.ashbyhq.com/filigran"
   },
   {
    "name": "Oneleet",
@@ -8468,7 +9130,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 10,
+   "careersUrl": "https://jobs.ashbyhq.com/oneleet"
   },
   {
    "name": "Defakto",
@@ -8490,7 +9154,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Keycard",
@@ -8512,7 +9178,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "OneLayer",
@@ -8534,7 +9202,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Conceal",
@@ -8556,7 +9226,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Conifers",
@@ -8578,7 +9250,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Reflectiz",
@@ -8600,7 +9274,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Glide Identity",
@@ -8622,7 +9298,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CyberRidge",
@@ -8644,7 +9322,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Sitehop",
@@ -8666,7 +9346,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "LuxQuanta",
@@ -8688,7 +9370,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Arcjet",
@@ -8725,7 +9409,9 @@
    "hiring": false,
    "amount": "$8.3M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CybaVerse",
@@ -8747,7 +9433,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Ploy",
@@ -8769,7 +9457,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Talion Cyber Security",
@@ -8791,7 +9481,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "VeriQuantix",
@@ -8813,7 +9505,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Vaultys",
@@ -8835,7 +9529,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CBRX",
@@ -8857,7 +9553,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Irregular",
@@ -8879,7 +9577,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 12,
+   "careersUrl": "https://jobs.ashbyhq.com/irregular"
   },
   {
    "name": "Remedio",
@@ -8901,7 +9601,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cato Networks",
@@ -8923,7 +9625,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 120,
+   "careersUrl": "https://job-boards.greenhouse.io/catonetworks"
   },
   {
    "name": "Koi Security",
@@ -8945,7 +9649,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Descope",
@@ -8967,7 +9673,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 8,
+   "careersUrl": "https://job-boards.greenhouse.io/descope"
   },
   {
    "name": "Sola Security",
@@ -9004,7 +9712,9 @@
    "hiring": false,
    "amount": "$35M",
    "rounds": 2,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Terra Security",
@@ -9026,7 +9736,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "FireCompass",
@@ -9048,7 +9760,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mondoo",
@@ -9070,7 +9784,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 3,
+   "careersUrl": "https://jobs.ashbyhq.com/mondoo"
   },
   {
    "name": "Red Access",
@@ -9092,7 +9808,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Prelude Security",
@@ -9129,7 +9847,9 @@
    "hiring": false,
    "amount": "$16M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cerby",
@@ -9151,7 +9871,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Silent Push",
@@ -9173,7 +9895,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Simbian",
@@ -9195,7 +9919,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Fabrix Security",
@@ -9217,7 +9943,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Akto",
@@ -9239,7 +9967,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "revel8",
@@ -9261,7 +9991,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Scalekit",
@@ -9283,7 +10015,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Unit 221B",
@@ -9305,7 +10039,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SafeHill",
@@ -9327,7 +10063,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Seemplicity",
@@ -9349,7 +10087,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "1Kosmos",
@@ -9371,7 +10111,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Approov",
@@ -9393,7 +10135,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Vanta",
@@ -9415,7 +10159,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 49,
+   "careersUrl": "https://jobs.ashbyhq.com/vanta"
   },
   {
    "name": "HeroDevs",
@@ -9437,7 +10183,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Noma Security",
@@ -9459,7 +10207,9 @@
    "rounds": 4,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Axonius",
@@ -9481,7 +10231,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 19,
+   "careersUrl": "https://job-boards.greenhouse.io/axonius"
   },
   {
    "name": "Safe Security",
@@ -9503,7 +10255,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Wallarm",
@@ -9525,7 +10279,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "BlinkOps",
@@ -9547,7 +10303,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Dropzone AI",
@@ -9569,7 +10327,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 9,
+   "careersUrl": "https://job-boards.greenhouse.io/dropzoneai"
   },
   {
    "name": "Legion Security",
@@ -9591,7 +10351,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Promptfoo",
@@ -9613,7 +10375,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Zip Security",
@@ -9635,7 +10399,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Seal Security",
@@ -9657,7 +10423,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Root Evidence",
@@ -9679,7 +10447,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "AirMDR",
@@ -9701,7 +10471,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Command Zero",
@@ -9723,7 +10495,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cyata",
@@ -9745,7 +10519,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Tonic Security",
@@ -9767,7 +10543,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "RunReveal",
@@ -9789,7 +10567,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "North Pole Security",
@@ -9811,7 +10591,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Whisper",
@@ -9833,7 +10615,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Zama",
@@ -9855,7 +10639,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Guardz",
@@ -9877,7 +10663,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 2,
+   "careersUrl": "https://job-boards.greenhouse.io/guardz"
   },
   {
    "name": "Zero Networks",
@@ -9899,7 +10687,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Swimlane",
@@ -9921,7 +10711,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Hypernative",
@@ -9943,7 +10735,9 @@
    "rounds": 3,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Maze",
@@ -9965,7 +10759,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Trustifi",
@@ -9987,7 +10783,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ThreatSpike",
@@ -10009,7 +10807,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Impart Security",
@@ -10031,7 +10831,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Circumvent",
@@ -10053,7 +10855,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "OX Security",
@@ -10075,7 +10879,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Theom",
@@ -10097,7 +10903,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Pixee",
@@ -10119,7 +10927,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "BreachRx",
@@ -10141,7 +10951,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ClearVector",
@@ -10163,7 +10975,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "StackHawk",
@@ -10185,7 +10999,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Clarity",
@@ -10207,7 +11023,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Unbound",
@@ -10229,7 +11047,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Tesseral",
@@ -10251,7 +11071,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CodeAnt AI",
@@ -10273,7 +11095,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "GoTrust",
@@ -10295,7 +11119,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Chainguard",
@@ -10317,7 +11143,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 100,
+   "careersUrl": "https://job-boards.greenhouse.io/chainguard"
   },
   {
    "name": "Tailscale",
@@ -10339,7 +11167,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 90,
+   "careersUrl": "https://job-boards.greenhouse.io/tailscale"
   },
   {
    "name": "Veza",
@@ -10361,7 +11191,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cyberhaven",
@@ -10383,7 +11215,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 33,
+   "careersUrl": "https://jobs.ashbyhq.com/cyberhaven"
   },
   {
    "name": "Endor Labs",
@@ -10405,7 +11239,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 35,
+   "careersUrl": "https://job-boards.greenhouse.io/endorlabs"
   },
   {
    "name": "Portnox",
@@ -10427,7 +11263,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cynomi",
@@ -10449,7 +11287,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Aurascape",
@@ -10471,7 +11311,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Push Security",
@@ -10493,7 +11335,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Sekoia",
@@ -10515,7 +11359,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SquareX",
@@ -10537,7 +11383,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "AuthMind",
@@ -10559,7 +11407,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Miggo Security",
@@ -10581,7 +11431,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Jericho Security",
@@ -10603,7 +11455,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Manifest",
@@ -10625,7 +11479,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 6,
+   "careersUrl": "https://job-boards.greenhouse.io/manifest"
   },
   {
    "name": "Scamnetic",
@@ -10647,7 +11503,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Prowler",
@@ -10669,7 +11527,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cy4Data Labs",
@@ -10691,7 +11551,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "NetRise",
@@ -10713,7 +11575,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Augur",
@@ -10735,7 +11599,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SixMap",
@@ -10757,7 +11623,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Virtue AI",
@@ -10779,7 +11647,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Spektion",
@@ -10801,7 +11671,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Kenzo Security",
@@ -10823,7 +11695,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Andromeda Security",
@@ -10845,7 +11719,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ReliaQuest",
@@ -10867,7 +11743,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Pentera",
@@ -10889,7 +11767,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "360 Privacy",
@@ -10911,7 +11791,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Coalition",
@@ -10933,7 +11815,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 34,
+   "careersUrl": "https://job-boards.greenhouse.io/coalition"
   },
   {
    "name": "GetReal Security",
@@ -10955,7 +11839,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "RAD Security",
@@ -10977,7 +11863,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Knostic",
@@ -10999,7 +11887,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "AIceberg",
@@ -11021,7 +11911,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Charm Security",
@@ -11043,7 +11935,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SplxAI",
@@ -11065,7 +11959,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Neural Defend",
@@ -11087,7 +11983,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Drata",
@@ -11109,7 +12007,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 5,
+   "careersUrl": "https://jobs.ashbyhq.com/drata"
   },
   {
    "name": "Tines",
@@ -11131,7 +12031,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 35,
+   "careersUrl": "https://job-boards.greenhouse.io/tines"
   },
   {
    "name": "Semgrep",
@@ -11153,7 +12055,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 17,
+   "careersUrl": "https://jobs.ashbyhq.com/semgrep"
   },
   {
    "name": "Mimic",
@@ -11175,7 +12079,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Blockaid",
@@ -11197,7 +12103,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SGNL",
@@ -11219,7 +12127,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Riot",
@@ -11241,7 +12151,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Andesite",
@@ -11263,7 +12175,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 6,
+   "careersUrl": "https://job-boards.greenhouse.io/andesite"
   },
   {
    "name": "Edera",
@@ -11285,7 +12199,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Dreadnode",
@@ -11307,7 +12223,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Whalebone",
@@ -11329,7 +12247,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Archipelo",
@@ -11351,7 +12271,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Singulr AI",
@@ -11373,7 +12295,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "MirrorTab",
@@ -11395,7 +12319,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Gomboc AI",
@@ -11417,7 +12343,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Jscrambler",
@@ -11439,7 +12367,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ThreatMate",
@@ -11461,7 +12391,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Orchid Security",
@@ -11483,7 +12415,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mitiga",
@@ -11505,7 +12439,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Seraphic Security",
@@ -11527,7 +12463,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Clutch Security",
@@ -11549,7 +12487,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Token Security",
@@ -11571,7 +12511,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 5,
+   "careersUrl": "https://job-boards.greenhouse.io/tokensecurity"
   },
   {
    "name": "BforeAI",
@@ -11593,7 +12535,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Fudo Security",
@@ -11615,7 +12559,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Backline",
@@ -11637,7 +12583,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "DryRun Security",
@@ -11659,7 +12607,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Axoflow",
@@ -11681,7 +12631,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Spikerz",
@@ -11703,7 +12655,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Staris",
@@ -11725,7 +12679,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Frenos",
@@ -11747,7 +12703,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Astrix Security",
@@ -11769,7 +12727,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Tuskira",
@@ -11791,7 +12751,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "System Two Security",
@@ -11813,7 +12775,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Netacea",
@@ -11835,7 +12799,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ETHIACK",
@@ -11857,7 +12823,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Wald.ai",
@@ -11879,7 +12847,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cyvore",
@@ -11901,7 +12871,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Senteon",
@@ -11923,7 +12895,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Halcyon",
@@ -11945,7 +12919,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 13,
+   "careersUrl": "https://job-boards.greenhouse.io/halcyon"
   },
   {
    "name": "Prompt Security",
@@ -11967,7 +12943,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Twine Security",
@@ -11989,7 +12967,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Trustero",
@@ -12011,7 +12991,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ZITADEL",
@@ -12033,7 +13015,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Viso Trust",
@@ -12055,7 +13039,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Embed Security",
@@ -12077,7 +13063,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SurePath AI",
@@ -12099,7 +13087,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Corgea",
@@ -12121,7 +13111,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CyberTIX",
@@ -12143,7 +13135,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "HUMAN Security",
@@ -12165,7 +13159,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 10,
+   "careersUrl": "https://jobs.ashbyhq.com/human"
   },
   {
    "name": "Concentric AI",
@@ -12187,7 +13183,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Trail Security",
@@ -12209,7 +13207,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Stream.Security",
@@ -12231,7 +13231,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cyber Guru",
@@ -12253,7 +13255,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "inforcer",
@@ -12275,7 +13279,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "watchTowr",
@@ -12297,7 +13303,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "DeNexus",
@@ -12319,7 +13327,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CYRISMA",
@@ -12341,7 +13351,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ContraForce",
@@ -12363,7 +13375,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "EdgeBit",
@@ -12385,7 +13399,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Vidoc Security Lab",
@@ -12407,7 +13423,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Polymer",
@@ -12429,7 +13447,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Start Left Security",
@@ -12451,7 +13471,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Melius Cyber",
@@ -12473,7 +13495,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Picus Security",
@@ -12495,7 +13519,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 14,
+   "careersUrl": "https://jobs.lever.co/picus"
   },
   {
    "name": "Intezer",
@@ -12517,7 +13543,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Aembit",
@@ -12539,7 +13567,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "EasyDMARC",
@@ -12561,7 +13591,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "BlackCloak",
@@ -12583,7 +13615,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "P0 Security",
@@ -12605,7 +13639,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Tamnoon",
@@ -12627,7 +13663,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "RunSafe Security",
@@ -12649,7 +13687,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Patrowl",
@@ -12671,7 +13711,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Metabase Q",
@@ -12693,7 +13735,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Operant AI",
@@ -12715,7 +13759,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Acuvity",
@@ -12737,7 +13783,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "DefectDojo",
@@ -12759,7 +13807,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Blackpanda",
@@ -12781,7 +13831,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "c/side",
@@ -12803,7 +13855,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Patchstack",
@@ -12825,7 +13879,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Element Security",
@@ -12847,7 +13903,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Hydden",
@@ -12869,7 +13927,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "American Binary",
@@ -12891,7 +13951,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Abnormal Security",
@@ -12913,7 +13975,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Protect AI",
@@ -12935,7 +13999,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Anjuna",
@@ -12957,7 +14023,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Axiad",
@@ -12979,7 +14047,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 8,
+   "careersUrl": "https://job-boards.greenhouse.io/axiad"
   },
   {
    "name": "Uniqkey",
@@ -13001,7 +14071,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cribl",
@@ -13023,7 +14095,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 74,
+   "careersUrl": "https://jobs.ashbyhq.com/cribl"
   },
   {
    "name": "Dazz",
@@ -13045,7 +14119,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Lineaje",
@@ -13067,7 +14143,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Lakera",
@@ -13089,7 +14167,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Cytactic",
@@ -13111,7 +14191,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ZeroTier",
@@ -13133,7 +14215,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CultureAI",
@@ -13155,7 +14239,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Heeler Security",
@@ -13177,7 +14263,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Protexxa",
@@ -13199,7 +14287,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "PureCyber",
@@ -13221,7 +14311,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Evo Security",
@@ -13243,7 +14335,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mamori",
@@ -13265,7 +14359,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Endari",
@@ -13287,7 +14383,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "FenixPyre",
@@ -13309,7 +14407,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Zymbit",
@@ -13331,7 +14431,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "GovSky",
@@ -13353,7 +14455,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "FoxIO",
@@ -13375,7 +14479,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Huntress",
@@ -13397,7 +14503,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 49,
+   "careersUrl": "https://job-boards.greenhouse.io/huntress"
   },
   {
    "name": "ThreatModeler",
@@ -13419,7 +14527,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "PQShield",
@@ -13441,7 +14551,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 5,
+   "careersUrl": "https://job-boards.greenhouse.io/pqshield"
   },
   {
    "name": "YesWeHack",
@@ -13463,7 +14575,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Entro Security",
@@ -13485,7 +14599,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Aim Security",
@@ -13507,7 +14623,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "XONA",
@@ -13529,7 +14647,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Pomerium",
@@ -13551,7 +14671,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "AuthZed",
@@ -13573,7 +14695,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 5,
+   "careersUrl": "https://jobs.ashbyhq.com/authzed"
   },
   {
    "name": "GoPlus Security",
@@ -13595,7 +14719,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Pyte",
@@ -13617,7 +14743,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Wiz",
@@ -13639,7 +14767,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "TXOne Networks",
@@ -13661,7 +14791,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "strongDM",
@@ -13683,7 +14815,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Traceable AI",
@@ -13705,7 +14839,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "LayerX Security",
@@ -13727,7 +14863,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SOCRadar",
@@ -13749,7 +14887,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Bolster",
@@ -13771,7 +14911,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 2,
+   "careersUrl": "https://jobs.lever.co/bolster"
   },
   {
    "name": "Blackwell Security",
@@ -13793,7 +14935,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "DeepKeep",
@@ -13815,7 +14959,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Averlon",
@@ -13837,7 +14983,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Apex Security",
@@ -13859,7 +15007,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Niobium Microsystems",
@@ -13881,7 +15031,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Insane Cyber",
@@ -13903,7 +15055,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "HoundDog.ai",
@@ -13925,7 +15079,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "QBird",
@@ -13947,7 +15103,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Periphery",
@@ -13969,7 +15127,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Resonance Security",
@@ -13991,7 +15151,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Corelight",
@@ -14013,7 +15175,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 12,
+   "careersUrl": "https://job-boards.greenhouse.io/corelight"
   },
   {
    "name": "Anvilogic",
@@ -14035,7 +15199,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Sprinto",
@@ -14057,7 +15223,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Permiso Security",
@@ -14079,7 +15247,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Vorlon",
@@ -14101,7 +15271,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Apptega",
@@ -14123,7 +15295,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "StealthMole",
@@ -14145,7 +15319,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "TrojAI",
@@ -14167,7 +15343,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Amplifier Security",
@@ -14189,7 +15367,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Arch0",
@@ -14211,7 +15391,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Coro",
@@ -14233,7 +15415,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Nozomi Networks",
@@ -14255,7 +15439,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 30,
+   "careersUrl": "https://job-boards.greenhouse.io/nozominetworks"
   },
   {
    "name": "BigID",
@@ -14277,7 +15463,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 14,
+   "careersUrl": "https://job-boards.greenhouse.io/bigid"
   },
   {
    "name": "Todyl",
@@ -14299,7 +15487,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "CyberSaint",
@@ -14321,7 +15511,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "BINARLY",
@@ -14343,7 +15535,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Sprocket Security",
@@ -14365,7 +15559,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 5,
+   "careersUrl": "https://job-boards.greenhouse.io/sprocketsecurity"
   },
   {
    "name": "Tarsal",
@@ -14387,7 +15583,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Leen",
@@ -14409,7 +15607,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "SydeLabs",
@@ -14431,7 +15631,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Nuke From Orbit",
@@ -14453,7 +15655,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Bugcrowd",
@@ -14475,7 +15679,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "LightBeam.ai",
@@ -14497,7 +15703,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "IONIX",
@@ -14519,7 +15727,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "LimaCharlie",
@@ -14541,7 +15751,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Permit.io",
@@ -14563,7 +15775,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Tenchi Security",
@@ -14585,7 +15799,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "KTrust",
@@ -14607,7 +15823,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Silence Laboratories",
@@ -14629,7 +15847,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "FuzzLand",
@@ -14651,7 +15871,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Mobai",
@@ -14673,7 +15895,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "ESProfiler",
@@ -14695,7 +15919,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Enkrypt AI",
@@ -14717,7 +15943,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Dapple Security",
@@ -14739,7 +15967,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Device Authority",
@@ -14761,7 +15991,9 @@
    "rounds": 2,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "1.security",
@@ -14783,7 +16015,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Silverfort",
@@ -14805,7 +16039,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Aqua Security",
@@ -14827,7 +16063,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Bastille Networks",
@@ -14849,7 +16087,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Incognia",
@@ -14871,7 +16111,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Vicarius",
@@ -14893,7 +16135,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Reken",
@@ -14915,7 +16159,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Kusari",
@@ -14937,7 +16183,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "HEAL Security",
@@ -14959,7 +16207,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Vigilant Ops",
@@ -14981,7 +16231,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Coana",
@@ -15003,7 +16255,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "GuardDog AI",
@@ -15025,7 +16279,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "OutKept",
@@ -15047,7 +16303,9 @@
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
-   "hiring": false
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "QNu Labs",
@@ -15076,7 +16334,9 @@
    ],
    "amount": "$21M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Bloom Security",
@@ -15105,7 +16365,9 @@
    ],
    "amount": "$20M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Balance Theory",
@@ -15134,7 +16396,9 @@
    ],
    "amount": "$19M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Overwatch Data",
@@ -15163,7 +16427,9 @@
    ],
    "amount": "$15M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Arpio",
@@ -15192,7 +16458,9 @@
    ],
    "amount": "$15M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Discern Security",
@@ -15221,7 +16489,9 @@
    ],
    "amount": "$13M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Apate.AI",
@@ -15250,7 +16520,9 @@
    ],
    "amount": "$8.2M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "QuoIntelligence",
@@ -15279,7 +16551,9 @@
    ],
    "amount": "$8M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Enclave",
@@ -15308,7 +16582,9 @@
    ],
    "amount": "$6M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Flamingo",
@@ -15337,7 +16613,9 @@
    ],
    "amount": "$4.5M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Clarity Systems",
@@ -15366,7 +16644,9 @@
    ],
    "amount": "$4.4M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Secludy",
@@ -15395,7 +16675,9 @@
    ],
    "amount": "$4M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "FriskAI",
@@ -15424,7 +16706,9 @@
    ],
    "amount": "$3.6M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "MindFort",
@@ -15453,7 +16737,9 @@
    ],
    "amount": "$3M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "InfoHawk",
@@ -15482,7 +16768,9 @@
    ],
    "amount": "$2.2M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Molt AI",
@@ -15511,7 +16799,9 @@
    ],
    "amount": "$1M",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Beelzebub",
@@ -15540,7 +16830,9 @@
    ],
    "amount": "Undisclosed",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Xentra",
@@ -15569,7 +16861,9 @@
    ],
    "amount": "Undisclosed",
    "rounds": 1,
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
   }
  ]
 }

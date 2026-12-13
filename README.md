@@ -5,7 +5,7 @@ A job search command center that runs as two static pages, with nothing to build
 - **`index.html`**: the desktop app
 - **`mobile.html`**: the phone app, with a bottom tab bar
 - **`manifest.json`**: lets you add the mobile page to your home screen
-- **`data/cyber-startups.json`**: the Cyber Startups list, refreshed every 4 days by **`scripts/update_cyber_startups.py`** through a GitHub Actions workflow
+- **`data/cyber-startups.json`** and **`data/cyber-startup-jobs.json`**: the Cyber Startups list and their open jobs, refreshed every 4 days by **`scripts/update_cyber_startups.py`** through a GitHub Actions workflow
 
 Sign-in and data sync use Supabase, so your pipeline, tasks and settings follow you between desktop and mobile. The AI features call the Claude API directly from your browser with your own API key.
 
@@ -39,7 +39,7 @@ Sign-in and data sync use Supabase, so your pipeline, tasks and settings follow 
 | Contact Finder | ✅ | ✅ | Finds recruiters and hiring managers using Hunter.io and Claude web search |
 | My Network | ✅ | ✅ | Import your LinkedIn connections CSV to see who you know at each company |
 | Daily Digest | ✅ | ✅ | Emails you new jobs from your saved searches every morning, scored and ranked (needs the Supabase Edge Function) |
-| **🚀 Cyber Startups** | ✅ | ✅ | Recently funded cybersecurity startups, refreshed every 4 days (see below) |
+| **🚀 Cyber Startups** | ✅ | ✅ | Recently funded cybersecurity startups and their open jobs, refreshed every 4 days (see below) |
 | RSAC 2026 Exhibitors | ✅ | | Searchable list of RSAC 2026 exhibitors |
 
 ### AI tools (needs a Claude API key)
@@ -75,9 +75,11 @@ Sign-in and data sync use Supabase, so your pipeline, tasks and settings follow 
 
 - The data comes from two public trackers, [New Market Pitch](https://newmarketpitch.com/blogs/news/cybersecurity-list-deals) and [Funded Startups Daily](https://www.fundedstartupsdaily.com/raises/cybersecurity/), merged into one row per company with its latest round. The page shows when the list was last updated.
 - Filter by time window (30 days to all time), stage, focus area (AI security, identity, cloud and so on), country and **hiring only**. Search by company, investor or founder, and sort by newest, biggest raise or name.
-- Each startup has **🔍 Find jobs**, which runs the portal's own job search for that company, plus links to LinkedIn jobs, the company website and the funding news.
+- Each startup has **🔍 Find jobs**, which runs the portal's own job search for that company, plus links to LinkedIn jobs, its careers page, the company website and the funding news.
+- **💼 Openings** (the second tab) lists the open jobs at these startups, read directly from their job boards (Greenhouse, Ashby, Lever, Workable). Filter by role type (senior and leadership, AI and ML, engineering, security and research, product, go-to-market), posting date, company and **remote only**, or search by title, team or location. **Apply & track** opens the posting and adds it to your pipeline as "applied". A startup's **💼 N openings** badge jumps straight to its jobs.
+- Not every startup is covered: some don't use one of those job boards, and some boards can't be matched safely. Each match is verified (see `scripts/startup_jobs.py`) so you don't get jobs from a different company with a similar name, such as "Zip" instead of "Zip Security".
 
-**How the refresh works:** [`scripts/update_cyber_startups.py`](scripts/update_cyber_startups.py) reads both sources and writes [`data/cyber-startups.json`](data/cyber-startups.json). The GitHub Actions workflow [`update-cyber-startups.yml`](.github/workflows/update-cyber-startups.yml) runs it on days 1, 5, 9, … 29 of each month (every 4 days; GitHub's scheduler can't count days across months) and commits the new file. If a source can't be read, that source's entries from the previous run are kept. To refresh by hand, open the repo's **Actions** tab → *Update cybersecurity startups* → **Run workflow**, or run `python3 scripts/update_cyber_startups.py` locally. GitHub pauses scheduled workflows in repos with no activity for 60 days; re-enable it from the Actions tab if that happens.
+**How the refresh works:** [`scripts/update_cyber_startups.py`](scripts/update_cyber_startups.py) reads both sources and writes [`data/cyber-startups.json`](data/cyber-startups.json), then [`scripts/startup_jobs.py`](scripts/startup_jobs.py) collects the openings into [`data/cyber-startup-jobs.json`](data/cyber-startup-jobs.json). Job boards it has already found are re-read every run; startups without one are re-checked every 4 weeks. The GitHub Actions workflow [`update-cyber-startups.yml`](.github/workflows/update-cyber-startups.yml) runs it on days 1, 5, 9, … 29 of each month (every 4 days; GitHub's scheduler can't count days across months) and commits the new file. If a source can't be read, that source's entries from the previous run are kept. To refresh by hand, open the repo's **Actions** tab → *Update cybersecurity startups* → **Run workflow**, or run `python3 scripts/update_cyber_startups.py` locally. GitHub pauses scheduled workflows in repos with no activity for 60 days; re-enable it from the Actions tab if that happens.
 
 **💻 LeetCode by Company** loads question lists from [liquidslr/leetcode-company-wise-problems](https://github.com/liquidslr/leetcode-company-wise-problems), which covers 470+ companies and is built from LeetCode's company tags. It doesn't need an API key.
 

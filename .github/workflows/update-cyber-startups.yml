@@ -1,6 +1,6 @@
 name: Update cybersecurity startups
 
-# Refreshes data/cyber-startups.json for the portal's "Cyber Startups" page.
+# Refreshes data/cyber-startups.json and data/cyber-startup-jobs.json for the portal's "Cyber Startups" page.
 # Cron can't count days across months, so this runs on days 1, 5, 9, … 29 of each month
 # (every 4 days, with a 2–4 day gap at month end). Run it any time from the Actions tab.
 on:
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -31,13 +31,13 @@ jobs:
 
       - name: Commit if it changed
         run: |
-          if git diff --quiet -- data/cyber-startups.json; then
+          if git diff --quiet -- data/; then
             echo "No changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data/cyber-startups.json
+          git add data/cyber-startups.json data/cyber-startup-jobs.json
           git commit -m "Update cybersecurity startups list ($(date -u +%Y-%m-%d))"
           git pull --rebase --autostash origin main
           git push origin HEAD:main

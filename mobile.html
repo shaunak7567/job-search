@@ -4106,6 +4106,16 @@
     .cs-act { display: inline-block; font-size: 11px; padding: 5px 10px; border-radius: 5px; border: 1px solid var(--border); background: var(--surface2); color: var(--text); text-decoration: none; cursor: pointer; font-family: 'DM Sans', sans-serif; margin: 0 4px 4px 0; white-space: nowrap; }
     .cs-act.primary { background: var(--accent); color: #000; border-color: var(--accent); font-weight: 600; }
     .cs-more { width: 100%; margin-top: 10px; padding: 10px; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 13px; cursor: pointer; }
+    .cs-tabs { display: flex; gap: 6px; margin-bottom: 12px; }
+    .cs-tab { background: var(--surface2); border: 1px solid var(--border); color: var(--text); padding: 8px 14px; border-radius: 20px; font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 13px; cursor: pointer; }
+    .cs-tab span { font-family: 'DM Mono', monospace; font-size: 11px; opacity: .7; font-weight: 400; }
+    .cs-tab.on { background: #47ffb3; color: #000; border-color: #47ffb3; }
+    .cs-open-n { display: inline-block; font-size: 10px; padding: 2px 7px; border-radius: 3px; font-family: 'DM Mono', monospace; background: rgba(71, 255, 179, .12); color: #47ffb3; border: 1px solid rgba(71, 255, 179, .3); cursor: pointer; margin: 0 3px 3px 0; vertical-align: middle; font-weight: 700; }
+    .cs-jtitle { font-weight: 600; font-size: 14px; color: var(--text); text-decoration: none; }
+    .cs-jtitle:hover { color: var(--accent); }
+    .cs-act.done { opacity: .6; }
+    .cs-tab { flex: 1; padding: 10px; }
+    .cs-jcard { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
     .cs-check { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text); white-space: nowrap; }
 
     .cs-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
@@ -4323,9 +4333,13 @@
       <!-- CYBER STARTUPS -->
       <div class="screen" id="sc-startups">
         <div class="sec-title" style="margin-bottom:6px">🚀 CYBER STARTUPS</div>
-        <div class="sec-sub">Cybersecurity startups that just raised money. Tap 🔍 Find jobs to search openings at any of them.</div>
+        <div class="sec-sub">Cybersecurity startups that just raised money, and their open jobs. Both refresh every 4 days.</div>
         <div class="cs-updated" id="cs-updated"></div>
-        <div class="cs-bar">
+        <div class="cs-tabs">
+          <button class="cs-tab on" id="cs-tab-co" onclick="csSetMode('co')">🚀 Startups <span id="cs-n-co"></span></button>
+          <button class="cs-tab" id="cs-tab-jobs" onclick="csSetMode('jobs')">💼 Openings <span id="cs-n-jobs"></span></button>
+        </div>
+        <div class="cs-bar" id="cs-bar-co">
           <input class="cs-inp" id="cs-q" placeholder="Search company, focus, investor…" oninput="csFilterChanged()">
             <select class="cs-sel" id="cs-days" onchange="csFilterChanged()">
               <option value="30">Last 30 days</option>
@@ -4343,6 +4357,32 @@
               <option value="name">A–Z</option>
             </select>
             <label class="cs-check"><input type="checkbox" id="cs-hiring" onchange="csFilterChanged()"> Hiring only</label>
+            <label class="cs-check"><input type="checkbox" id="cs-hasjobs" onchange="csFilterChanged()"> Has openings</label>
+        </div>
+        <div class="cs-bar" id="cs-bar-jobs" style="display:none">
+          <input class="cs-inp" id="cs-jq" placeholder="Search title, team, company or location…" oninput="csFilterChanged()">
+          <select class="cs-sel" id="cs-jrole" onchange="csFilterChanged()">
+            <option value="">All roles</option>
+            <option value="senior">Senior & leadership (Staff, Principal, Lead, Head…)</option>
+            <option value="aiml">AI & ML</option>
+            <option value="eng">Engineering</option>
+            <option value="sec">Security & research</option>
+            <option value="product">Product & design</option>
+            <option value="gtm">Sales, marketing & customer</option>
+          </select>
+          <select class="cs-sel" id="cs-jdays" onchange="csFilterChanged()">
+            <option value="7">Posted in the last 7 days</option>
+            <option value="30">Last 30 days</option>
+            <option value="90">Last 90 days</option>
+            <option value="0" selected>Any time</option>
+          </select>
+          <select class="cs-sel" id="cs-jco" onchange="csFilterChanged()"><option value="">All companies</option></select>
+          <select class="cs-sel" id="cs-jsort" onchange="csFilterChanged()">
+            <option value="newest">Newest first</option>
+            <option value="company">By company</option>
+            <option value="raise">Biggest raise first</option>
+          </select>
+          <label class="cs-check"><input type="checkbox" id="cs-jremote" onchange="csFilterChanged()"> Remote only</label>
         </div>
         <div class="cs-count" id="cs-count"></div>
         <div id="cs-results"></div>
@@ -7206,6 +7246,7 @@ async function mIpAskDoubt() {
     const CS_MOBILE = true;
     const CS_PAGE = CS_MOBILE ? 40 : 100;
     let csData = null, csLoading = null, csShown = CS_PAGE;
+    let csJobs = null, csMode = 'co', csByName = {};
     const csEsc = (x) => String(x ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const csMonths = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     function csDateLabel(d) {
@@ -7232,9 +7273,15 @@ async function mIpAskDoubt() {
       if (!csLoading) csLoading = (async () => {
         document.getElementById('cs-results').innerHTML = '<div class="cs-status">Loading startups…</div>';
         try {
-          const r = await fetch('data/cyber-startups.json', { cache: 'no-cache' });
+          const [r, rj] = await Promise.all([
+            fetch('data/cyber-startups.json', { cache: 'no-cache' }),
+            fetch('data/cyber-startup-jobs.json', { cache: 'no-cache' }).catch(() => null),
+          ]);
           if (!r.ok) throw new Error('HTTP ' + r.status);
           csData = await r.json();
+          try { csJobs = rj && rj.ok ? await rj.json() : null; } catch (e) { csJobs = null; }
+          csByName = {};
+          (csData.startups || []).forEach(x => { csByName[x.name] = x; });
           csFillFilters();
           csRender();
         } catch (e) {
@@ -7251,6 +7298,12 @@ async function mIpAskDoubt() {
       opts('cs-focus', count(s => s.category), 'All focus areas');
       opts('cs-country', count(s => s.country), 'All countries');
       const order = ['Pre-Seed', 'Seed', 'Series A', 'Series B', 'Series C', 'Series D+ / Growth', 'Other / Undisclosed'];
+      document.getElementById('cs-n-co').textContent = list.length;
+      const jl = csJobs?.jobs || [];
+      document.getElementById('cs-n-jobs').textContent = jl.length;
+      if (!jl.length) document.getElementById('cs-tab-jobs').style.display = 'none';
+      const coN = {}; jl.forEach(j => { coN[j.company] = (coN[j.company] || 0) + 1; });
+      opts('cs-jco', Object.entries(coN).sort((a, b) => a[0].localeCompare(b[0])), 'All companies');
       opts('cs-stage', count(s => csStageGroup(s.stage)).sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0])), 'All stages');
       const upd = csData.updatedAt ? new Date(csData.updatedAt) : null;
       const srcs = (csData.sources || []).map(x => `<a href="${csEsc(csSafeUrl(x.url))}" target="_blank" rel="noopener">${csEsc(x.name)}</a>${x.ok ? '' : ' (not reachable last time, showing earlier data)'}`).join(' · ');
@@ -7261,13 +7314,14 @@ async function mIpAskDoubt() {
     function csFilters() {
       const v = (id) => document.getElementById(id)?.value || '';
       return { q: v('cs-q').trim().toLowerCase(), stage: v('cs-stage'), focus: v('cs-focus'), country: v('cs-country'), days: +v('cs-days') || 0,
-        hiring: !!document.getElementById('cs-hiring')?.checked, sort: v('cs-sort') || 'newest' };
+        hiring: !!document.getElementById('cs-hiring')?.checked, hasJobs: !!document.getElementById('cs-hasjobs')?.checked, sort: v('cs-sort') || 'newest' };
     }
 
     function csFilterChanged() { csShown = CS_PAGE; csRender(); }
 
     function csRender() {
       if (!csData) return;
+      if (csMode === 'jobs') return csRenderJobs();
       const f = csFilters();
       const now = Date.now();
       let rows = (csData.startups || []).filter(s => {
@@ -7275,6 +7329,7 @@ async function mIpAskDoubt() {
         if (f.focus && s.category !== f.focus) return false;
         if (f.country && s.country !== f.country) return false;
         if (f.hiring && !s.hiring) return false;
+        if (f.hasJobs && !s.openings) return false;
         if (f.days) { const t = csDateValue(s.date) || csDateValue(s.firstSeen); if (now - t > f.days * 864e5) return false; }
         if (f.q) {
           const hay = [s.name, s.description, s.category, s.investors, s.founder, s.country, s.region, (s.signals || []).join(' ')].join(' ').toLowerCase();
@@ -7298,12 +7353,14 @@ async function mIpAskDoubt() {
       const li = `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(s.name)}`;
       return `<button class="cs-act primary" onclick="csFindJobs(${i})">🔍 Find jobs</button>` +
         `<a class="cs-act" href="${li}" target="_blank" rel="noopener">LinkedIn jobs ↗</a>` +
+        (csSafeUrl(s.careersUrl) ? `<a class="cs-act" href="${csEsc(s.careersUrl)}" target="_blank" rel="noopener">Careers ↗</a>` : '') +
         (web ? `<a class="cs-act" href="${csEsc(web)}" target="_blank" rel="noopener">Website ↗</a>` : '') +
         (ann ? `<a class="cs-act" href="${csEsc(ann)}" target="_blank" rel="noopener">News ↗</a>` : '');
     }
 
     function csBadges(s) {
-      return (s.hiring ? '<span class="cs-tag hiring">Hiring</span>' : '') +
+      return (s.openings ? `<span class="cs-open-n" data-co="${csEsc(s.name)}" onclick="csShowCompanyJobs(this.dataset.co)">💼 ${s.openings} opening${s.openings > 1 ? 's' : ''}</span>` : '') +
+        (s.hiring ? '<span class="cs-tag hiring">Hiring</span>' : '') +
         (s.signals || []).slice(0, 3).map(x => `<span class="cs-tag">${csEsc(x)}</span>`).join('') +
         (s.rounds > 1 ? `<span class="cs-tag">${s.rounds} rounds</span>` : '');
     }
@@ -7335,6 +7392,119 @@ async function mIpAskDoubt() {
         <div class="cs-acts">${csLinks(s, i)}</div></div>`).join('');
     }
     let csVisible = [];
+
+
+    // ── Openings mode ──
+    const CS_ROLES = {
+      senior: /\b(staff|principal|lead|head|director|vp|vice president|chief|architect|distinguished|fellow)\b/i,
+      aiml: /\b(ai|ml|machine learning|llm|genai|data scien\w*|applied scien\w*|research scien\w*|deep learning|nlp)\b/i,
+      eng: /\b(engineer\w*|developer|architect|sre|devops|software|backend|back-end|frontend|front-end|full[- ]?stack|platform|infrastructure)\b/i,
+      sec: /\b(secur\w*|threat\w*|vulnerab\w*|detection|red team|pentest\w*|penetration|malware|soc|incident|analyst|research\w*)\b/i,
+      product: /\b(product|design\w*|ux|ui)\b/i,
+      gtm: /\b(sales|account (exec\w*|manager)|sdr|bdr|marketing|growth|partner\w*|customer|solutions?|revenue|channel)\b/i,
+    };
+
+    function csSetMode(mode) {
+      csMode = mode;
+      document.getElementById('cs-tab-co').classList.toggle('on', mode === 'co');
+      document.getElementById('cs-tab-jobs').classList.toggle('on', mode === 'jobs');
+      document.getElementById('cs-bar-co').style.display = mode === 'co' ? '' : 'none';
+      document.getElementById('cs-bar-jobs').style.display = mode === 'jobs' ? '' : 'none';
+      csShown = CS_PAGE;
+      csRender();
+    }
+
+    function csShowCompanyJobs(name) {
+      document.getElementById('cs-jco').value = name;
+      ['cs-jq', 'cs-jrole'].forEach(id => { document.getElementById(id).value = ''; });
+      document.getElementById('cs-jdays').value = '0';
+      document.getElementById('cs-jremote').checked = false;
+      csSetMode('jobs');
+    }
+
+    function csRenderJobs() {
+      const v = (id) => document.getElementById(id)?.value || '';
+      const q = v('cs-jq').trim().toLowerCase(), role = v('cs-jrole'), days = +v('cs-jdays') || 0, co = v('cs-jco'), sort = v('cs-jsort');
+      const remote = !!document.getElementById('cs-jremote')?.checked;
+      const now = Date.now();
+      let rows = (csJobs?.jobs || []).filter(j => {
+        if (co && j.company !== co) return false;
+        if (remote && !j.remote) return false;
+        if (role && !CS_ROLES[role].test(j.title + ' ' + (role === 'senior' ? '' : j.department || ''))) return false;
+        if (days && (!j.posted || now - new Date(j.posted).getTime() > days * 864e5)) return false;
+        if (q && !q.split(/\s+/).every(w => [j.title, j.department, j.company, j.location].join(' ').toLowerCase().includes(w))) return false;
+        return true;
+      });
+      if (sort === 'company') rows = rows.slice().sort((a, b) => a.company.localeCompare(b.company) || (b.posted || '').localeCompare(a.posted || ''));
+      else if (sort === 'raise') rows = rows.slice().sort((a, b) => (csByName[b.company]?.amountUsd || 0) - (csByName[a.company]?.amountUsd || 0));
+      const cos = new Set(rows.map(j => j.company)).size;
+      document.getElementById('cs-count').textContent = `${rows.length} opening${rows.length === 1 ? '' : 's'} at ${cos} startup${cos === 1 ? '' : 's'}`;
+      const res = document.getElementById('cs-results');
+      if (!rows.length) { res.innerHTML = '<div class="cs-status">No openings match these filters.</div>'; return; }
+      csVisibleJobs = rows.slice(0, csShown);
+      const more = rows.length > csShown ? `<button class="cs-more" onclick="csShown+=CS_PAGE;csRender()">Show more (${rows.length - csShown} left)</button>` : '';
+      res.innerHTML = (CS_MOBILE ? csJobCards(csVisibleJobs) : csJobTable(csVisibleJobs)) + more;
+    }
+    let csVisibleJobs = [];
+
+    function csTracked(url) { return (S.jobs || []).some(x => x.jurl === url); }
+
+    function csJobActions(j, i) {
+      const url = csSafeUrl(j.url);
+      const tracked = url && csTracked(url);
+      return (url ? `<button class="cs-act primary${tracked ? ' done' : ''}" onclick="csApply(${i})">${tracked ? '✓ In pipeline' : 'Apply & track'}</button>` : '') +
+        (url ? `<a class="cs-act" href="${csEsc(url)}" target="_blank" rel="noopener">View posting ↗</a>` : '');
+    }
+
+    function csCoLine(j) {
+      const s = csByName[j.company];
+      return `${csEsc(j.company)}${s ? ` · ${csEsc(s.stage || '')}${s.amountUsd ? ' ' + csEsc(s.amount) : ''}` : ''}`;
+    }
+
+    function csPosted(d) {
+      if (!d) return '—';
+      const days = Math.floor((Date.now() - new Date(d).getTime()) / 864e5);
+      return days <= 0 ? 'Today' : days === 1 ? 'Yesterday' : days < 30 ? `${days} days ago` : csDateLabel(d);
+    }
+
+    function csJobTable(rows) {
+      return `<div class="cs-scroll"><table class="cs-table"><thead><tr><th>Role</th><th>Company</th><th>Location</th><th>Posted</th><th></th></tr></thead><tbody>` +
+        rows.map((j, i) => `<tr>
+          <td class="cs-co"><a class="cs-jtitle" href="${csEsc(csSafeUrl(j.url))}" target="_blank" rel="noopener">${csEsc(j.title)}</a>
+            ${j.department ? `<div class="cs-sub">${csEsc(j.department)}</div>` : ''}</td>
+          <td><div class="cs-name" style="font-size:13px">${csEsc(j.company)}</div><div class="cs-sub">${csCoLine(j).replace(csEsc(j.company) + ' · ', '')}</div></td>
+          <td class="cs-sub">${j.workplace ? `<span class="cs-tag${j.remote ? ' hiring' : ''}">${csEsc(j.workplace)}</span> ` : ''}${csEsc(j.location || '—')}</td>
+          <td class="cs-sub" style="white-space:nowrap">${csPosted(j.posted)}</td>
+          <td class="cs-acts">${csJobActions(j, i)}</td></tr>`).join('') + '</tbody></table></div>';
+    }
+
+    function csJobCards(rows) {
+      return rows.map((j, i) => `<div class="cs-jcard">
+        <a class="cs-jtitle" href="${csEsc(csSafeUrl(j.url))}" target="_blank" rel="noopener">${csEsc(j.title)}</a>
+        <div class="cs-sub" style="margin-top:3px">${csCoLine(j)}</div>
+        <div class="cs-sub">${j.workplace ? `<span class="cs-tag${j.remote ? ' hiring' : ''}">${csEsc(j.workplace)}</span> ` : ''}${csEsc(j.location || '—')} · ${csPosted(j.posted)}${j.department ? ' · ' + csEsc(j.department) : ''}</div>
+        <div class="cs-acts" style="margin-top:8px">${csJobActions(j, i)}</div></div>`).join('');
+    }
+
+    // Open the posting and add it to the pipeline, like Apply in Find Jobs
+    function csApply(i) {
+      const j = csVisibleJobs[i];
+      const url = j && csSafeUrl(j.url);
+      if (!url) return;
+      window.open(url, '_blank', 'noopener');
+      if (csTracked(url)) { toast('Already in your pipeline'); return; }
+      const s = csByName[j.company];
+      const fu = new Date(); fu.setDate(fu.getDate() + 5);
+      S.jobs.push({
+        id: Date.now().toString(), co: j.company, role: j.title, stage: 'applied', loc: j.remote ? 'Remote' : (j.location || ''),
+        dateApp: new Date().toISOString().slice(0, 10), fu: fu.toISOString().slice(0, 10), sal: '', jurl: url, li: '', jd: '',
+        notes: `Via Cyber Startups${s ? ` · ${s.stage || ''} ${s.amountUsd ? s.amount : ''} (${csDateLabel(s.date)})` : ''}`.trim(),
+        contacts: [], interviews: [], aiPkg: null, ts: Date.now(),
+      });
+      save(); updateStats();
+      toast(`✓ ${j.company} added to your pipeline`);
+      csRender();
+    }
 
     // Hand the company over to the portal's own job search
     function csFindJobs(i) {

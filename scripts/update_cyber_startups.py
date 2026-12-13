@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Refresh data/cyber-startups.json: recently funded cybersecurity startups.
+"""Refresh data/cyber-startups.json (recently funded cybersecurity startups)
+and data/cyber-startup-jobs.json (their open jobs; see startup_jobs.py).
 
 Sources (public pages, read once per run):
   - New Market Pitch: https://newmarketpitch.com/blogs/news/cybersecurity-list-deals
@@ -20,6 +21,9 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'data' / 'cyber-startups.json'
+JOBS_OUT = ROOT / 'data' / 'cyber-startup-jobs.json'
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import startup_jobs  # noqa: E402
 UA = 'Mozilla/5.0 (compatible; JobHunt3000-startup-list/1.0; personal job search; runs every 4 days)'
 
 NMP = {'id': 'nmp', 'name': 'New Market Pitch', 'url': 'https://newmarketpitch.com/blogs/news/cybersecurity-list-deals'}
@@ -214,7 +218,13 @@ def main():
         print('ERROR: no startups parsed from any source; leaving the existing file unchanged', file=sys.stderr)
         return 1
 
+    # Open jobs at these startups, from their public job boards (also sets openings / careersUrl on each)
+    jobs, boards = startup_jobs.collect(startups, key, JOBS_OUT, today)
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    JOBS_OUT.write_text(json.dumps({'updatedAt': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+                                    'count': len(jobs), 'companies': sum(1 for s in startups if s.get('openings')),
+                                    'jobs': jobs, 'boards': boards}, ensure_ascii=False, separators=(',', ':')) + '\n')
+    print(f'Wrote {len(jobs)} openings at {sum(1 for s in startups if s.get("openings"))} startups to {JOBS_OUT.relative_to(ROOT)}')
     data = {'updatedAt': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
             'refreshEveryDays': 4, 'sources': status, 'count': len(startups), 'startups': startups}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n')
