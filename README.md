@@ -48,6 +48,12 @@ Sign-in and data sync use Supabase, so your pipeline, tasks and settings follow 
 | AI Tools | ✅ | ✅ | Run the resume, cover letter and outreach generators on their own; upload your LinkedIn PDF and base resume |
 | Research Bot | ✅ | ✅ | Floating chat with live web search for company culture, news, salary and interview process |
 
+### Settings
+
+| Feature | Desktop | Mobile | What it does |
+|---|:-:|:-:|---|
+| **🔑 API Keys** | Sidebar → Settings, or the 👤 menu | 👤 menu, or AI tab → "Manage all API keys" | Add, change or clear every service key in one place, and move them between devices with a setup code |
+
 ### Interview prep
 
 | Feature | Desktop | Mobile | What it does |
@@ -115,10 +121,22 @@ In **Settings → Pages**, publish from the `main` branch, `/ (root)` folder. Th
 
 ### 3. API keys
 
-Paste your keys into the app. They're saved in your browser, not in this repo:
+Open **🔑 API Keys**: on desktop it's under Settings in the sidebar or in the 👤 menu; on mobile it's in the 👤 menu or at the top of the AI tab. It has one card per service:
 
-- **Claude API key**: the ✨ AI Tools page on desktop, or the AI tab on mobile. Used by every AI feature, including the Interview Prep Hub.
-- **RapidAPI, Adzuna and Hunter.io keys**: the setup boxes in Find Jobs.
+| Service | Used by |
+|---|---|
+| Claude (Anthropic) | AI Package, AI Tools, Match Score, Research Bot, Contact Finder search, Interview Prep Hub |
+| RapidAPI, JSearch | Find Jobs, RSAC exhibitor job lookups |
+| Adzuna (App ID and App key) | Extra job coverage in Find Jobs |
+| Hunter.io | Contact Finder emails |
+
+Each card shows whether a key is saved (with its last 4 characters), and lets you save, replace or clear it, with a link to where you get one. The older key boxes in Find Jobs and AI Tools still work and stay in step with this page.
+
+Keys are saved **only in that browser**, not in your synced account or this repo, so each device needs its own copy. To copy them to your phone:
+
+1. On desktop, open 🔑 API Keys and click **Copy setup code**.
+2. Send the code to yourself, for example in a note to self. It contains your actual keys, so don't share it.
+3. On your phone, open 🔑 API Keys, paste the code and tap **Import**. Then delete the note.
 
 ### 4. Daily Digest (optional)
 

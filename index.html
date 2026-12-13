@@ -5428,6 +5428,39 @@
     @keyframes varPulse{0%{box-shadow:0 0 0 0 rgba(71,255,179,.5)}100%{box-shadow:0 0 0 8px rgba(71,255,179,0)}}
     @keyframes varPulse{0%{box-shadow:0 0 0 0 rgba(71,255,179,.4)}100%{box-shadow:0 0 0 8px rgba(71,255,179,0)}}
 
+
+    /* ─── API KEYS PAGE ─── */
+    .ak-intro { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 18px; margin-bottom: 18px; font-size: 13px; line-height: 1.6; color: var(--text-muted); }
+    .ak-intro strong { color: var(--text); }
+    .ak-summary { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--accent); margin-bottom: 12px; }
+    .ak-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .ak-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px; }
+    .ak-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+    .ak-name { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+    .ak-used { font-size: 11px; color: var(--text-muted); line-height: 1.5; }
+    .ak-badge { flex-shrink: 0; font-size: 10px; padding: 3px 8px; border-radius: 3px; font-family: 'DM Mono', monospace; font-weight: 600; white-space: nowrap; }
+    .ak-badge.ok { background: rgba(71, 255, 179, 0.1); color: #47ffb3; }
+    .ak-badge.part { background: rgba(255, 159, 71, 0.12); color: var(--week3); }
+    .ak-badge.none { background: var(--surface2); color: var(--text-muted); }
+    .ak-label { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--text-muted); font-family: 'DM Mono', monospace; margin: 8px 0 4px; }
+    .ak-inp-row { display: flex; gap: 6px; }
+    .ak-inp { flex: 1; min-width: 0; background: var(--surface2); border: 1px solid var(--border); border-radius: 5px; padding: 8px 12px; color: var(--text); font-family: 'DM Mono', monospace; font-size: 12px; outline: none; }
+    .ak-inp:focus { border-color: var(--text-muted); }
+    .ak-eye { background: var(--surface2); border: 1px solid var(--border); border-radius: 5px; padding: 0 10px; cursor: pointer; opacity: .6; }
+    .ak-eye.on { opacity: 1; border-color: var(--accent); }
+    .ak-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 12px; }
+    .ak-btn { border: none; padding: 7px 16px; border-radius: 5px; font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 12px; cursor: pointer; }
+    .ak-btn.primary { background: var(--accent); color: #000; }
+    .ak-btn.danger { background: none; border: 1px solid rgba(255, 71, 71, 0.35); color: var(--accent2); }
+    .ak-btn.ghost { background: var(--surface2); border: 1px solid var(--border); color: var(--text); }
+    .ak-btn:hover { opacity: .85; }
+    .ak-link { font-size: 11px; color: var(--accent3); margin-left: auto; }
+    .ak-cost { font-size: 11px; color: var(--text-muted); font-family: 'DM Mono', monospace; margin-top: 8px; }
+    .ak-section-title { font-family: 'Bebas Neue', sans-serif; font-size: 18px; letter-spacing: 2px; margin: 6px 0 8px; }
+    .ak-code { width: 100%; min-height: 64px; background: var(--surface2); border: 1px solid var(--border); border-radius: 5px; padding: 8px 12px; color: var(--text); font-family: 'DM Mono', monospace; font-size: 11px; outline: none; resize: vertical; margin: 8px 0; }
+    .ak-note { font-size: 12px; color: var(--text-muted); line-height: 1.6; }
+    .ak-note code { font-family: 'DM Mono', monospace; background: var(--surface2); padding: 1px 5px; border-radius: 3px; color: var(--accent); }
+
   </style>
 </head>
 
@@ -5505,6 +5538,7 @@
           <div class="user-dropdown" id="user-dropdown">
             <div class="ud-email" id="ud-email-full"></div>
             <button class="ud-btn" onclick="toggleUserDropdown();switchView('aitools')">✨ AI Tools & Profile</button>
+            <button class="ud-btn" onclick="toggleUserDropdown();switchView('apikeys')">🔑 API Keys</button>
             <button class="ud-btn danger" onclick="signOut()">↪ Sign Out</button>
           </div>
         </div>
@@ -5601,6 +5635,12 @@
           </div>
           <div class="nav-item" data-view="interview" onclick="switchView('interview')">
             <div class="dot" style="background:#47ffb3"></div>🎓 Interview Prep Hub
+          </div>
+        </div>
+        <div class="nav-label">Settings</div>
+        <div style="padding:0 8px 8px">
+          <div class="nav-item" data-view="apikeys" onclick="switchView('apikeys')">
+            <div class="dot" style="background:var(--accent)"></div>🔑 API Keys
           </div>
         </div>
       </nav>
@@ -5917,6 +5957,36 @@
         </div>
       </div>
 
+        <!-- API KEYS VIEW -->
+        <div class="view" id="view-apikeys">
+          <div class="view-header">
+            <div class="view-title" style="color:var(--accent)">🔑 API KEYS</div>
+            <div class="view-sub">Add, change or remove the keys for every service the portal uses, all in one place.</div>
+          </div>
+          <div class="ak-intro">
+            Keys are saved <strong>only in this browser</strong>. They aren't stored in your synced account, so each device needs its own copy.
+            To move them to your phone, use <strong>Copy setup code</strong> below. The boxes in Find Jobs and AI Tools still work and stay in step with this page.
+          </div>
+          <div class="ak-summary" id="ak-summary"></div>
+          <div class="ak-grid" id="ak-list"></div>
+
+          <div class="ak-card" style="margin-bottom:14px">
+            <div class="ak-section-title">📲 Move keys to another device</div>
+            <div class="ak-note">Copy a setup code here, then paste it into 🔑 API Keys on your other device. The code contains your actual keys, so send it only to yourself, for example in a note to self, and delete it afterwards.</div>
+            <textarea class="ak-code" id="ak-code" placeholder="Paste a setup code (starts with JH3KEYS:) to import it here…" spellcheck="false"></textarea>
+            <div class="ak-actions" style="margin-top:0">
+              <button class="ak-btn ghost" onclick="akCopyCode()">Copy setup code</button>
+              <button class="ak-btn primary" onclick="akImportCode()">Import pasted code</button>
+            </div>
+          </div>
+
+          <div class="ak-card">
+            <div class="ak-section-title">📧 Daily Digest keys</div>
+            <div class="ak-note">The Daily Digest runs on Supabase's servers rather than in your browser, so its keys (RapidAPI, Anthropic, Resend) are set as Supabase secrets from the terminal, for example
+              <code>supabase secrets set RESEND_API_KEY=…</code>. See the setup box in ✨ AI Tools → Daily Digest.</div>
+          </div>
+        </div>
+
         <!-- AI TOOLS VIEW -->
         <div class="view" id="view-aitools">
           <div class="view-header">
@@ -6180,6 +6250,7 @@
             <div class="view-sub">Live job search across LinkedIn, Indeed, Glassdoor & 100+ boards. Click Apply → opens
               posting + auto-adds to your pipeline.</div>
           </div>
+          <div class="ak-note" style="margin:-6px 0 14px">Need to change a saved key? Go to <a href="#" style="color:var(--accent3)" onclick="switchView('apikeys');return false">🔑 API Keys</a>.</div>
 
           <!-- API KEY SETUP -->
           <div class="jd-setup" id="jd-setup-box">
@@ -7984,7 +8055,7 @@ JD: ${job.jd.slice(0, 2000)}`;
     }
 
     // ─── NAV ──────────────────────────────────────────────────────
-    function switchView(v) { document.querySelectorAll('.view').forEach(x => x.classList.remove('active')); document.querySelectorAll('.nav-item').forEach(x => x.classList.remove('active')); document.getElementById('view-' + v).classList.add('active'); document.querySelector(`[data-view="${v}"]`)?.classList.add('active'); if (v === 'overview') { renderOvWeeks(); updateStats(); renderAlerts(); } if (v === 'pipeline') renderPipeline(); if (v === 'discover') initDiscovery(); if (v === 'aitools') initAITools(); if (v === 'rsac') renderRsac(); if (v === 'leetcode') initLeetcode(); if (v === 'interview') initInterviewPrep(); }
+    function switchView(v) { document.querySelectorAll('.view').forEach(x => x.classList.remove('active')); document.querySelectorAll('.nav-item').forEach(x => x.classList.remove('active')); document.getElementById('view-' + v).classList.add('active'); document.querySelector(`[data-view="${v}"]`)?.classList.add('active'); if (v === 'overview') { renderOvWeeks(); updateStats(); renderAlerts(); } if (v === 'pipeline') renderPipeline(); if (v === 'discover') initDiscovery(); if (v === 'aitools') initAITools(); if (v === 'rsac') renderRsac(); if (v === 'leetcode') initLeetcode(); if (v === 'interview') initInterviewPrep(); if (v === 'apikeys') initApiKeys(); }
     function toast(m) { const t = document.getElementById('toast'); t.textContent = m; t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 2000); }
 
     // ─── JOB DISCOVERY ───────────────────────────────────────────
@@ -10185,6 +10256,136 @@ async function ipAskDoubt() {
     botMsg.innerHTML = `<span style="color:var(--accent2)">Error: ${e.message}</span>`;
   }
 }
+
+
+    // ─── API KEYS: one place to add, change or clear every service key ───
+    // Keys stay in this browser's localStorage under the same names the rest of the app already reads.
+    const AK_SERVICES = [
+      { id: 'anthropic', name: 'Claude (Anthropic)', icon: '✨', link: 'https://console.anthropic.com/settings/keys', linkLabel: 'console.anthropic.com',
+        cost: 'Pay per use', usedBy: 'AI Package, AI Tools, Match Score, Research Bot, Contact Finder search, Interview Prep Hub',
+        fields: [{ ls: 'ai-anthropic-key', label: 'API key', ph: 'sk-ant-...', secret: true, prefix: 'sk-ant-' }] },
+      { id: 'jsearch', name: 'RapidAPI — JSearch', icon: '🔍', link: 'https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch', linkLabel: 'rapidapi.com → JSearch',
+        cost: 'Free: 200 searches/month', usedBy: 'Find Jobs, RSAC exhibitor job lookups',
+        fields: [{ ls: 'jd-api-key', label: 'API key', ph: 'RapidAPI key', secret: true }] },
+      { id: 'adzuna', name: 'Adzuna', icon: '🌐', link: 'https://developer.adzuna.com', linkLabel: 'developer.adzuna.com',
+        cost: 'Free: 1,000 searches/month', usedBy: 'Extra job coverage in Find Jobs (Workday, Greenhouse, Lever and more)',
+        fields: [{ ls: 'adzuna-app-id', label: 'App ID', ph: 'App ID', secret: false }, { ls: 'adzuna-app-key', label: 'App key', ph: 'App key', secret: true }] },
+      { id: 'hunter', name: 'Hunter.io', icon: '🔗', link: 'https://hunter.io/api-keys', linkLabel: 'hunter.io',
+        cost: 'Free: 25 searches/month', usedBy: 'Contact Finder recruiter and hiring-manager emails',
+        fields: [{ ls: 'cf-hunter-key', label: 'API key', ph: 'Hunter.io key', secret: true }] },
+    ];
+    const AK_CODE_PREFIX = 'JH3KEYS:';
+    const akGet = (k) => localStorage.getItem(k) || '';
+    const akEsc = (x) => String(x ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const akTail = (v) => v.length > 8 ? '…' + v.slice(-4) : '';
+
+    function akRender() {
+      const el = document.getElementById('ak-list');
+      if (!el) return;
+      const saved = AK_SERVICES.filter(svc => svc.fields.every(f => akGet(f.ls))).length;
+      document.getElementById('ak-summary').textContent = `${saved} of ${AK_SERVICES.length} services set up on this device`;
+      el.innerHTML = AK_SERVICES.map(svc => {
+        const vals = svc.fields.map(f => akGet(f.ls));
+        const all = vals.every(Boolean), some = vals.some(Boolean);
+        const status = all
+          ? `<span class="ak-badge ok">✓ Saved ${akEsc(akTail(vals[vals.length - 1]))}</span>`
+          : some ? `<span class="ak-badge part">Incomplete</span>` : `<span class="ak-badge none">Not set</span>`;
+        const inputs = svc.fields.map((f, i) => `
+          <label class="ak-label" for="ak-${svc.id}-${i}">${akEsc(f.label)}</label>
+          <div class="ak-inp-row">
+            <input class="ak-inp" id="ak-${svc.id}-${i}" type="${f.secret ? 'password' : 'text'}" autocomplete="off" spellcheck="false"
+              placeholder="${vals[i] ? (f.secret ? 'Saved — paste a new one to replace it' : akEsc(vals[i])) : akEsc(f.ph)}">
+            ${f.secret ? `<button class="ak-eye" type="button" title="Show or hide" onclick="akToggleShow('ak-${svc.id}-${i}', this)">👁</button>` : ''}
+          </div>`).join('');
+        return `<div class="ak-card">
+          <div class="ak-card-top">
+            <div><div class="ak-name">${svc.icon} ${akEsc(svc.name)}</div><div class="ak-used">Used by: ${akEsc(svc.usedBy)}</div></div>
+            ${status}
+          </div>
+          ${inputs}
+          <div class="ak-actions">
+            <button class="ak-btn primary" onclick="akSave('${svc.id}')">${all ? 'Replace' : 'Save'}</button>
+            ${some ? `<button class="ak-btn danger" onclick="akClear('${svc.id}')">Clear</button>` : ''}
+            <a class="ak-link" href="${svc.link}" target="_blank" rel="noopener">Get a key: ${akEsc(svc.linkLabel)} ↗</a>
+          </div>
+          <div class="ak-cost">${akEsc(svc.cost)}</div>
+        </div>`;
+      }).join('');
+    }
+
+    function akToggleShow(id, btn) {
+      const inp = document.getElementById(id);
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+      btn.classList.toggle('on', inp.type === 'text');
+    }
+
+    function akSave(id) {
+      const svc = AK_SERVICES.find(x => x.id === id);
+      const vals = svc.fields.map((f, i) => document.getElementById(`ak-${id}-${i}`).value.trim());
+      // Fields left blank keep their saved value, so you can replace just one half of a pair
+      const next = svc.fields.map((f, i) => vals[i] || akGet(f.ls));
+      if (vals.every(v => !v)) { toast('Paste a key first'); return; }
+      const missing = svc.fields.find((f, i) => !next[i]);
+      if (missing) { toast(`${svc.name} also needs the ${missing.label}`); return; }
+      const bad = svc.fields.find((f, i) => vals[i] && f.prefix && !vals[i].startsWith(f.prefix));
+      if (bad) { toast(`That doesn't look like a ${svc.name} key (should start with ${bad.prefix})`); return; }
+      svc.fields.forEach((f, i) => localStorage.setItem(f.ls, next[i]));
+      akSync(); akRender();
+      toast(`${svc.name} key saved ✓`);
+    }
+
+    function akClear(id) {
+      const svc = AK_SERVICES.find(x => x.id === id);
+      if (!confirm(`Remove the saved ${svc.name} key from this device?`)) return;
+      svc.fields.forEach(f => localStorage.removeItem(f.ls));
+      akSync(); akRender();
+      toast(`${svc.name} key removed`);
+    }
+
+    // Move keys to another device: a setup code you copy here and paste there
+    async function akCopyCode() {
+      const keys = {};
+      AK_SERVICES.forEach(svc => svc.fields.forEach(f => { const v = akGet(f.ls); if (v) keys[f.ls] = v; }));
+      if (!Object.keys(keys).length) { toast('No keys saved yet'); return; }
+      const code = AK_CODE_PREFIX + btoa(unescape(encodeURIComponent(JSON.stringify({ v: 1, keys }))));
+      const box = document.getElementById('ak-code');
+      box.value = code;
+      try { await navigator.clipboard.writeText(code); toast('Setup code copied. It contains your keys, so share it only with yourself'); }
+      catch (e) { box.select(); toast('Select the code and copy it'); }
+    }
+
+    function akImportCode() {
+      const box = document.getElementById('ak-code');
+      const raw = box.value.trim();
+      if (!raw.startsWith(AK_CODE_PREFIX)) { toast('Paste a setup code that starts with ' + AK_CODE_PREFIX); return; }
+      let data;
+      try { data = JSON.parse(decodeURIComponent(escape(atob(raw.slice(AK_CODE_PREFIX.length))))); } catch (e) { toast("That setup code isn't valid"); return; }
+      const allowed = new Set(AK_SERVICES.flatMap(svc => svc.fields.map(f => f.ls)));
+      let n = 0;
+      Object.entries(data.keys || {}).forEach(([k, v]) => { if (allowed.has(k) && typeof v === 'string' && v) { localStorage.setItem(k, v); n++; } });
+      box.value = '';
+      akSync(); akRender();
+      toast(n ? `Imported ${n} key${n > 1 ? 's' : ''} ✓` : 'No keys found in that code');
+    }
+
+    function initApiKeys() { akSync(); akRender(); }
+
+    // Push saved keys into the variables and setup boxes the rest of the desktop app uses
+    function akSync() {
+      aiKey = akGet('ai-anthropic-key');
+      jdApiKey = akGet('jd-api-key');
+      adzunaAppId = akGet('adzuna-app-id');
+      adzunaAppKey = akGet('adzuna-app-key');
+      cfHunterKey = akGet('cf-hunter-key');
+      const show = (id, on) => { const e = document.getElementById(id); if (e) e.style.display = on ? '' : 'none'; };
+      const mask = (id, on, dots) => { const e = document.getElementById(id); if (e) e.value = on ? dots : ''; };
+      show('jd-setup-box', !jdApiKey);
+      show('adzuna-setup-box', !(adzunaAppId && adzunaAppKey));
+      show('cf-setup-box', !cfHunterKey);
+      document.getElementById('hunter-key-status')?.classList.toggle('on', !!cfHunterKey);
+      mask('ai-key-inp', aiKey, '••••••••••••••••');
+      mask('hunter-key-inp', cfHunterKey, '••••••••••••');
+    }
 
   </script>
 </body>
