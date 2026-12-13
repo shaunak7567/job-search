@@ -5461,6 +5461,35 @@
     .ak-note { font-size: 12px; color: var(--text-muted); line-height: 1.6; }
     .ak-note code { font-family: 'DM Mono', monospace; background: var(--surface2); padding: 1px 5px; border-radius: 3px; color: var(--accent); }
 
+
+    /* ─── CYBER STARTUPS ─── */
+    .cs-updated { font-size: 11px; color: var(--text-muted); font-family: 'DM Mono', monospace; line-height: 1.6; margin-bottom: 12px; }
+    .cs-updated a { color: var(--accent3); }
+    .cs-count { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--accent); margin-bottom: 10px; }
+    .cs-status { font-size: 13px; color: var(--text-muted); padding: 20px 0; text-align: center; }
+    .cs-name { font-weight: 600; font-size: 14px; }
+    .cs-amt { font-family: 'DM Mono', monospace; font-weight: 700; color: #47ffb3; font-size: 13px; }
+    .cs-sub { font-size: 11px; color: var(--text-muted); line-height: 1.5; }
+    .cs-desc { font-size: 12px; color: var(--text); line-height: 1.5; margin-top: 4px; opacity: .85; }
+    .cs-cat { font-size: 10px; color: var(--accent3); font-family: 'DM Mono', monospace; margin-top: 4px; }
+    .cs-tag { display: inline-block; font-size: 9px; padding: 2px 6px; border-radius: 3px; font-family: 'DM Mono', monospace; background: var(--surface2); color: var(--text-muted); margin: 0 3px 3px 0; vertical-align: middle; font-weight: 400; }
+    .cs-tag.hiring { background: rgba(232, 255, 71, .12); color: var(--accent); border: 1px solid rgba(232, 255, 71, .3); font-weight: 700; }
+    .cs-act { display: inline-block; font-size: 11px; padding: 5px 10px; border-radius: 5px; border: 1px solid var(--border); background: var(--surface2); color: var(--text); text-decoration: none; cursor: pointer; font-family: 'DM Sans', sans-serif; margin: 0 4px 4px 0; white-space: nowrap; }
+    .cs-act.primary { background: var(--accent); color: #000; border-color: var(--accent); font-weight: 600; }
+    .cs-more { width: 100%; margin-top: 10px; padding: 10px; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 13px; cursor: pointer; }
+    .cs-check { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text); white-space: nowrap; }
+
+    .cs-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+    .cs-inp { flex: 1; min-width: 220px; background: var(--surface2); border: 1px solid var(--border); border-radius: 5px; padding: 9px 14px; color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 13px; outline: none; }
+    .cs-sel { background: var(--surface2); border: 1px solid var(--border); border-radius: 5px; padding: 9px 10px; color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 12px; outline: none; max-width: 230px; }
+    .cs-scroll { overflow-x: auto; }
+    .cs-table { width: 100%; min-width: 860px; border-collapse: collapse; font-size: 13px; }
+    .cs-table th { text-align: left; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--text-muted); font-family: 'DM Mono', monospace; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+    .cs-table td { padding: 12px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .cs-table tr:hover td { background: var(--surface); }
+    .cs-co { max-width: 420px; }
+    .cs-acts { min-width: 150px; }
+
   </style>
 </head>
 
@@ -5618,6 +5647,9 @@
           <div class="nav-item" data-view="discover" onclick="switchView('discover')">
             <div class="dot" style="background:var(--accent)"></div>🔍 Find Jobs<span class="nav-badge"
               style="color:var(--accent);background:rgba(232,255,71,0.1)">NEW</span>
+          </div>
+          <div class="nav-item" data-view="startups" onclick="switchView('startups')">
+            <div class="dot" style="background:#47ffb3"></div>🚀 Cyber Startups
           </div>
         </div>
         <div class="nav-label">Events</div>
@@ -5985,6 +6017,36 @@
             <div class="ak-note">The Daily Digest runs on Supabase's servers rather than in your browser, so its keys (RapidAPI, Anthropic, Resend) are set as Supabase secrets from the terminal, for example
               <code>supabase secrets set RESEND_API_KEY=…</code>. See the setup box in ✨ AI Tools → Daily Digest.</div>
           </div>
+        </div>
+
+        <!-- CYBER STARTUPS VIEW -->
+        <div class="view" id="view-startups">
+          <div class="view-header">
+            <div class="view-title" style="color:#47ffb3">🚀 CYBER STARTUPS</div>
+            <div class="view-sub">Cybersecurity startups that just raised money, and are likely hiring. Find jobs at any of them in one click.</div>
+          </div>
+          <div class="cs-updated" id="cs-updated"></div>
+          <div class="cs-bar">
+            <input class="cs-inp" id="cs-q" placeholder="Search company, focus, investor…" oninput="csFilterChanged()">
+            <select class="cs-sel" id="cs-days" onchange="csFilterChanged()">
+              <option value="30">Last 30 days</option>
+              <option value="90" selected>Last 90 days</option>
+              <option value="180">Last 6 months</option>
+              <option value="365">Last 12 months</option>
+              <option value="0">All time</option>
+            </select>
+            <select class="cs-sel" id="cs-stage" onchange="csFilterChanged()"><option value="">All stages</option></select>
+            <select class="cs-sel" id="cs-focus" onchange="csFilterChanged()"><option value="">All focus areas</option></select>
+            <select class="cs-sel" id="cs-country" onchange="csFilterChanged()"><option value="">All countries</option></select>
+            <select class="cs-sel" id="cs-sort" onchange="csFilterChanged()">
+              <option value="newest">Newest first</option>
+              <option value="amount">Biggest raise</option>
+              <option value="name">A–Z</option>
+            </select>
+            <label class="cs-check"><input type="checkbox" id="cs-hiring" onchange="csFilterChanged()"> Hiring only</label>
+          </div>
+          <div class="cs-count" id="cs-count"></div>
+          <div id="cs-results"></div>
         </div>
 
         <!-- AI TOOLS VIEW -->
@@ -8055,7 +8117,7 @@ JD: ${job.jd.slice(0, 2000)}`;
     }
 
     // ─── NAV ──────────────────────────────────────────────────────
-    function switchView(v) { document.querySelectorAll('.view').forEach(x => x.classList.remove('active')); document.querySelectorAll('.nav-item').forEach(x => x.classList.remove('active')); document.getElementById('view-' + v).classList.add('active'); document.querySelector(`[data-view="${v}"]`)?.classList.add('active'); if (v === 'overview') { renderOvWeeks(); updateStats(); renderAlerts(); } if (v === 'pipeline') renderPipeline(); if (v === 'discover') initDiscovery(); if (v === 'aitools') initAITools(); if (v === 'rsac') renderRsac(); if (v === 'leetcode') initLeetcode(); if (v === 'interview') initInterviewPrep(); if (v === 'apikeys') initApiKeys(); }
+    function switchView(v) { document.querySelectorAll('.view').forEach(x => x.classList.remove('active')); document.querySelectorAll('.nav-item').forEach(x => x.classList.remove('active')); document.getElementById('view-' + v).classList.add('active'); document.querySelector(`[data-view="${v}"]`)?.classList.add('active'); if (v === 'overview') { renderOvWeeks(); updateStats(); renderAlerts(); } if (v === 'pipeline') renderPipeline(); if (v === 'discover') initDiscovery(); if (v === 'aitools') initAITools(); if (v === 'rsac') renderRsac(); if (v === 'leetcode') initLeetcode(); if (v === 'interview') initInterviewPrep(); if (v === 'apikeys') initApiKeys(); if (v === 'startups') initCyberStartups(); }
     function toast(m) { const t = document.getElementById('toast'); t.textContent = m; t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 2000); }
 
     // ─── JOB DISCOVERY ───────────────────────────────────────────
@@ -10385,6 +10447,157 @@ async function ipAskDoubt() {
       document.getElementById('hunter-key-status')?.classList.toggle('on', !!cfHunterKey);
       mask('ai-key-inp', aiKey, '••••••••••••••••');
       mask('hunter-key-inp', cfHunterKey, '••••••••••••');
+    }
+
+
+    // ─── CYBER STARTUPS: recently funded cybersecurity companies ──────
+    // Data: data/cyber-startups.json, refreshed every 4 days by .github/workflows/update-cyber-startups.yml
+    const CS_MOBILE = false;
+    const CS_PAGE = CS_MOBILE ? 40 : 100;
+    let csData = null, csLoading = null, csShown = CS_PAGE;
+    const csEsc = (x) => String(x ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const csMonths = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    function csDateLabel(d) {
+      if (!d) return '—';
+      const [y, m, day] = d.split('-');
+      return day ? `${csMonths[+m - 1]} ${+day}, ${y}` : `${csMonths[+m - 1]} ${y}`;
+    }
+    // Month-only dates count as the 15th, so "last 30 days" stays sensible
+    const csDateValue = (d) => d ? new Date(d.length === 7 ? d + '-15' : d).getTime() : 0;
+    const csSafeUrl = (u) => /^https?:\/\//i.test(u || '') ? u : '';
+    function csStageGroup(st) {
+      const s = (st || '').toLowerCase();
+      if (s.includes('pre-seed') || s.includes('pre seed')) return 'Pre-Seed';
+      if (s.includes('seed')) return 'Seed';
+      if (s.includes('series a')) return 'Series A';
+      if (s.includes('series b')) return 'Series B';
+      if (s.includes('series c')) return 'Series C';
+      if (s.includes('series d') || s.includes('series e') || s.includes('growth')) return 'Series D+ / Growth';
+      return 'Other / Undisclosed';
+    }
+
+    async function initCyberStartups() {
+      if (csData) { csRender(); return; }
+      if (!csLoading) csLoading = (async () => {
+        document.getElementById('cs-results').innerHTML = '<div class="cs-status">Loading startups…</div>';
+        try {
+          const r = await fetch('data/cyber-startups.json', { cache: 'no-cache' });
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          csData = await r.json();
+          csFillFilters();
+          csRender();
+        } catch (e) {
+          document.getElementById('cs-results').innerHTML = `<div class="cs-status">Couldn't load the startup list (${csEsc(e.message)}). It's refreshed on GitHub every 4 days, so check back shortly.</div>`;
+        } finally { csLoading = null; }
+      })();
+      return csLoading;
+    }
+
+    function csFillFilters() {
+      const list = csData.startups || [];
+      const count = (f) => { const m = {}; list.forEach(s => { const v = f(s); if (v) m[v] = (m[v] || 0) + 1; }); return Object.entries(m).sort((a, b) => b[1] - a[1]); };
+      const opts = (id, entries, all) => { document.getElementById(id).innerHTML = `<option value="">${all}</option>` + entries.map(([v, n]) => `<option value="${csEsc(v)}">${csEsc(v)} (${n})</option>`).join(''); };
+      opts('cs-focus', count(s => s.category), 'All focus areas');
+      opts('cs-country', count(s => s.country), 'All countries');
+      const order = ['Pre-Seed', 'Seed', 'Series A', 'Series B', 'Series C', 'Series D+ / Growth', 'Other / Undisclosed'];
+      opts('cs-stage', count(s => csStageGroup(s.stage)).sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0])), 'All stages');
+      const upd = csData.updatedAt ? new Date(csData.updatedAt) : null;
+      const srcs = (csData.sources || []).map(x => `<a href="${csEsc(csSafeUrl(x.url))}" target="_blank" rel="noopener">${csEsc(x.name)}</a>${x.ok ? '' : ' (not reachable last time, showing earlier data)'}`).join(' · ');
+      document.getElementById('cs-updated').innerHTML =
+        `Updated ${upd ? upd.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) : '—'} · refreshes every ${csData.refreshEveryDays || 4} days · Sources: ${srcs}`;
+    }
+
+    function csFilters() {
+      const v = (id) => document.getElementById(id)?.value || '';
+      return { q: v('cs-q').trim().toLowerCase(), stage: v('cs-stage'), focus: v('cs-focus'), country: v('cs-country'), days: +v('cs-days') || 0,
+        hiring: !!document.getElementById('cs-hiring')?.checked, sort: v('cs-sort') || 'newest' };
+    }
+
+    function csFilterChanged() { csShown = CS_PAGE; csRender(); }
+
+    function csRender() {
+      if (!csData) return;
+      const f = csFilters();
+      const now = Date.now();
+      let rows = (csData.startups || []).filter(s => {
+        if (f.stage && csStageGroup(s.stage) !== f.stage) return false;
+        if (f.focus && s.category !== f.focus) return false;
+        if (f.country && s.country !== f.country) return false;
+        if (f.hiring && !s.hiring) return false;
+        if (f.days) { const t = csDateValue(s.date) || csDateValue(s.firstSeen); if (now - t > f.days * 864e5) return false; }
+        if (f.q) {
+          const hay = [s.name, s.description, s.category, s.investors, s.founder, s.country, s.region, (s.signals || []).join(' ')].join(' ').toLowerCase();
+          if (!f.q.split(/\s+/).every(w => hay.includes(w))) return false;
+        }
+        return true;
+      });
+      if (f.sort === 'amount') rows = rows.slice().sort((a, b) => (b.amountUsd || 0) - (a.amountUsd || 0));
+      else if (f.sort === 'name') rows = rows.slice().sort((a, b) => a.name.localeCompare(b.name));
+      const total = rows.reduce((n, s) => n + (s.amountUsd || 0), 0);
+      const fmt = (n) => n >= 1e9 ? '$' + (n / 1e9).toFixed(1) + 'B' : '$' + Math.round(n / 1e6) + 'M';
+      document.getElementById('cs-count').textContent = `${rows.length} startup${rows.length === 1 ? '' : 's'}${total ? ' · ' + fmt(total) + ' raised' : ''}`;
+      const res = document.getElementById('cs-results');
+      if (!rows.length) { res.innerHTML = '<div class="cs-status">No startups match these filters.</div>'; return; }
+      const more = rows.length > csShown ? `<button class="cs-more" onclick="csShown+=CS_PAGE;csRender()">Show more (${rows.length - csShown} left)</button>` : '';
+      res.innerHTML = (CS_MOBILE ? csCards(rows.slice(0, csShown)) : csTable(rows.slice(0, csShown))) + more;
+    }
+
+    function csLinks(s, i) {
+      const web = csSafeUrl(s.website), ann = csSafeUrl((s.sources || []).find(x => x.name === 'Announcement')?.url);
+      const li = `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(s.name)}`;
+      return `<button class="cs-act primary" onclick="csFindJobs(${i})">🔍 Find jobs</button>` +
+        `<a class="cs-act" href="${li}" target="_blank" rel="noopener">LinkedIn jobs ↗</a>` +
+        (web ? `<a class="cs-act" href="${csEsc(web)}" target="_blank" rel="noopener">Website ↗</a>` : '') +
+        (ann ? `<a class="cs-act" href="${csEsc(ann)}" target="_blank" rel="noopener">News ↗</a>` : '');
+    }
+
+    function csBadges(s) {
+      return (s.hiring ? '<span class="cs-tag hiring">Hiring</span>' : '') +
+        (s.signals || []).slice(0, 3).map(x => `<span class="cs-tag">${csEsc(x)}</span>`).join('') +
+        (s.rounds > 1 ? `<span class="cs-tag">${s.rounds} rounds</span>` : '');
+    }
+
+    function csTable(rows) {
+      csVisible = rows;
+      return `<div class="cs-scroll"><table class="cs-table"><thead><tr><th>Company</th><th>Round</th><th>Date</th><th>Location</th><th>Backers / founder</th><th></th></tr></thead><tbody>` +
+        rows.map((s, i) => `<tr>
+          <td class="cs-co"><div class="cs-name">${csEsc(s.name)} ${csBadges(s)}</div>
+            ${s.description ? `<div class="cs-desc">${csEsc(s.description)}</div>` : ''}
+            ${s.category ? `<div class="cs-cat">${csEsc(s.category)}</div>` : ''}</td>
+          <td><div class="cs-amt">${csEsc(s.amount)}</div><div class="cs-sub">${csEsc(s.stage || '—')}</div></td>
+          <td class="cs-sub" style="white-space:nowrap">${csDateLabel(s.date)}</td>
+          <td class="cs-sub">${csEsc(s.country || s.region || '—')}</td>
+          <td class="cs-sub">${s.investors ? csEsc(s.investors) : ''}${s.founder ? `${s.investors ? '<br>' : ''}👤 ${csEsc(s.founder)}${s.founderTitle ? ', ' + csEsc(s.founderTitle) : ''}` : ''}${!s.investors && !s.founder ? '—' : ''}</td>
+          <td class="cs-acts">${csLinks(s, i)}</td></tr>`).join('') + '</tbody></table></div>';
+    }
+
+    function csCards(rows) {
+      csVisible = rows;
+      return rows.map((s, i) => `<div class="cs-card">
+        <div class="cs-card-top"><div class="cs-name">${csEsc(s.name)}</div><div class="cs-amt">${csEsc(s.amount)}</div></div>
+        <div class="cs-sub">${csEsc(s.stage || 'Stage undisclosed')} · ${csDateLabel(s.date)} · ${csEsc(s.country || s.region || '—')}</div>
+        ${s.description ? `<div class="cs-desc">${csEsc(s.description)}</div>` : ''}
+        ${s.category ? `<div class="cs-cat">${csEsc(s.category)}</div>` : ''}
+        <div class="cs-tags">${csBadges(s)}</div>
+        ${s.investors ? `<div class="cs-sub">💰 ${csEsc(s.investors)}</div>` : ''}
+        ${s.founder ? `<div class="cs-sub">👤 ${csEsc(s.founder)}${s.founderTitle ? ', ' + csEsc(s.founderTitle) : ''}</div>` : ''}
+        <div class="cs-acts">${csLinks(s, i)}</div></div>`).join('');
+    }
+    let csVisible = [];
+
+    // Hand the company over to the portal's own job search
+    function csFindJobs(i) {
+      const s = csVisible[i];
+      if (!s) return;
+      if (CS_MOBILE) {
+        switchTab('jobs');
+        document.getElementById('m-jq').value = s.name;
+        mSearch();
+      } else {
+        switchView('discover');
+        document.getElementById('jd-q').value = s.name;
+        searchJobs();
+      }
     }
 
   </script>
