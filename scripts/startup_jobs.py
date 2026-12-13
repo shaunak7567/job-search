@@ -126,6 +126,60 @@ def _workplace(wt, loc, remote):
     return ''
 
 
+# ── which country a job is in, from its location text (and the board's own country fields) ──
+_US_STATES = ('alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|'
+              'indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|'
+              'nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|'
+              'pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|'
+              'wisconsin|wyoming|district of columbia')
+_US_PLACES = (r'united states|usa|u\.s\.a?|america|san francisco|sf|bay area|silicon valley|nyc|new york|seattle|austin|boston|chicago|'
+              'dallas|houston|denver|atlanta|palo alto|san jose|san mateo|san diego|mountain view|sunnyvale|menlo park|milpitas|redwood city|'
+              r'los angeles|la|el segundo|arlington|reston|mclean|chantilly|herndon|fort meade|columbia, md|baltimore|dc|d\.c|dmv|'
+              r'philadelphia|pittsburgh|phoenix|tempe|scottsdale|portland|kansas city|st\.? louis|minneapolis|tampa|miami|sarasota|orlando|'
+              'raleigh|durham|charlotte|nashville|knoxville|salt lake|provo|lehi|boise|madison|detroit|cleveland|columbus|cincinnati|'
+              'east coast|west coast|pacific northwest|new england|midwest|northeast|southeast|southwest|mid-?atlantic|'
+              'pst|pt|est|et|cst|ct|mst|mt|us time ?zones?')
+_US_ABBR = 'AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC'
+US_RE = re.compile(rf'\b(?:{_US_STATES}|{_US_PLACES})\b', re.I)
+US_CODE_RE = re.compile(rf'(?:\bU\.?S\.?\b|\bUS(?=[-\s,/)]|$)|,\s*(?:{_US_ABBR})\b(?!\w))')  # case-sensitive: "US", "Austin, TX"
+IN_RE = re.compile(r'\b(india|bengaluru|bangalore|hyderabad|gurugram|gurgaon|delhi|new delhi|ncr|noida|pune|mumbai|chennai|kolkata|'
+                   r'ahmedabad|kochi|cochin|trivandrum|thiruvananthapuram|coimbatore|jaipur|chandigarh|indore|karnataka|telangana|'
+                   r'maharashtra|tamil nadu|kerala|ist)\b', re.I)
+# places whose state-style abbreviations would otherwise look American ("Toronto, CA", "Tel Aviv, IL")
+NOT_US_RE = re.compile(r'\b(canada|toronto|vancouver|montreal|ottawa|calgary|ontario|quebec|british columbia|alberta|'
+                       r'tel[- ]?aviv|israel|georgia \(country\)|tbilisi|perth|sydney|melbourne|india)\b', re.I)
+ANYWHERE_RE = re.compile(r'^\W*(remote|anywhere|worldwide|global|any location|remote[\s\-–(]*(international|global|worldwide|anywhere)\)?'
+                         r'|hybrid|on-?site|in office|home office|flexible)\W*$', re.I)
+
+
+def _countries(loc, hints=()):
+    """Codes for the countries a job is open in: 'US', 'IN', 'OT' (anywhere else). [] = not stated."""
+    found = set()
+    for h in hints:  # the board's own country fields ("US", "India", "United Kingdom"…)
+        h = (h or '').strip()
+        if h:
+            found |= _countries(h if len(h) > 2 else {'US': 'United States', 'IN': 'India'}.get(h.upper(), 'Elsewhere'))
+    for part in re.split(r'[;|]|\bor\b|/', loc or ''):
+        part = part.strip()
+        if not part or ANYWHERE_RE.match(part):
+            continue
+        hit = set()
+        if IN_RE.search(part):
+            hit.add('IN')
+        if NOT_US_RE.search(part):
+            if not hit:
+                hit.add('OT')
+            if re.search(r'\b(united states|usa|u\.s\.)\b', part, re.I) or re.search(r'\bUS\b', part):
+                hit.add('US')
+        elif US_RE.search(part) or US_CODE_RE.search(part):
+            hit.add('US')
+        if not hit and re.search(r'[A-Za-z]{2}', part) and not re.fullmatch(r'(?i)[\W\s]*(remote|hybrid|office|hq|metro|area|region|'
+                                                                            r'east|west|central|north|south|\s|[\-–,()])*', part):
+            hit.add('OT')
+        found |= hit
+    return found
+
+
 # ── per-system readers: return (board_name, website, jobs, texts_for_checks) or None ──
 
 def _greenhouse(slug):
@@ -165,7 +219,10 @@ def _ashby(slug):
         # Ashby sets isRemote on hybrid jobs too, so trust workplaceType when it's there
         remote = wt == 'remote' if wt else (bool(j.get('isRemote')) or 'remote' in loc.lower())
         jobs.append({'title': j.get('title', ''), 'location': loc, 'department': j.get('department') or j.get('team') or '',
-                     'remote': remote, 'workplace': _workplace(wt, loc, remote), 'url': j.get('jobUrl', ''), 'posted': (j.get('publishedAt') or '')[:10]})
+                     'remote': remote, 'workplace': _workplace(wt, loc, remote), 'url': j.get('jobUrl', ''), 'posted': (j.get('publishedAt') or '')[:10],
+                     '_hints': [((x.get('address') or {}).get('postalAddress') or {}).get('addressCountry')
+                                for x in [j] + (j.get('secondaryLocations') or [])],
+                     '_more': '; '.join(x.get('location') or '' for x in j.get('secondaryLocations') or [])})
     return o.get('name') or '', o.get('publicWebsite') or '', jobs, texts
 
 
@@ -183,6 +240,7 @@ def _lever(slug):
         remote = wt == 'remote' or (not wt or wt == 'unspecified') and 'remote' in loc.lower()
         jobs.append({'title': j.get('text', ''), 'location': loc, 'department': c.get('team') or c.get('department') or '',
                      'remote': remote, 'workplace': _workplace(wt, loc, remote),
+                     '_hints': [j.get('country')], '_more': '; '.join(c.get('allLocations') or []),
                      'url': j.get('hostedUrl', ''), 'posted': dt.datetime.fromtimestamp(created / 1000, dt.timezone.utc).date().isoformat() if created else ''})
     return None, '', jobs, texts
 
@@ -197,7 +255,7 @@ def _workable(slug):
         loc = ', '.join(x for x in (j.get('city'), j.get('state'), j.get('country')) if x)
         remote = bool(j.get('telecommuting'))
         jobs.append({'title': j.get('title', ''), 'location': ('Remote' + (', ' + loc if loc else '')) if remote and 'remote' not in loc.lower() else loc,
-                     'department': j.get('department') or '', 'remote': remote, 'workplace': _workplace('', loc, remote),
+                     '_hints': [j.get('country')], 'department': j.get('department') or '', 'remote': remote, 'workplace': _workplace('', loc, remote),
                      'url': j.get('url') or j.get('application_url') or f'https://apply.workable.com/{slug}/', 'posted': (j.get('published_on') or j.get('created_at') or '')[:10]})
     return data['name'], '', jobs, texts
 
@@ -242,6 +300,8 @@ def _clean_jobs(company_key, company, ats, slug, jobs):
     for j in jobs:
         if not j['title'] or not re.match(r'https?://', j['url'] or ''):
             continue
+        hints, more = j.pop('_hints', ()), j.pop('_more', '')
+        j['countries'] = sorted(_countries(j['location'] + '; ' + more, hints))
         out.append({'co': company_key, 'company': company['name'], 'ats': ats, **{k: (v.strip() if isinstance(v, str) else v) for k, v in j.items()}})
     return out
 

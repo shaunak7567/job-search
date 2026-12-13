@@ -6069,6 +6069,13 @@
               <option value="product">Product & design</option>
               <option value="gtm">Sales, marketing & customer</option>
             </select>
+            <select class="cs-sel" id="cs-jloc" onchange="csFilterChanged()">
+              <option value="">All locations</option>
+              <option value="US">🇺🇸 United States</option>
+              <option value="IN">🇮🇳 India</option>
+              <option value="US,IN">🇺🇸 US or 🇮🇳 India</option>
+              <option value="OT">🌍 Other countries</option>
+            </select>
             <select class="cs-sel" id="cs-jdays" onchange="csFilterChanged()">
               <option value="7">Posted in the last 7 days</option>
               <option value="30">Last 30 days</option>
@@ -10550,6 +10557,12 @@ async function ipAskDoubt() {
       document.getElementById('cs-n-jobs').textContent = jl.length;
       if (!jl.length) document.getElementById('cs-tab-jobs').style.display = 'none';
       const coN = {}; jl.forEach(j => { coN[j.company] = (coN[j.company] || 0) + 1; });
+      const locN = { US: 0, IN: 0, OT: 0 }, both = jl.filter(j => (j.countries || []).some(c => c === 'US' || c === 'IN')).length;
+      jl.forEach(j => (j.countries || []).forEach(c => { locN[c] = (locN[c] || 0) + 1; }));
+      document.querySelectorAll('#cs-jloc option').forEach(o => {
+        const n = o.value === 'US,IN' ? both : o.value ? locN[o.value] : jl.length;
+        o.textContent = o.textContent.replace(/ \(\d[\d,]*\)$/, '') + ` (${n.toLocaleString()})`;
+      });
       opts('cs-jco', Object.entries(coN).sort((a, b) => a[0].localeCompare(b[0])), 'All companies');
       opts('cs-stage', count(s => csStageGroup(s.stage)).sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0])), 'All stages');
       const upd = csData.updatedAt ? new Date(csData.updatedAt) : null;
@@ -10663,7 +10676,7 @@ async function ipAskDoubt() {
 
     function csShowCompanyJobs(name) {
       document.getElementById('cs-jco').value = name;
-      ['cs-jq', 'cs-jrole'].forEach(id => { document.getElementById(id).value = ''; });
+      ['cs-jq', 'cs-jrole', 'cs-jloc'].forEach(id => { document.getElementById(id).value = ''; });
       document.getElementById('cs-jdays').value = '0';
       document.getElementById('cs-jremote').checked = false;
       csSetMode('jobs');
@@ -10673,10 +10686,12 @@ async function ipAskDoubt() {
       const v = (id) => document.getElementById(id)?.value || '';
       const q = v('cs-jq').trim().toLowerCase(), role = v('cs-jrole'), days = +v('cs-jdays') || 0, co = v('cs-jco'), sort = v('cs-jsort');
       const remote = !!document.getElementById('cs-jremote')?.checked;
+      const where = v('cs-jloc') ? v('cs-jloc').split(',') : null;
       const now = Date.now();
       let rows = (csJobs?.jobs || []).filter(j => {
         if (co && j.company !== co) return false;
         if (remote && !j.remote) return false;
+        if (where && !(j.countries || []).some(c => where.includes(c))) return false;
         if (role && !CS_ROLES[role].test(j.title + ' ' + (role === 'senior' ? '' : j.department || ''))) return false;
         if (days && (!j.posted || now - new Date(j.posted).getTime() > days * 864e5)) return false;
         if (q && !q.split(/\s+/).every(w => [j.title, j.department, j.company, j.location].join(' ').toLowerCase().includes(w))) return false;
