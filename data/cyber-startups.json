@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T15:06:08Z",
+ "updatedAt": "2026-12-17T18:28:24Z",
  "refreshEveryDays": 4,
  "sources": [
   {
@@ -782,7 +782,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 36,
+   "openings": 34,
    "careersUrl": "https://job-boards.greenhouse.io/daylightsecurity"
   },
   {
@@ -1682,7 +1682,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 4,
+   "openings": 3,
    "careersUrl": "https://jobs.ashbyhq.com/iverify"
   },
   {
@@ -2534,7 +2534,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 21,
+   "openings": 25,
    "careersUrl": "https://job-boards.greenhouse.io/island"
   },
   {
@@ -3200,7 +3200,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 196,
+   "openings": 183,
    "careersUrl": "https://jobs.ashbyhq.com/horizon3ai"
   },
   {
@@ -3272,7 +3272,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 16,
+   "openings": 19,
    "careersUrl": "https://job-boards.greenhouse.io/obsidiansecurity"
   },
   {
@@ -3599,7 +3599,7 @@
    "amount": "$100M",
    "rounds": 3,
    "firstSeen": "2026-12-13",
-   "openings": 30,
+   "openings": 28,
    "careersUrl": "https://jobs.ashbyhq.com/glow"
   },
   {
@@ -3959,7 +3959,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 27,
+   "openings": 29,
    "careersUrl": "https://jobs.ashbyhq.com/eye-security"
   },
   {
@@ -3983,7 +3983,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 11,
+   "openings": 7,
    "careersUrl": "https://jobs.lever.co/valarian"
   },
   {
@@ -4046,7 +4046,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 11,
+   "openings": 8,
    "careersUrl": "https://job-boards.greenhouse.io/riskledger"
   },
   {
@@ -4109,7 +4109,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 37,
+   "openings": 36,
    "careersUrl": "https://jobs.ashbyhq.com/twenty"
   },
   {
@@ -4464,7 +4464,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 20,
+   "openings": 22,
    "careersUrl": "https://jobs.ashbyhq.com/runlayer"
   },
   {
@@ -4527,7 +4527,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 8,
    "careersUrl": "https://jobs.ashbyhq.com/nebulock"
   },
   {
@@ -5851,7 +5851,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 26,
+   "openings": 28,
    "careersUrl": "https://jobs.ashbyhq.com/cape"
   },
   {
@@ -5899,7 +5899,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 28,
+   "openings": 27,
    "careersUrl": "https://jobs.ashbyhq.com/depthfirst"
   },
   {
@@ -5971,7 +5971,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 21,
+   "openings": 18,
    "careersUrl": "https://job-boards.greenhouse.io/censys"
   },
   {
@@ -6226,7 +6226,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 8,
+   "openings": 6,
    "careersUrl": "https://jobs.ashbyhq.com/evervault"
   },
   {
@@ -6298,7 +6298,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 6,
+   "openings": 4,
    "careersUrl": "https://jobs.ashbyhq.com/tracebit"
   },
   {
@@ -6361,7 +6361,7 @@
    "amount": "$18M",
    "rounds": 1,
    "firstSeen": "2026-12-13",
-   "openings": 6,
+   "openings": 7,
    "careersUrl": "https://jobs.ashbyhq.com/escape"
   },
   {
@@ -6409,7 +6409,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 12,
+   "openings": 9,
    "careersUrl": "https://job-boards.greenhouse.io/armorcode"
   },
   {
@@ -6688,7 +6688,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 13,
+   "openings": 15,
    "careersUrl": "https://jobs.ashbyhq.com/upguard"
   },
   {
@@ -6712,7 +6712,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 26,
+   "openings": 28,
    "careersUrl": "https://jobs.ashbyhq.com/zafran-security"
   },
   {
@@ -6928,7 +6928,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 11,
+   "openings": 8,
    "careersUrl": "https://job-boards.greenhouse.io/vulncheck"
   },
   {
@@ -7120,7 +7120,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 37,
+   "openings": 43,
    "careersUrl": "https://job-boards.greenhouse.io/torq"
   },
   {
@@ -7144,7 +7144,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 10,
+   "openings": 12,
    "careersUrl": "https://jobs.ashbyhq.com/witnessai"
   },
   {
@@ -7484,7 +7484,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 2,
+   "openings": 1,
    "careersUrl": "https://jobs.ashbyhq.com/cybernut"
   },
   {
@@ -7628,7 +7628,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 350,
+   "openings": 361,
    "careersUrl": "https://job-boards.greenhouse.io/verkada"
   },
   {
@@ -7676,7 +7676,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 13,
+   "openings": 11,
    "careersUrl": "https://jobs.ashbyhq.com/adaptivesecurity"
   },
   {
@@ -8459,7 +8459,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 8,
+   "openings": 7,
    "careersUrl": "https://job-boards.greenhouse.io/sweetsecurity"
   },
   {
@@ -8507,7 +8507,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 19,
+   "openings": 20,
    "careersUrl": "https://job-boards.greenhouse.io/doppel"
   },
   {
@@ -8555,7 +8555,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 5,
+   "openings": 4,
    "careersUrl": "https://job-boards.greenhouse.io/specterops"
   },
   {
@@ -8651,7 +8651,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 6,
+   "openings": 5,
    "careersUrl": "https://jobs.ashbyhq.com/nudgesecurity"
   },
   {
@@ -9107,7 +9107,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 17,
+   "openings": 16,
    "careersUrl": "https://jobs.ashbyhq.com/filigran"
   },
   {
@@ -9131,7 +9131,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 10,
+   "openings": 9,
    "careersUrl": "https://jobs.ashbyhq.com/oneleet"
   },
   {
@@ -9578,7 +9578,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 12,
+   "openings": 7,
    "careersUrl": "https://jobs.ashbyhq.com/irregular"
   },
   {
@@ -9626,7 +9626,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 120,
+   "openings": 115,
    "careersUrl": "https://job-boards.greenhouse.io/catonetworks"
   },
   {
@@ -10160,7 +10160,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 49,
+   "openings": 39,
    "careersUrl": "https://jobs.ashbyhq.com/vanta"
   },
   {
@@ -11144,7 +11144,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 100,
+   "openings": 96,
    "careersUrl": "https://job-boards.greenhouse.io/chainguard"
   },
   {
@@ -11168,7 +11168,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 90,
+   "openings": 103,
    "careersUrl": "https://job-boards.greenhouse.io/tailscale"
   },
   {
@@ -11216,7 +11216,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 33,
+   "openings": 30,
    "careersUrl": "https://jobs.ashbyhq.com/cyberhaven"
   },
   {
@@ -11240,7 +11240,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 35,
+   "openings": 36,
    "careersUrl": "https://job-boards.greenhouse.io/endorlabs"
   },
   {
@@ -11816,7 +11816,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 34,
+   "openings": 33,
    "careersUrl": "https://job-boards.greenhouse.io/coalition"
   },
   {
@@ -12032,7 +12032,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 35,
+   "openings": 34,
    "careersUrl": "https://job-boards.greenhouse.io/tines"
   },
   {
@@ -12920,7 +12920,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 13,
+   "openings": 12,
    "careersUrl": "https://job-boards.greenhouse.io/halcyon"
   },
   {
@@ -13520,7 +13520,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 14,
+   "openings": 15,
    "careersUrl": "https://jobs.lever.co/picus"
   },
   {
@@ -14096,7 +14096,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 74,
+   "openings": 67,
    "careersUrl": "https://jobs.ashbyhq.com/cribl"
   },
   {
@@ -14504,7 +14504,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 49,
+   "openings": 56,
    "careersUrl": "https://job-boards.greenhouse.io/huntress"
   },
   {
@@ -15440,7 +15440,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 30,
+   "openings": 29,
    "careersUrl": "https://job-boards.greenhouse.io/nozominetworks"
   },
   {
@@ -15464,7 +15464,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 14,
+   "openings": 15,
    "careersUrl": "https://job-boards.greenhouse.io/bigid"
   },
   {
