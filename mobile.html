@@ -6869,7 +6869,7 @@ Data formats:
 - scalar: {"values":{"result":42}}
 
 Rules: detect PRIMARY structure for visual.type. Use actual types in vars. 10-20 steps. Be concise.`;
-  const text = await mIpCallClaude(prompt, out, "Expert code execution tracer. Output structured JSON visual traces.", 7000);
+  const text = await mIpCallClaude(prompt, out, "Expert code execution tracer. Output structured JSON visual traces.", 16000);
   if (!text) return;
   try {
     const parsed = JSON.parse(text.replace(/```json|```/g,'').trim());
