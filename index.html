@@ -9889,7 +9889,7 @@ Critical Rules:
 - Generate 10-30 steps — every meaningful state change
 - If multiple structures coexist (e.g. array + hashmap in Two Sum), use the most relevant for that step's visual`;
 
-  const text = await ipCallClaude(prompt, out, "Expert code execution tracer. Output structured JSON visual traces.", 8000);
+  const text = await ipCallClaude(prompt, out, "Expert code execution tracer. Output structured JSON visual traces.", 16000);
   if (!text) return;
 
   try {
