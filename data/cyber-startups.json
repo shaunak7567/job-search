@@ -1,37 +1,37 @@
 {
- "updatedAt": "2026-12-21T21:41:47Z",
+ "updatedAt": "2026-12-25T19:21:21Z",
  "refreshEveryDays": 4,
  "sources": [
   {
    "name": "New Market Pitch",
    "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals",
    "ok": true,
-   "count": 841
+   "count": 868
   },
   {
    "name": "Funded Startups Daily",
    "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/",
    "ok": true,
-   "count": 109
+   "count": 110
   }
  ],
- "count": 648,
+ "count": 665,
  "startups": [
   {
    "name": "Formal",
+   "category": "Identity and Data Security",
+   "date": "2026-12-08",
    "stage": "Series A",
    "amountUsd": 35000000,
-   "date": "2026-12-08",
+   "description": "Network proxy that enforces least-privilege access for AI agents and people across databases, APIs, SSH, Kubernetes and MCP tools",
+   "region": "North America",
    "country": "United States",
-   "founder": "Mokhtar Bacha",
-   "founderTitle": "Founder & CEO",
-   "website": "https://www.formal.ai",
-   "linkedin": "",
-   "signals": [
-    "YC Backed"
-   ],
-   "hiring": true,
+   "investors": "Andreessen Horowitz",
    "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    },
     {
      "name": "Funded Startups Daily",
      "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
@@ -41,6 +41,13 @@
      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
     }
    ],
+   "founder": "Mokhtar Bacha",
+   "founderTitle": "Founder & CEO",
+   "website": "https://www.formal.ai",
+   "signals": [
+    "YC Backed"
+   ],
+   "hiring": true,
    "amount": "$35M",
    "rounds": 1,
    "firstSeen": "2026-12-13",
@@ -49,20 +56,19 @@
   },
   {
    "name": "Kora Security",
+   "category": "Security Operations and Threat Intelligence",
+   "date": "2026-12-07",
    "stage": "Seed",
    "amountUsd": 20000000,
-   "date": "2026-12-07",
+   "description": "Builds, runs and maintains tailored AI agents for enterprise security teams, covering vulnerability remediation, phishing triage and access reviews",
+   "region": "Middle East",
    "country": "Israel",
-   "founder": "Gal Sela",
-   "founderTitle": "Co-founder & CEO",
-   "website": "",
-   "linkedin": "",
-   "signals": [
-    "Enterprise",
-    "AI-Native"
-   ],
-   "hiring": false,
+   "investors": "Team8, Striker Venture Partners",
    "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    },
     {
      "name": "Funded Startups Daily",
      "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
@@ -72,6 +78,13 @@
      "url": "https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/"
     }
    ],
+   "founder": "Gal Sela",
+   "founderTitle": "Co-founder & CEO",
+   "signals": [
+    "AI-Native",
+    "Enterprise"
+   ],
+   "hiring": false,
    "amount": "$20M",
    "rounds": 1,
    "firstSeen": "2026-12-13",
@@ -84,7 +97,7 @@
    "date": "2026-12-02",
    "stage": "Series A",
    "amountUsd": 27000000,
-   "description": "Discovers and monitors enterprise AI agents and blocks harmful behavior in real time.",
+   "description": "Discovers and monitors enterprise AI agents and blocks harmful behavior in real time",
    "region": "Middle East",
    "country": "Israel",
    "investors": "Accel, Dell Technologies Capital",
@@ -118,6 +131,443 @@
    "careersUrl": ""
   },
   {
+   "name": "Slide",
+   "category": "Data Security and Cyber Recovery",
+   "date": "2026-12",
+   "stage": "Series B",
+   "amountUsd": 83000000,
+   "description": "Backup and disaster recovery platform for managed service providers, with encrypted, isolated and immutable backups used to restore clients after ransomware",
+   "region": "North America",
+   "country": "United States",
+   "investors": "Base10 Partners, Glynn Capital",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$83M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 9,
+   "careersUrl": "https://jobs.ashbyhq.com/slide"
+  },
+  {
+   "name": "Xage Security",
+   "category": "Identity and Data Security",
+   "date": "2026-12",
+   "stage": "Series C",
+   "amountUsd": 65000000,
+   "description": "Zero-trust, identity-based access security for users, machines and AI agents in critical infrastructure and enterprises",
+   "region": "North America",
+   "country": "United States",
+   "investors": "GI Partners",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$65M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Converge Insurance",
+   "category": "Cyber Risk, Assurance and Insurance",
+   "date": "2026-12",
+   "stage": "Series B",
+   "amountUsd": 25000000,
+   "description": "Cyber insurance underwritten with threat-driven modelling and proactive assessment of policyholders' cyber risk",
+   "region": "North America",
+   "country": "United States",
+   "investors": "",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$25M",
+   "rounds": 2,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Hangzhou Liang'an Technology",
+   "category": "Identity and Data Security",
+   "date": "2026-12",
+   "stage": "Series B",
+   "amountUsd": 15000000,
+   "description": "Post-quantum cryptography products (libraries, server encryption machines, signature servers, VPN gateways) for power grids, energy companies and government",
+   "region": "Asia-Pacific",
+   "country": "China",
+   "investors": "",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$15M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "ID Dataweb",
+   "category": "Identity and Data Security",
+   "date": "2026-12",
+   "stage": "",
+   "amountUsd": 14000000,
+   "description": "Identity security cloud service combining identity verification, adaptive authentication and single sign-on to stop identity fraud",
+   "region": "North America",
+   "country": "United States",
+   "investors": "",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$14M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Defendify",
+   "category": "Security Operations and Threat Intelligence",
+   "date": "2026-12",
+   "stage": "Series B",
+   "amountUsd": 8000000,
+   "description": "Combines threat detection, staff training and security testing in one service for small IT teams",
+   "region": "North America",
+   "country": "United States",
+   "investors": "Advantage Capital",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$8M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "KonaSense",
+   "category": "AI Attack and Agent Security",
+   "date": "2026-12",
+   "stage": "Seed",
+   "amountUsd": 5000000,
+   "description": "Security and governance platform that monitors employee and agent use of AI, masks sensitive data in prompts and blocks unauthorized agent actions before they run",
+   "region": "Latin America",
+   "country": "Brazil",
+   "investors": "14B",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$5M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "FaceSign",
+   "category": "Identity and Data Security",
+   "date": "2026-12",
+   "stage": "Seed",
+   "amountUsd": 3700000,
+   "description": "Live AI-led face checks that confirm the right person is present and not coerced at sign-in, account recovery, payments or AI agent actions",
+   "region": "North America",
+   "country": "United States",
+   "investors": "FGV Capital, Collide Capital",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$3.7M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "LiveDrop",
+   "category": "Identity and Data Security",
+   "date": "2026-12",
+   "stage": "Series A",
+   "amountUsd": 3700000,
+   "description": "Software that moves data securely between disconnected or differently classified networks through animated optical codes",
+   "region": "Europe",
+   "country": "Netherlands",
+   "investors": "Waves Capital Partners",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$3.7M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Conduit Security",
+   "category": "Identity and Data Security",
+   "date": "2026-12",
+   "stage": "Growth Equity",
+   "amountUsd": 2800000,
+   "description": "Stops wire fraud from email compromise and social engineering by verifying payment instructions for investment managers",
+   "region": "North America",
+   "country": "United States",
+   "investors": "Growth Street Partners",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$2.8M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Plumber",
+   "category": "Application and Software Supply Chain Security",
+   "date": "2026-12",
+   "stage": "Seed",
+   "amountUsd": 2000000,
+   "description": "Scores CI/CD pipelines and automatically fixes software supply-chain weaknesses with a zero-trust agent",
+   "region": "North America",
+   "country": "United States",
+   "investors": "OVNI Capital",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    },
+    {
+     "name": "Funded Startups Daily",
+     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
+    },
+    {
+     "name": "Announcement",
+     "url": "https://www.thesaasnews.com/news/plumber-raises-2m-seed/"
+    }
+   ],
+   "founder": "Aurélien Coget",
+   "founderTitle": "CEO & Co-founder",
+   "website": "https://getplumber.io",
+   "linkedin": "https://www.linkedin.com/in/aurelien-coget/",
+   "signals": [
+    "Dev Tools",
+    "Open Source"
+   ],
+   "hiring": false,
+   "amount": "$2M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Liquan Technology",
+   "category": "Cyber Risk, Assurance and Insurance",
+   "date": "2026-12",
+   "stage": "Angel",
+   "amountUsd": 1500000,
+   "description": "Offensive security company building AI agents that run authorised red-team attacks to find real attack paths",
+   "region": "Asia-Pacific",
+   "country": "China",
+   "investors": "",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$1.5M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Deltic AI",
+   "category": "AI Attack and Agent Security",
+   "date": "2026-12",
+   "stage": "Pre-Series A",
+   "amountUsd": 1500000,
+   "description": "Enterprise AI security gateway that controls model and agent permissions, plus a security model for code audit and penetration testing",
+   "region": "Asia-Pacific",
+   "country": "China",
+   "investors": "Z Fund, Guojun Venture Capital",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$1.5M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "FRAXIS",
+   "category": "Security Operations and Threat Intelligence",
+   "date": "2026-12",
+   "stage": "Pre-Seed",
+   "amountUsd": 1100000,
+   "description": "Detects scam shops, phishing sites and fraudsters' payment rails in real time, warns consumers and alerts banks",
+   "region": "Europe",
+   "country": "Denmark",
+   "investors": "PSV Tech",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$1.1M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Biometric.Vision",
+   "category": "Identity and Data Security",
+   "date": "2026-12",
+   "stage": "",
+   "amountUsd": 700000,
+   "description": "Biometric identity verification platform with liveness detection, anti-spoofing and deepfake protection for banks, fintechs and other online services",
+   "region": "Asia-Pacific",
+   "country": "Kazakhstan",
+   "investors": "Big Sky Capital",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$700K",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Sablefell",
+   "category": "Security Operations and Threat Intelligence",
+   "date": "2026-12",
+   "stage": "Pre-Seed",
+   "amountUsd": 7000000,
+   "description": "Defensive cyber AI models that stop attacks on critical infrastructure, large enterprises and governments",
+   "region": "Europe",
+   "country": "United Kingdom",
+   "investors": "Balderton Capital",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    },
+    {
+     "name": "Funded Startups Daily",
+     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
+    },
+    {
+     "name": "Announcement",
+     "url": "https://www.eu-startups.com/2026/12/breaking-europes-dependence-on-us-cyber-technology-sablefell-secures-e6-5-million-for-sovereign-ai-defences/"
+    }
+   ],
+   "founder": "Daniel Pointon",
+   "founderTitle": "Co-founder",
+   "website": "https://sablefell.com/",
+   "signals": [
+    "AI-Native",
+    "Enterprise"
+   ],
+   "hiring": false,
+   "amount": "$7M",
+   "rounds": 1,
+   "firstSeen": "2026-12-21",
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Cyera",
+   "category": "Data Security and Cyber Recovery",
+   "date": "2026-12",
+   "stage": "Series H",
+   "amountUsd": 850000000,
+   "description": "Data security posture management platform",
+   "region": "North America",
+   "country": "United States",
+   "investors": "Cyberstarts",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$850M",
+   "rounds": 7,
+   "firstSeen": "2026-12-13",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
    "name": "Aikido Security",
    "category": "Application and Software Supply Chain Security",
    "date": "2026-12",
@@ -147,7 +597,7 @@
    "date": "2026-12",
    "stage": "Series D+",
    "amountUsd": 250000000,
-   "description": "Provides immutable, logically air-gapped cloud data protection and agent rollback.",
+   "description": "Provides immutable, logically air-gapped cloud data protection and agent rollback",
    "region": "North America",
    "country": "United States",
    "investors": "Georgian",
@@ -164,6 +614,54 @@
    "hiring": false,
    "openings": 0,
    "careersUrl": ""
+  },
+  {
+   "name": "Irregular",
+   "category": "AI Attack and Agent Security",
+   "date": "2026-12",
+   "stage": "Series B",
+   "amountUsd": 200000000,
+   "description": "Frontier AI security testing",
+   "region": "North America",
+   "country": "United States",
+   "investors": "Greenoaks",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$200M",
+   "rounds": 2,
+   "firstSeen": "2026-12-13",
+   "signals": [],
+   "hiring": false,
+   "openings": 7,
+   "careersUrl": "https://jobs.ashbyhq.com/irregular"
+  },
+  {
+   "name": "Doppel",
+   "category": "Security Operations and Threat Intelligence",
+   "date": "2026-12",
+   "stage": "Series D",
+   "amountUsd": 150000000,
+   "description": "Digital impersonation and phishing defense",
+   "region": "North America",
+   "country": "United States",
+   "investors": "9Yards Capital",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$150M",
+   "rounds": 4,
+   "firstSeen": "2026-12-13",
+   "signals": [],
+   "hiring": false,
+   "openings": 22,
+   "careersUrl": "https://job-boards.greenhouse.io/doppel"
   },
   {
    "name": "Method Security",
@@ -190,15 +688,87 @@
    "careersUrl": ""
   },
   {
+   "name": "Runlayer",
+   "category": "Application and Software Supply Chain Security",
+   "date": "2026-12",
+   "stage": "Series B",
+   "amountUsd": 90000000,
+   "description": "Security monitoring for AI tool integrations",
+   "region": "North America",
+   "country": "United States",
+   "investors": "ICONIQ Growth",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$90M",
+   "rounds": 3,
+   "firstSeen": "2026-12-13",
+   "signals": [],
+   "hiring": false,
+   "openings": 23,
+   "careersUrl": "https://jobs.ashbyhq.com/runlayer"
+  },
+  {
+   "name": "White Circle",
+   "category": "AI Attack and Agent Security",
+   "date": "2026-12",
+   "stage": "Series A",
+   "amountUsd": 60000000,
+   "description": "Runtime security controls for AI systems",
+   "region": "North America",
+   "country": "United States",
+   "investors": "DST Global",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$60M",
+   "rounds": 2,
+   "firstSeen": "2026-12-13",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Aurascape",
+   "category": "AI Attack and Agent Security",
+   "date": "2026-12",
+   "stage": "Series B",
+   "amountUsd": 55000000,
+   "description": "AI application security and data protection",
+   "region": "North America",
+   "country": "United States",
+   "investors": "Seligman Ventures, Mayfield",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$55M",
+   "rounds": 3,
+   "firstSeen": "2026-12-13",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
    "name": "Cyrebro AI",
    "category": "Security Operations and Threat Intelligence",
    "date": "2026-12",
    "stage": "Growth Equity",
    "amountUsd": 25000000,
-   "description": "Provides AI-driven SOC operations software for managed security providers.",
+   "description": "Provides AI-driven SOC operations software for managed security providers",
    "region": "Middle East",
    "country": "Israel",
-   "investors": "",
+   "investors": "Cipher Ridge Capital",
    "sources": [
     {
      "name": "New Market Pitch",
@@ -214,12 +784,75 @@
    "careersUrl": ""
   },
   {
+   "name": "QIZ Security",
+   "category": "Network, Access and Endpoint Defense",
+   "date": "2026-12",
+   "stage": "Series A",
+   "amountUsd": 19000000,
+   "description": "Cryptographic risk management and post-quantum migration",
+   "region": "North America",
+   "country": "United States",
+   "investors": "Team8",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    },
+    {
+     "name": "Funded Startups Daily",
+     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
+    },
+    {
+     "name": "Announcement",
+     "url": "https://www.prnewswire.com/news-releases/qiz-security-raises-17m-seed-to-lead-cyber-readiness-for-the-post-quantum-era-302820074.html"
+    }
+   ],
+   "founder": "Ben Volkow",
+   "founderTitle": "Co-Founder & CEO",
+   "website": "https://qiz.security",
+   "linkedin": "https://www.linkedin.com/in/benvolkow/",
+   "signals": [
+    "B2B",
+    "Enterprise"
+   ],
+   "hiring": false,
+   "amount": "$19M",
+   "rounds": 2,
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "SOCRadar",
+   "category": "Security Operations and Threat Intelligence",
+   "date": "2026-12",
+   "stage": "Series B",
+   "amountUsd": 11000000,
+   "description": "External threat intelligence and attack monitoring",
+   "region": "North America",
+   "country": "United States",
+   "investors": "PeakSpan Capital",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$11M",
+   "rounds": 2,
+   "firstSeen": "2026-12-13",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
    "name": "Isomorph",
    "category": "Application and Software Supply Chain Security",
    "date": "2026-12",
    "stage": "Seed",
    "amountUsd": 3500000,
-   "description": "Applies deployment security and access controls to employee-built AI applications.",
+   "description": "Applies deployment security and access controls to employee-built AI applications",
    "region": "Asia-Pacific",
    "country": "India",
    "investors": "RTP Global",
@@ -243,7 +876,7 @@
    "date": "2026-12",
    "stage": "Seed",
    "amountUsd": 1000000,
-   "description": "Automates offensive security testing and vulnerability validation across enterprise systems.",
+   "description": "Automates offensive security testing and vulnerability validation across enterprise systems",
    "region": "North America",
    "country": "United States",
    "investors": "",
@@ -278,20 +911,19 @@
   },
   {
    "name": "Inqase",
-   "stage": "Stage undisclosed",
-   "amountUsd": null,
+   "category": "Cyber Risk, Assurance and Insurance",
    "date": "2026-11-27",
+   "stage": "Seed",
+   "amountUsd": 1100000,
+   "description": "Cyber insurance for small and medium-sized businesses bundled with continuous exposure and credential-leak monitoring and a 24/7 incident hotline",
+   "region": "Europe",
    "country": "Belgium",
-   "founder": "Rodolphe Lechat",
-   "founderTitle": "Co-founder",
-   "website": "https://inqase.com",
-   "linkedin": "",
-   "signals": [
-    "New Market",
-    "B2B"
-   ],
-   "hiring": true,
+   "investors": "ScaleFund",
    "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    },
     {
      "name": "Funded Startups Daily",
      "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
@@ -301,7 +933,15 @@
      "url": "https://tech.eu/2026/11/27/belgian-cyber-insurance-startup-inqase-raises-eur1m/"
     }
    ],
-   "amount": "Undisclosed",
+   "founder": "Rodolphe Lechat",
+   "founderTitle": "Co-founder",
+   "website": "https://inqase.com",
+   "signals": [
+    "B2B",
+    "New Market"
+   ],
+   "hiring": true,
+   "amount": "$1.1M",
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "openings": 0,
@@ -345,7 +985,7 @@
    "date": "2026-11-25",
    "stage": "Seed",
    "amountUsd": 10000000,
-   "description": "Monitors enterprise AI agents and associates risky activity with accountable human owners.",
+   "description": "Monitors enterprise AI agents and associates risky activity with accountable human owners",
    "region": "Middle East",
    "country": "Israel",
    "investors": "NFX",
@@ -382,8 +1022,8 @@
    "date": "2026-11-25",
    "stage": "Seed",
    "amountUsd": 2200000,
-   "description": "Uses formal verification to prove smart contracts meet security properties and resist exploits.",
-   "region": "",
+   "description": "Uses formal verification to prove smart contracts meet security properties and resist exploits",
+   "region": "Europe",
    "country": "United Kingdom",
    "investors": "Frachtis, Metaplanet",
    "sources": [
@@ -420,7 +1060,7 @@
    "date": "2026-11-24",
    "stage": "Seed",
    "amountUsd": 12000000,
-   "description": "Discovers cryptographic exposures and manages remediation against post-quantum threats.",
+   "description": "Discovers cryptographic exposures and manages remediation against post-quantum threats",
    "region": "Middle East",
    "country": "Israel",
    "investors": "Castle Island Ventures",
@@ -458,7 +1098,7 @@
    "date": "2026-11-19",
    "stage": "Seed",
    "amountUsd": 12000000,
-   "description": "Discovers AI agents and enforces runtime protections against unsafe or hostile agent behavior.",
+   "description": "Discovers AI agents and enforces runtime protections against unsafe or hostile agent behavior",
    "region": "North America",
    "country": "United States",
    "investors": "Sierra Ventures",
@@ -496,7 +1136,7 @@
    "date": "2026-11-19",
    "stage": "Seed",
    "amountUsd": 1500000,
-   "description": "Automates cyber incident investigation and response workflows for security service providers.",
+   "description": "Automates cyber incident investigation and response workflows for security service providers",
    "region": "North America",
    "country": "United States",
    "investors": "",
@@ -567,7 +1207,7 @@
    "date": "2026-11-11",
    "stage": "Pre-Seed",
    "amountUsd": 6200000,
-   "description": "Provides on-device voice biometrics to detect synthetic identities and bots and authenticate users.",
+   "description": "Provides on-device voice biometrics to detect synthetic identities and bots and authenticate users",
    "region": "North America",
    "country": "United States",
    "investors": "Chicago Ventures",
@@ -605,7 +1245,7 @@
    "date": "2026-11-10",
    "stage": "Series A",
    "amountUsd": 37000000,
-   "description": "AI-agent security control plane that discovers agents and blocks or approves risky actions at runtime.",
+   "description": "AI-agent security control plane that discovers agents and blocks or approves risky actions at runtime",
    "region": "Middle East",
    "country": "Israel",
    "investors": "Battery Ventures",
@@ -642,7 +1282,7 @@
    "date": "2026-11-10",
    "stage": "Seed",
    "amountUsd": 33000000,
-   "description": "Cloud application recovery platform that maps dependencies, stores immutable backups, and orchestrates complete application restoration after cyber incidents.",
+   "description": "Cloud application recovery platform that maps dependencies, stores immutable backups, and orchestrates complete application restoration after cyber incidents",
    "region": "Middle East",
    "country": "Israel",
    "investors": "Norwest, Bessemer Venture Partners",
@@ -680,7 +1320,7 @@
    "date": "2026-11",
    "stage": "",
    "amountUsd": 150000000,
-   "description": "Builds sovereign cybersecurity and isolated AI cloud systems for governments and state entities.",
+   "description": "Builds sovereign cybersecurity and isolated AI cloud systems for governments and state entities",
    "region": "Middle East",
    "country": "Israel",
    "investors": "Founders Fund, General Catalyst, Sequoia Capital",
@@ -791,10 +1431,10 @@
    "date": "2026-11",
    "stage": "Series A",
    "amountUsd": 30000000,
-   "description": "Controls enterprise AI agent access, tool calls and high-impact actions through centralized policy enforcement.",
+   "description": "Controls enterprise AI agent access, tool calls and high-impact actions through centralized policy enforcement",
    "region": "North America",
    "country": "United States",
-   "investors": "Crosspoint Capital, Forgepoint Capital",
+   "investors": "CrossPoint Capital, Forgepoint Capital",
    "sources": [
     {
      "name": "New Market Pitch",
@@ -877,7 +1517,7 @@
    "date": "2026-11",
    "stage": "Series A",
    "amountUsd": 20000000,
-   "description": "Agent-native security platform that governs enterprise AI agents and enforces runtime controls on agent actions, data access, and tools.",
+   "description": "Agent-native security platform that governs enterprise AI agents and enforces runtime controls on agent actions, data access, and tools",
    "region": "North America",
    "country": "United States",
    "investors": "Blumberg Capital",
@@ -913,10 +1553,10 @@
    "date": "2026-11",
    "stage": "Seed",
    "amountUsd": 15000000,
-   "description": "Multi-agent security operations platform that generates attack telemetry to test detection coverage and repair detection gaps.",
+   "description": "Multi-agent security operations platform that generates attack telemetry to test detection coverage and repair detection gaps",
    "region": "Middle East",
    "country": "Israel",
-   "investors": "F2 Venture Capital, Pitango",
+   "investors": "F2 Venture Capital, Pitango Venture Capital",
    "sources": [
     {
      "name": "New Market Pitch",
@@ -937,7 +1577,7 @@
    "date": "2026-11",
    "stage": "Seed",
    "amountUsd": 12000000,
-   "description": "Detects, investigates and remediates risks to enterprise data accessed by humans and AI agents.",
+   "description": "Detects, investigates and remediates risks to enterprise data accessed by humans and AI agents",
    "region": "North America",
    "country": "United States",
    "investors": "Tanglin Venture Partners",
@@ -961,7 +1601,7 @@
    "date": "2026-11",
    "stage": "Seed",
    "amountUsd": 11000000,
-   "description": "Enforces security policies and runtime controls for enterprise AI tools and agents.",
+   "description": "Enforces security policies and runtime controls for enterprise AI tools and agents",
    "region": "Middle East",
    "country": "Israel",
    "investors": "TLV Partners",
@@ -999,7 +1639,7 @@
    "date": "2026-11",
    "stage": "Seed",
    "amountUsd": 10000000,
-   "description": "Builds AI agents that execute and automate cybersecurity operations.",
+   "description": "Builds AI agents that execute and automate cybersecurity operations",
    "region": "Middle East",
    "country": "Israel",
    "investors": "CRV",
@@ -1060,7 +1700,7 @@
    "date": "2026-11",
    "stage": "Seed",
    "amountUsd": 5000000,
-   "description": "Protects sensitive enterprise data from leakage and extraction through AI systems.",
+   "description": "Protects sensitive enterprise data from leakage and extraction through AI systems",
    "region": "North America",
    "country": "United States",
    "investors": "Moonshots Capital, Good Growth Capital",
@@ -1098,7 +1738,7 @@
    "date": "2026-11",
    "stage": "",
    "amountUsd": 4500000,
-   "description": "Uses AI agents to run applications in production-like sandboxes, reproduce defects and validate exploitable software vulnerabilities.",
+   "description": "Uses AI agents to run applications in production-like sandboxes, reproduce defects and validate exploitable software vulnerabilities",
    "region": "Europe",
    "country": "France",
    "investors": "",
@@ -1122,7 +1762,7 @@
    "date": "2026-11",
    "stage": "Seed",
    "amountUsd": 3100000,
-   "description": "AI platform that maps enterprise IT environments and automates root-cause analysis and remediation for IT and cybersecurity issues.",
+   "description": "AI platform that maps enterprise IT environments and automates root-cause analysis and remediation for IT and cybersecurity issues",
    "region": "Europe",
    "country": "Italy",
    "investors": "360 Capital",
@@ -1146,7 +1786,7 @@
    "date": "2026-11",
    "stage": "Seed",
    "amountUsd": 2500000,
-   "description": "Controls enterprise AI agent identities, permissions and activity records.",
+   "description": "Controls enterprise AI agent identities, permissions and activity records",
    "region": "North America",
    "country": "United States",
    "investors": "Beta Boom, Auriga Cyber Ventures",
@@ -1184,7 +1824,7 @@
    "date": "2026-11",
    "stage": "Pre-Seed",
    "amountUsd": 2000000,
-   "description": "Detects digital scams, impersonation and malicious communications before users act.",
+   "description": "Detects digital scams, impersonation and malicious communications before users act",
    "region": "North America",
    "country": "United States",
    "investors": "Paladin Capital Group",
@@ -1208,7 +1848,7 @@
    "date": "2026-11",
    "stage": "Stage undisclosed",
    "amountUsd": 1200000,
-   "description": "Provides adversarial AI security testing, secure architecture and SOC automation services.",
+   "description": "Provides adversarial AI security testing, secure architecture and SOC automation services",
    "region": "Europe",
    "country": "Switzerland",
    "investors": "",
@@ -1394,7 +2034,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 34,
+   "openings": 38,
    "careersUrl": "https://jobs.ashbyhq.com/armadin"
   },
   {
@@ -1427,7 +2067,7 @@
    "date": "2026-10",
    "stage": "Seed",
    "amountUsd": 70000000,
-   "description": "Develops automated formal verification to mathematically prove software code meets safety and security requirements.",
+   "description": "Develops automated formal verification to mathematically prove software code meets safety and security requirements",
    "region": "North America",
    "country": "United States",
    "investors": "",
@@ -1571,7 +2211,7 @@
    "date": "2026-10",
    "stage": "Growth Equity",
    "amountUsd": 28000000,
-   "description": "Verifies business identities and protects trusted communications against impersonation, fraud and caller-identity abuse.",
+   "description": "Verifies business identities and protects trusted communications against impersonation, fraud and caller-identity abuse",
    "region": "North America",
    "country": "United States",
    "investors": "Edison Partners",
@@ -1595,7 +2235,7 @@
    "date": "2026-10",
    "stage": "Series A",
    "amountUsd": 25000000,
-   "description": "Security platform for enterprise AI agents",
+   "description": "Runtime application security using production context",
    "region": "North America",
    "country": "United States",
    "investors": "Glilot Capital Partners, Sienna Venture Capital",
@@ -1619,7 +2259,7 @@
    "date": "2026-10",
    "stage": "Seed",
    "amountUsd": 21000000,
-   "description": "Security platform for AI agents",
+   "description": "Enterprise generative AI data exposure protection",
    "region": "North America",
    "country": "United States",
    "investors": "SYN Ventures, Race Capital",
@@ -1691,7 +2331,7 @@
    "date": "2026-10",
    "stage": "",
    "amountUsd": 10000000,
-   "description": "Offers continuous AI-powered penetration testing with human verification for small and midsize businesses.",
+   "description": "Offers continuous AI-powered penetration testing with human verification for small and midsize businesses",
    "region": "North America",
    "country": "United States",
    "investors": "Ridown Capital",
@@ -1739,7 +2379,7 @@
    "date": "2026-10",
    "stage": "",
    "amountUsd": 10000000,
-   "description": "Develops endpoint software that hides sensitive data and prevents ransomware and unauthorized AI activity.",
+   "description": "Develops endpoint software that hides sensitive data and prevents ransomware and unauthorized AI activity",
    "region": "North America",
    "country": "United States",
    "investors": "",
@@ -1787,7 +2427,7 @@
    "date": "2026-10",
    "stage": "Seed",
    "amountUsd": 7000000,
-   "description": "Agent infrastructure platform that gives each AI agent a scoped identity, least-privilege permissions and auditable access to enterprise tools and models.",
+   "description": "Agent infrastructure platform that gives each AI agent a scoped identity, least-privilege permissions and auditable access to enterprise tools and models",
    "region": "North America",
    "country": "United States",
    "investors": "Cowboy Ventures",
@@ -1811,7 +2451,7 @@
    "date": "2026-10",
    "stage": "Seed",
    "amountUsd": 7000000,
-   "description": "Uses a security context graph and AI agents to expose interconnected cyber risks and automate investigations.",
+   "description": "Uses a security context graph and AI agents to expose interconnected cyber risks and automate investigations",
    "region": "North America",
    "country": "United States",
    "investors": "Wing Venture Capital",
@@ -1999,7 +2639,7 @@
    "date": "2026-10",
    "stage": "Seed",
    "amountUsd": 3000000,
-   "description": "Enforces identity access permissions for employees, service accounts and AI agents to prevent unauthorized actions.",
+   "description": "Enforces identity access permissions for employees, service accounts and AI agents to prevent unauthorized actions",
    "region": "Europe",
    "country": "Germany",
    "investors": "Atlantic Labs",
@@ -2037,7 +2677,7 @@
    "date": "2026-10",
    "stage": "Seed",
    "amountUsd": 3000000,
-   "description": "Application-security platform using AI and deterministic analysis to identify and automatically remediate software vulnerabilities.",
+   "description": "Application-security platform using AI and deterministic analysis to identify and automatically remediate software vulnerabilities",
    "region": "North America",
    "country": "United States",
    "investors": "Paladin Capital Group",
@@ -2100,7 +2740,7 @@
    "date": "2026-10",
    "stage": "Seed",
    "amountUsd": 318000,
-   "description": "Provides Privaco password and access security for employees and AI agents.",
+   "description": "Provides Privaco password and access security for employees and AI agents",
    "region": "Asia-Pacific",
    "country": "Japan",
    "investors": "",
@@ -2534,32 +3174,8 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 23,
+   "openings": 24,
    "careersUrl": "https://job-boards.greenhouse.io/island"
-  },
-  {
-   "name": "Cyera",
-   "category": "Data Security and Cyber Recovery",
-   "date": "2026-09",
-   "stage": "Series G extension",
-   "amountUsd": 400000000,
-   "description": "Data security posture management platform",
-   "region": "North America",
-   "country": "United States",
-   "investors": "Goldman Sachs Alternatives",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    }
-   ],
-   "amount": "$400M",
-   "rounds": 6,
-   "firstSeen": "2026-12-13",
-   "signals": [],
-   "hiring": false,
-   "openings": 0,
-   "careersUrl": ""
   },
   {
    "name": "Exein",
@@ -2637,7 +3253,7 @@
    "name": "Reco",
    "category": "Cloud and Infrastructure Security",
    "date": "2026-09",
-   "stage": "Series B",
+   "stage": "Series B extension",
    "amountUsd": 55000000,
    "description": "SaaS and AI security management",
    "region": "North America",
@@ -2687,7 +3303,7 @@
    "date": "2026-09",
    "stage": "Series A",
    "amountUsd": 27000000,
-   "description": "Machine identity security software",
+   "description": "Network edge security management across existing controls",
    "region": "Middle East",
    "country": "Israel",
    "investors": "Blackstone",
@@ -2772,7 +3388,7 @@
    "name": "Reality Defender",
    "category": "AI Attack and Agent Security",
    "date": "2026-09",
-   "stage": "Series A",
+   "stage": "Series A extension",
    "amountUsd": 18000000,
    "description": "Deepfake and synthetic media detection",
    "region": "North America",
@@ -3200,7 +3816,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 185,
+   "openings": 179,
    "careersUrl": "https://jobs.ashbyhq.com/horizon3ai"
   },
   {
@@ -3255,7 +3871,7 @@
    "name": "Obsidian Security",
    "category": "Cloud and Infrastructure Security",
    "date": "2026-08",
-   "stage": "Series D+",
+   "stage": "Series D",
    "amountUsd": 85000000,
    "description": "SaaS security posture and monitoring",
    "region": "North America",
@@ -3391,7 +4007,7 @@
    "date": "2026-08",
    "stage": "Seed",
    "amountUsd": 8000000,
-   "description": "Security testing and monitoring for AI systems",
+   "description": "Runtime governance for autonomous enterprise agents",
    "region": "Middle East",
    "country": "Israel",
    "investors": "Hetz Ventures",
@@ -3492,7 +4108,7 @@
    "date": "2026-08",
    "stage": "Pre-Seed",
    "amountUsd": 2600000,
-   "description": "AI cybersecurity investigation platform",
+   "description": "Human verification and mobile bot detection",
    "region": "Europe",
    "country": "Germany",
    "investors": "Market One Capital",
@@ -3599,7 +4215,7 @@
    "amount": "$100M",
    "rounds": 3,
    "firstSeen": "2026-12-13",
-   "openings": 28,
+   "openings": 27,
    "careersUrl": "https://jobs.ashbyhq.com/glow"
   },
   {
@@ -3894,7 +4510,7 @@
    "name": "ThreatLocker",
    "category": "Network, Access and Endpoint Defense",
    "date": "2026-07",
-   "stage": "Series D+",
+   "stage": "Series F",
    "amountUsd": 190000000,
    "description": "Zero-trust endpoint and application security",
    "region": "North America",
@@ -3959,7 +4575,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 32,
+   "openings": 33,
    "careersUrl": "https://jobs.ashbyhq.com/eye-security"
   },
   {
@@ -4046,7 +4662,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 8,
+   "openings": 7,
    "careersUrl": "https://job-boards.greenhouse.io/riskledger"
   },
   {
@@ -4092,7 +4708,7 @@
    "name": "Twenty",
    "category": "Application and Software Supply Chain Security",
    "date": "2026-07",
-   "stage": "Series B",
+   "stage": "Series B extension",
    "amountUsd": 30000000,
    "description": "Cybersecurity automation and response platform",
    "region": "North America",
@@ -4161,45 +4777,6 @@
    "careersUrl": ""
   },
   {
-   "name": "QIZ Security",
-   "category": "Network, Access and Endpoint Defense",
-   "date": "2026-07",
-   "stage": "Seed",
-   "amountUsd": 17000000,
-   "description": "Cloud and application security posture management",
-   "region": "North America",
-   "country": "United States",
-   "investors": "Bessemer Venture Partners, Merlin Ventures",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    },
-    {
-     "name": "Funded Startups Daily",
-     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
-    },
-    {
-     "name": "Announcement",
-     "url": "https://www.prnewswire.com/news-releases/qiz-security-raises-17m-seed-to-lead-cyber-readiness-for-the-post-quantum-era-302820074.html"
-    }
-   ],
-   "founder": "Ben Volkow",
-   "founderTitle": "Co-Founder & CEO",
-   "website": "https://qiz.security",
-   "linkedin": "https://www.linkedin.com/in/benvolkow/",
-   "signals": [
-    "B2B",
-    "Enterprise"
-   ],
-   "hiring": false,
-   "amount": "$17M",
-   "rounds": 1,
-   "firstSeen": "2026-12-13",
-   "openings": 0,
-   "careersUrl": ""
-  },
-  {
    "name": "Pulse Security",
    "category": "Security Operations and Threat Intelligence",
    "date": "2026-07",
@@ -4244,7 +4821,7 @@
    "date": "2026-07",
    "stage": "Pre-Seed",
    "amountUsd": 3300000,
-   "description": "Application security and software risk management",
+   "description": "Cloud security architecture design and validation",
    "region": "Europe",
    "country": "Netherlands",
    "investors": "Curiosity VC, eCAPITAL",
@@ -4444,30 +5021,6 @@
    "careersUrl": ""
   },
   {
-   "name": "Runlayer",
-   "category": "Application and Software Supply Chain Security",
-   "date": "2026-06",
-   "stage": "Series A",
-   "amountUsd": 30000000,
-   "description": "Security monitoring for AI tool integrations",
-   "region": "North America",
-   "country": "United States",
-   "investors": "Felicis",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    }
-   ],
-   "amount": "$30M",
-   "rounds": 2,
-   "firstSeen": "2026-12-13",
-   "signals": [],
-   "hiring": false,
-   "openings": 23,
-   "careersUrl": "https://jobs.ashbyhq.com/runlayer"
-  },
-  {
    "name": "Aryon Security",
    "category": "Cloud and Infrastructure Security",
    "date": "2026-06",
@@ -4527,7 +5080,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 10,
    "careersUrl": "https://jobs.ashbyhq.com/nebulock"
   },
   {
@@ -4536,7 +5089,7 @@
    "date": "2026-06",
    "stage": "Series A",
    "amountUsd": 25000000,
-   "description": "Application security testing for AI-generated code",
+   "description": "Agentic software vulnerability detection and remediation",
    "region": "North America",
    "country": "United States",
    "investors": "Third Point Ventures",
@@ -4551,7 +5104,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 6,
    "careersUrl": "https://jobs.ashbyhq.com/pi-security"
   },
   {
@@ -4704,7 +5257,7 @@
    "date": "2026-06",
    "stage": "Seed",
    "amountUsd": 7000000,
-   "description": "AI security testing and attack simulation",
+   "description": "Automated identity risk investigation and remediation",
    "region": "North America",
    "country": "United States",
    "investors": "Ibex Investors, Skywell Capital Partners",
@@ -4791,7 +5344,7 @@
    "date": "2026-06",
    "stage": "Seed",
    "amountUsd": 5200000,
-   "description": "Cybersecurity exposure and attack surface management",
+   "description": "Automated threat modeling for software development",
    "region": "Europe",
    "country": "Sweden",
    "investors": "Seed Capital Denmark",
@@ -4815,7 +5368,7 @@
    "date": "2026-06",
    "stage": "Pre-Seed",
    "amountUsd": 2100000,
-   "description": "Cybersecurity exposure and attack-surface management",
+   "description": "Automated vulnerability remediation for container images",
    "region": "North America",
    "country": "United States",
    "investors": "",
@@ -4964,7 +5517,7 @@
    "date": "2026-05",
    "stage": "Series A",
    "amountUsd": 40000000,
-   "description": "Browser and web application security monitoring",
+   "description": "Personalized cybersecurity awareness training for employees",
    "region": "North America",
    "country": "United States",
    "investors": "Index Ventures",
@@ -4986,7 +5539,7 @@
    "name": "XBOW",
    "category": "Cyber Risk, Assurance and Insurance",
    "date": "2026-05",
-   "stage": "Series C",
+   "stage": "Series C extension",
    "amountUsd": 35000000,
    "description": "Autonomous penetration testing for software vulnerabilities",
    "region": "North America",
@@ -5106,7 +5659,7 @@
    "name": "Lastwall",
    "category": "Identity and Data Security",
    "date": "2026-05",
-   "stage": "Series A",
+   "stage": "Series A extension",
    "amountUsd": 12000000,
    "description": "Passwordless identity and authentication security",
    "region": "North America",
@@ -5119,30 +5672,6 @@
     }
    ],
    "amount": "$12M",
-   "rounds": 1,
-   "firstSeen": "2026-12-13",
-   "signals": [],
-   "hiring": false,
-   "openings": 0,
-   "careersUrl": ""
-  },
-  {
-   "name": "White Circle",
-   "category": "AI Attack and Agent Security",
-   "date": "2026-05",
-   "stage": "Seed",
-   "amountUsd": 11000000,
-   "description": "Runtime security controls for AI systems",
-   "region": "North America",
-   "country": "United States",
-   "investors": "",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    }
-   ],
-   "amount": "$11M",
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
@@ -5252,7 +5781,7 @@
    "date": "2026-05",
    "stage": "Seed",
    "amountUsd": 3000000,
-   "description": "Cloud identity and access security software",
+   "description": "Adaptive security awareness training and attack simulations",
    "region": "North America",
    "country": "United States",
    "investors": "Aspiron Ventures",
@@ -5418,7 +5947,7 @@
    "date": "2026-04",
    "stage": "Seed",
    "amountUsd": 19000000,
-   "description": "Autonomous security operations and threat detection",
+   "description": "Automated cybersecurity detection engineering platform",
    "region": "North America",
    "country": "United States",
    "investors": "TechOperators",
@@ -5457,7 +5986,7 @@
    "date": "2026-04",
    "stage": "Series A",
    "amountUsd": 15000000,
-   "description": "Cyber threat intelligence and risk monitoring",
+   "description": "Continuous enterprise penetration and security testing",
    "region": "Europe",
    "country": "Switzerland",
    "investors": "Direttissima Growth Partners",
@@ -5481,7 +6010,7 @@
    "date": "2026-04",
    "stage": "Series A",
    "amountUsd": 13000000,
-   "description": "Autonomous cybersecurity assessment and testing",
+   "description": "Zero trust security for data in transit",
    "region": "North America",
    "country": "United States",
    "investors": "First In",
@@ -5694,7 +6223,7 @@
    "date": "2026-04",
    "stage": "Seed",
    "amountUsd": 1300000,
-   "description": "Cybersecurity monitoring and response software",
+   "description": "Confidential computing infrastructure for secure AI agents",
    "region": "Asia-Pacific",
    "country": "Japan",
    "investors": "Genesia Ventures",
@@ -5783,6 +6312,30 @@
    "careersUrl": ""
   },
   {
+   "name": "Depi",
+   "category": "Application and Software Supply Chain Security",
+   "date": "2026-03",
+   "stage": "Pre-Seed",
+   "amountUsd": 5900000,
+   "description": "AI offensive security for finding software vulnerabilities",
+   "region": "Europe",
+   "country": "France",
+   "investors": "20VC, Seedcamp",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$5.9M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
    "name": "TENEX.AI",
    "category": "Security Operations and Threat Intelligence",
    "date": "2026-03",
@@ -5851,7 +6404,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 29,
+   "openings": 28,
    "careersUrl": "https://jobs.ashbyhq.com/cape"
   },
   {
@@ -5875,7 +6428,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 27,
+   "openings": 29,
    "careersUrl": "https://jobs.ashbyhq.com/workos"
   },
   {
@@ -5954,7 +6507,7 @@
    "name": "Censys",
    "category": "Security Operations and Threat Intelligence",
    "date": "2026-03",
-   "stage": "Series D+",
+   "stage": "Series D",
    "amountUsd": 40000000,
    "description": "Internet intelligence and attack-surface management",
    "region": "North America",
@@ -5971,7 +6524,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 19,
+   "openings": 27,
    "careersUrl": "https://job-boards.greenhouse.io/censys"
   },
   {
@@ -6307,7 +6860,7 @@
    "date": "2026-03",
    "stage": "Series A",
    "amountUsd": 20000000,
-   "description": "SaaS security posture and access governance",
+   "description": "Automated cybersecurity exposure remediation and validation",
    "region": "North America",
    "country": "United States",
    "investors": "Acrew Capital",
@@ -6361,7 +6914,7 @@
    "amount": "$18M",
    "rounds": 1,
    "firstSeen": "2026-12-13",
-   "openings": 8,
+   "openings": 9,
    "careersUrl": "https://jobs.ashbyhq.com/escape"
   },
   {
@@ -6418,7 +6971,7 @@
    "date": "2026-03",
    "stage": "Series B",
    "amountUsd": 14000000,
-   "description": "Behavioral biometrics fraud detection",
+   "description": "Cyberattack and fraud prevention for financial institutions",
    "region": "Europe",
    "country": "Italy",
    "investors": "United Ventures, eCAPITAL",
@@ -6481,7 +7034,7 @@
    "date": "2026-03",
    "stage": "Seed",
    "amountUsd": 10000000,
-   "description": "Automated cybersecurity assessments for internet assets",
+   "description": "Palm-based biometric human identity verification",
    "region": "North America",
    "country": "United States",
    "investors": "Polychain Capital",
@@ -6517,30 +7070,6 @@
    ],
    "amount": "$6M",
    "rounds": 2,
-   "firstSeen": "2026-12-13",
-   "signals": [],
-   "hiring": false,
-   "openings": 0,
-   "careersUrl": ""
-  },
-  {
-   "name": "Lupin & Holmes",
-   "category": "Application and Software Supply Chain Security",
-   "date": "2026-03",
-   "stage": "Pre-Seed",
-   "amountUsd": 5900000,
-   "description": "Cybersecurity assessment and attack simulation",
-   "region": "Europe",
-   "country": "France",
-   "investors": "20VC, Seedcamp",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    }
-   ],
-   "amount": "$5.9M",
-   "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
@@ -6688,7 +7217,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 13,
+   "openings": 10,
    "careersUrl": "https://jobs.ashbyhq.com/upguard"
   },
   {
@@ -6712,7 +7241,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 28,
+   "openings": 26,
    "careersUrl": "https://jobs.ashbyhq.com/zafran-security"
   },
   {
@@ -6889,7 +7418,7 @@
    "date": "2026-02",
    "stage": "Series A",
    "amountUsd": 25000000,
-   "description": "Cybersecurity risk and compliance software",
+   "description": "Just-in-time privileged access management software",
    "region": "North America",
    "country": "United States",
    "investors": "IVP",
@@ -6928,7 +7457,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 8,
    "careersUrl": "https://job-boards.greenhouse.io/vulncheck"
   },
   {
@@ -7079,7 +7608,7 @@
    "name": "Claroty",
    "category": "Network, Access and Endpoint Defense",
    "date": "2026-01",
-   "stage": "Series D+",
+   "stage": "Series F",
    "amountUsd": 150000000,
    "description": "Secures industrial and cyber-physical systems",
    "region": "North America",
@@ -7120,7 +7649,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 40,
+   "openings": 39,
    "careersUrl": "https://job-boards.greenhouse.io/torq"
   },
   {
@@ -7144,7 +7673,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 12,
+   "openings": 11,
    "careersUrl": "https://jobs.ashbyhq.com/witnessai"
   },
   {
@@ -7168,7 +7697,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 15,
+   "openings": 16,
    "careersUrl": "https://jobs.ashbyhq.com/outtake"
   },
   {
@@ -7325,7 +7854,7 @@
    "date": "2026-01",
    "stage": "Series A",
    "amountUsd": 12000000,
-   "description": "Cloud security posture and access management",
+   "description": "Cybersecurity mesh orchestration and execution platform",
    "region": "North America",
    "country": "United States",
    "investors": "Lobby Capital",
@@ -7445,7 +7974,7 @@
    "date": "2026-01",
    "stage": "Seed",
    "amountUsd": 5500000,
-   "description": "Automated penetration testing for cloud systems",
+   "description": "Integrated cybersecurity and compliance platform for startups",
    "region": "North America",
    "country": "United States",
    "investors": "MHS Capital",
@@ -7580,7 +8109,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 63,
+   "openings": 59,
    "careersUrl": "https://jobs.lever.co/saviynt"
   },
   {
@@ -7628,7 +8157,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 360,
+   "openings": 364,
    "careersUrl": "https://job-boards.greenhouse.io/verkada"
   },
   {
@@ -7724,7 +8253,7 @@
    "date": "2025-12",
    "stage": "Series A",
    "amountUsd": 35000000,
-   "description": "AI security testing for software",
+   "description": "Hardened container images for secure software infrastructure",
    "region": "Middle East",
    "country": "Israel",
    "investors": "N47",
@@ -7748,7 +8277,7 @@
    "date": "2025-12",
    "stage": "Series A",
    "amountUsd": 22000000,
-   "description": "Deepfake-proof identity verification for workforce",
+   "description": "Real-time detection of enterprise impersonation attacks",
    "region": "North America",
    "country": "United States",
    "investors": "Redpoint Ventures, Battery Ventures",
@@ -7988,7 +8517,7 @@
    "date": "2025-12",
    "stage": "Seed",
    "amountUsd": 9000000,
-   "description": "Automated application security testing software",
+   "description": "Exploitability-based vulnerability prioritization and remediation",
    "region": "North America",
    "country": "United States",
    "investors": "Redpoint Ventures, TLV Partners, Maple Capital",
@@ -8084,7 +8613,7 @@
    "date": "2025-12",
    "stage": "",
    "amountUsd": 6500000,
-   "description": "Security testing for autonomous AI agents",
+   "description": "Automated blockchain security testing and risk monitoring",
    "region": "North America",
    "country": "United States",
    "investors": "Blockchange Ventures, Decasonic, Delphi Ventures, New Form Capital",
@@ -8274,7 +8803,7 @@
    "name": "Gardiyan",
    "category": "Security Operations and Threat Intelligence",
    "date": "2025-12",
-   "stage": "Growth Equity",
+   "stage": "Seed",
    "amountUsd": 2000000,
    "description": "Enterprise network and endpoint security software",
    "region": "Europe",
@@ -8459,7 +8988,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 8,
    "careersUrl": "https://job-boards.greenhouse.io/sweetsecurity"
   },
   {
@@ -8485,30 +9014,6 @@
    "hiring": false,
    "openings": 0,
    "careersUrl": ""
-  },
-  {
-   "name": "Doppel",
-   "category": "Security Operations and Threat Intelligence",
-   "date": "2025-11",
-   "stage": "Series C",
-   "amountUsd": 70000000,
-   "description": "Digital impersonation and phishing defense",
-   "region": "North America",
-   "country": "United States",
-   "investors": "Bessemer Venture Partners",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    }
-   ],
-   "amount": "$70M",
-   "rounds": 3,
-   "firstSeen": "2026-12-13",
-   "signals": [],
-   "hiring": false,
-   "openings": 22,
-   "careersUrl": "https://job-boards.greenhouse.io/doppel"
   },
   {
    "name": "Apono",
@@ -8555,7 +9060,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 3,
+   "openings": 4,
    "careersUrl": "https://job-boards.greenhouse.io/specterops"
   },
   {
@@ -8852,7 +9357,7 @@
    "date": "2025-11",
    "stage": "Seed",
    "amountUsd": 10000000,
-   "description": "Exposure management and attack path analysis",
+   "description": "Preventive cloud security policy enforcement",
    "region": "Middle East",
    "country": "Israel",
    "investors": "10D, MizMaa Ventures",
@@ -8900,7 +9405,7 @@
    "date": "2025-11",
    "stage": "Seed",
    "amountUsd": 7000000,
-   "description": "Automated web application security testing",
+   "description": "Automated threat modeling and security design reviews",
    "region": "Asia-Pacific",
    "country": "India",
    "investors": "Accel",
@@ -8946,7 +9451,7 @@
    "name": "Secure.com",
    "category": "Security Operations and Threat Intelligence",
    "date": "2025-11",
-   "stage": "Seed",
+   "stage": "Pre-Seed",
    "amountUsd": 4500000,
    "description": "AI security agents for threat remediation",
    "region": "North America",
@@ -9107,7 +9612,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 17,
+   "openings": 16,
    "careersUrl": "https://jobs.ashbyhq.com/filigran"
   },
   {
@@ -9131,7 +9636,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 10,
    "careersUrl": "https://jobs.ashbyhq.com/oneleet"
   },
   {
@@ -9491,7 +9996,7 @@
    "date": "2025-10",
    "stage": "Seed",
    "amountUsd": 1600000,
-   "description": "Quantum-safe cybersecurity testing software",
+   "description": "Quantum fiber-optic link interception detection",
    "region": "Asia-Pacific",
    "country": "Australia",
    "investors": "Uniseed",
@@ -9539,7 +10044,7 @@
    "date": "2025-10",
    "stage": "Pre-Seed",
    "amountUsd": 624000,
-   "description": "AI governance and cybersecurity consulting software",
+   "description": "Automated cybersecurity platform for managed service providers",
    "region": "Europe",
    "country": "Lithuania",
    "investors": "",
@@ -9558,28 +10063,28 @@
    "careersUrl": ""
   },
   {
-   "name": "Irregular",
-   "category": "AI Attack and Agent Security",
+   "name": "Origin",
+   "category": "Network, Access and Endpoint Defense",
    "date": "2025-09",
-   "stage": "Seed",
-   "amountUsd": 80000000,
-   "description": "Frontier AI security testing",
+   "stage": "",
+   "amountUsd": 16000000,
+   "description": "Automated security testing software",
    "region": "North America",
    "country": "United States",
-   "investors": "Sequoia Capital, Redpoint Ventures",
+   "investors": "Brightmind Partners",
    "sources": [
     {
      "name": "New Market Pitch",
      "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
     }
    ],
-   "amount": "$80M",
+   "amount": "$16M",
    "rounds": 1,
-   "firstSeen": "2026-12-13",
+   "firstSeen": "2026-12-25",
    "signals": [],
    "hiring": false,
-   "openings": 7,
-   "careersUrl": "https://jobs.ashbyhq.com/irregular"
+   "openings": 0,
+   "careersUrl": ""
   },
   {
    "name": "Remedio",
@@ -9626,7 +10131,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 114,
+   "openings": 107,
    "careersUrl": "https://job-boards.greenhouse.io/catonetworks"
   },
   {
@@ -9813,45 +10318,6 @@
    "careersUrl": ""
   },
   {
-   "name": "Prelude Security",
-   "category": "Network, Access and Endpoint Defense",
-   "date": "2025-09",
-   "stage": "Series A",
-   "amountUsd": 16000000,
-   "description": "Automated security testing software",
-   "region": "North America",
-   "country": "United States",
-   "investors": "Brightmind Partners",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    },
-    {
-     "name": "Funded Startups Daily",
-     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
-    },
-    {
-     "name": "Announcement",
-     "url": "https://www.eu-startups.com/2026/05/paris-based-prelude-raises-e17-2-million-series-a-to-scale-its-onboarding-and-trust-infrastructure-platform/"
-    }
-   ],
-   "founder": "Matias Berny",
-   "founderTitle": "Co-founder & CEO",
-   "website": "https://prelude.so",
-   "linkedin": "https://www.linkedin.com/in/matiasberny/",
-   "signals": [
-    "API-First",
-    "Dev Tools"
-   ],
-   "hiring": false,
-   "amount": "$16M",
-   "rounds": 1,
-   "firstSeen": "2026-12-13",
-   "openings": 0,
-   "careersUrl": ""
-  },
-  {
    "name": "Cerby",
    "category": "Identity and Data Security",
    "date": "2025-09",
@@ -9929,7 +10395,7 @@
    "date": "2025-09",
    "stage": "Seed",
    "amountUsd": 8000000,
-   "description": "AI-native cloud security operations platform",
+   "description": "Identity security for human and machine accounts",
    "region": "Middle East",
    "country": "Israel",
    "investors": "Norwest, toDay Ventures, Jibe Ventures",
@@ -10143,7 +10609,7 @@
    "name": "Vanta",
    "category": "Cyber Risk, Assurance and Insurance",
    "date": "2025-07",
-   "stage": "Series D+",
+   "stage": "Series D",
    "amountUsd": 150000000,
    "description": "Automated compliance and trust management",
    "region": "North America",
@@ -10160,7 +10626,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 38,
+   "openings": 37,
    "careersUrl": "https://jobs.ashbyhq.com/vanta"
   },
   {
@@ -10215,7 +10681,7 @@
    "name": "Axonius",
    "category": "Network, Access and Endpoint Defense",
    "date": "2025-07",
-   "stage": "Series D+",
+   "stage": "Series E-2",
    "amountUsd": 80000000,
    "description": "Cybersecurity asset management platform",
    "region": "North America",
@@ -10232,7 +10698,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 19,
+   "openings": 18,
    "careersUrl": "https://job-boards.greenhouse.io/axonius"
   },
   {
@@ -10328,7 +10794,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 10,
    "careersUrl": "https://job-boards.greenhouse.io/dropzoneai"
   },
   {
@@ -10433,7 +10899,7 @@
    "date": "2025-07",
    "stage": "Seed",
    "amountUsd": 13000000,
-   "description": "Warranty-backed vulnerability management software",
+   "description": "Evidence-based vulnerability scanning and risk prioritization",
    "region": "North America",
    "country": "United States",
    "investors": "Ballistic Ventures",
@@ -10601,7 +11067,7 @@
    "date": "2025-07",
    "stage": "Pre-Seed",
    "amountUsd": 1800000,
-   "description": "Secure browser isolation and access software",
+   "description": "Internet infrastructure graph for cyber threat detection",
    "region": "Europe",
    "country": "Netherlands",
    "investors": "Atlas AI^VB Fund I",
@@ -10664,7 +11130,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 2,
+   "openings": 4,
    "careersUrl": "https://job-boards.greenhouse.io/guardz"
   },
   {
@@ -11004,36 +11470,12 @@
    "careersUrl": ""
   },
   {
-   "name": "Clarity",
-   "category": "Identity and Data Security",
-   "date": "2025-05",
-   "stage": "Series A",
-   "amountUsd": 9000000,
-   "description": "Identity verification against hiring fraud",
-   "region": "Middle East",
-   "country": "Israel",
-   "investors": "Venture Guides",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    }
-   ],
-   "amount": "$9M",
-   "rounds": 2,
-   "firstSeen": "2026-12-13",
-   "signals": [],
-   "hiring": false,
-   "openings": 0,
-   "careersUrl": ""
-  },
-  {
    "name": "Unbound",
    "category": "Cloud and Infrastructure Security",
    "date": "2025-05",
    "stage": "Seed",
    "amountUsd": 4000000,
-   "description": "Security broker for AI coding agents",
+   "description": "AI gateway controlling enterprise generative AI use",
    "region": "North America",
    "country": "United States",
    "investors": "Race Capital",
@@ -11105,7 +11547,7 @@
    "date": "2025-05",
    "stage": "Pre-Seed",
    "amountUsd": 400000,
-   "description": "Passwordless identity and device security software",
+   "description": "Data privacy and compliance management software",
    "region": "Asia-Pacific",
    "country": "India",
    "investors": "Aevitas Capital",
@@ -11144,7 +11586,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 93,
+   "openings": 84,
    "careersUrl": "https://job-boards.greenhouse.io/chainguard"
   },
   {
@@ -11168,14 +11610,14 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 95,
+   "openings": 102,
    "careersUrl": "https://job-boards.greenhouse.io/tailscale"
   },
   {
    "name": "Veza",
    "category": "Identity and Data Security",
    "date": "2025-04",
-   "stage": "Series D+",
+   "stage": "Series D",
    "amountUsd": 108000000,
    "description": "Identity authorization and access governance platform",
    "region": "North America",
@@ -11199,7 +11641,7 @@
    "name": "Cyberhaven",
    "category": "Data Security and Cyber Recovery",
    "date": "2025-04",
-   "stage": "Series D+",
+   "stage": "Series D",
    "amountUsd": 100000000,
    "description": "AI-powered data loss prevention and insider-risk",
    "region": "North America",
@@ -11240,7 +11682,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 37,
+   "openings": 29,
    "careersUrl": "https://job-boards.greenhouse.io/endorlabs"
   },
   {
@@ -11277,30 +11719,6 @@
    "region": "Middle East",
    "country": "Israel",
    "investors": "Insight Partners, Entrée Capital",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    }
-   ],
-   "amount": "$37M",
-   "rounds": 2,
-   "firstSeen": "2026-12-13",
-   "signals": [],
-   "hiring": false,
-   "openings": 0,
-   "careersUrl": ""
-  },
-  {
-   "name": "Aurascape",
-   "category": "AI Attack and Agent Security",
-   "date": "2025-04",
-   "stage": "Series A",
-   "amountUsd": 37000000,
-   "description": "AI application security and data protection",
-   "region": "North America",
-   "country": "United States",
-   "investors": "Mayfield, Menlo Ventures",
    "sources": [
     {
      "name": "New Market Pitch",
@@ -11537,7 +11955,7 @@
    "date": "2025-04",
    "stage": "Series A",
    "amountUsd": 10000000,
-   "description": "Cybersecurity analytics and data protection software",
+   "description": "Encryption and threat detection for data-in-use",
    "region": "North America",
    "country": "United States",
    "investors": "Pelion Venture Partners",
@@ -11988,6 +12406,30 @@
    "careersUrl": ""
   },
   {
+   "name": "Haven Enterprise",
+   "category": "Application and Software Supply Chain Security",
+   "date": "2025-02",
+   "stage": "Seed",
+   "amountUsd": 8500000,
+   "description": "Browser security for sensitive enterprise workflows",
+   "region": "North America",
+   "country": "United States",
+   "investors": "Valley Capital Partners",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$8.5M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
    "name": "Drata",
    "category": "Cyber Risk, Assurance and Insurance",
    "date": "2025-02",
@@ -12008,7 +12450,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 5,
+   "openings": 7,
    "careersUrl": "https://jobs.ashbyhq.com/drata"
   },
   {
@@ -12032,14 +12474,14 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 32,
+   "openings": 30,
    "careersUrl": "https://job-boards.greenhouse.io/tines"
   },
   {
    "name": "Semgrep",
    "category": "Application and Software Supply Chain Security",
    "date": "2025-02",
-   "stage": "Series D+",
+   "stage": "Series D",
    "amountUsd": 100000000,
    "description": "Developer code vulnerability scanning",
    "region": "North America",
@@ -12065,7 +12507,7 @@
    "date": "2025-02",
    "stage": "Series A",
    "amountUsd": 50000000,
-   "description": "Network security using known-good enforcement",
+   "description": "Ransomware detection, deflection and recovery for enterprises",
    "region": "North America",
    "country": "United States",
    "investors": "Ballistic Ventures",
@@ -12257,7 +12699,7 @@
    "date": "2025-02",
    "stage": "Seed",
    "amountUsd": 12000000,
-   "description": "Automated software supply chain security platform",
+   "description": "Developer security posture and code risk monitoring",
    "region": "North America",
    "country": "United States",
    "investors": "Dell Technologies Capital",
@@ -12292,30 +12734,6 @@
     }
    ],
    "amount": "$10M",
-   "rounds": 1,
-   "firstSeen": "2026-12-13",
-   "signals": [],
-   "hiring": false,
-   "openings": 0,
-   "careersUrl": ""
-  },
-  {
-   "name": "MirrorTab",
-   "category": "Application and Software Supply Chain Security",
-   "date": "2025-02",
-   "stage": "Seed",
-   "amountUsd": 8500000,
-   "description": "Browser security for sensitive enterprise workflows",
-   "region": "North America",
-   "country": "United States",
-   "investors": "Valley Capital Partners",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    }
-   ],
-   "amount": "$8.5M",
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
@@ -12425,7 +12843,7 @@
    "date": "2025-01",
    "stage": "Series B",
    "amountUsd": 30000000,
-   "description": "Cloud and AI agent security",
+   "description": "Threat detection and response for cloud systems",
    "region": "Middle East",
    "country": "Israel",
    "investors": "SYN Ventures",
@@ -12512,7 +12930,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 5,
+   "openings": 4,
    "careersUrl": "https://job-boards.greenhouse.io/tokensecurity"
   },
   {
@@ -12713,7 +13131,7 @@
    "date": "2024-12",
    "stage": "Series B",
    "amountUsd": 45000000,
-   "description": "Security for AI agents and identities",
+   "description": "Security for enterprise non-human identities",
    "region": "North America",
    "country": "United States",
    "investors": "Menlo Ventures",
@@ -12857,7 +13275,7 @@
    "date": "2024-12",
    "stage": "Seed",
    "amountUsd": 2500000,
-   "description": "Managed cybersecurity and breach prevention services",
+   "description": "Phishing protection for enterprise collaboration tools",
    "region": "Middle East",
    "country": "Israel",
    "investors": "",
@@ -13160,7 +13578,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 6,
    "careersUrl": "https://jobs.ashbyhq.com/human"
   },
   {
@@ -13193,7 +13611,7 @@
    "date": "2024-10",
    "stage": "Series A",
    "amountUsd": 35000000,
-   "description": "Application security testing and vulnerability research",
+   "description": "Enterprise data loss prevention software",
    "region": "Middle East",
    "country": "Israel",
    "investors": "",
@@ -13204,7 +13622,7 @@
     }
    ],
    "amount": "$35M",
-   "rounds": 2,
+   "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
@@ -13457,7 +13875,7 @@
    "date": "2024-10",
    "stage": "Seed",
    "amountUsd": 1400000,
-   "description": "Secure software design consulting platform",
+   "description": "Application security posture management and developer analytics",
    "region": "North America",
    "country": "United States",
    "investors": "",
@@ -13520,7 +13938,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 15,
+   "openings": 14,
    "careersUrl": "https://jobs.lever.co/picus"
   },
   {
@@ -13889,7 +14307,7 @@
    "date": "2024-09",
    "stage": "Seed",
    "amountUsd": 5000000,
-   "description": "Cloud security for enterprise identity systems",
+   "description": "External attack surface testing and prioritization",
    "region": "Middle East",
    "country": "Israel",
    "investors": "Q Fund VC",
@@ -13937,7 +14355,7 @@
    "date": "2024-09",
    "stage": "",
    "amountUsd": 920000,
-   "description": "Secure software infrastructure for autonomous systems",
+   "description": "Post-quantum VPN and encrypted network tunneling",
    "region": "North America",
    "country": "United States",
    "investors": "HEST Investments",
@@ -13959,7 +14377,7 @@
    "name": "Abnormal Security",
    "category": "Network, Access and Endpoint Defense",
    "date": "2024-08",
-   "stage": "Series D+",
+   "stage": "Series D",
    "amountUsd": 250000000,
    "description": "AI-powered email security platform",
    "region": "North America",
@@ -14079,7 +14497,7 @@
    "name": "Cribl",
    "category": "Security Operations and Threat Intelligence",
    "date": "2024-08",
-   "stage": "Series D+",
+   "stage": "Series E",
    "amountUsd": null,
    "description": "Telemetry data management and security platform",
    "region": "North America",
@@ -14225,7 +14643,7 @@
    "date": "2024-07",
    "stage": "Series A",
    "amountUsd": 10000000,
-   "description": "Enterprise AI security and governance platform",
+   "description": "Employee cyber risk monitoring and mitigation",
    "region": "Europe",
    "country": "United Kingdom",
    "investors": "Mercia Ventures, Smedvig Ventures",
@@ -14393,7 +14811,7 @@
    "date": "2024-07",
    "stage": "",
    "amountUsd": 3100000,
-   "description": "Cybersecurity platform for software supply chains",
+   "description": "Persistent file encryption and secure collaboration",
    "region": "North America",
    "country": "United States",
    "investors": "",
@@ -14465,7 +14883,7 @@
    "date": "2024-07",
    "stage": "Seed",
    "amountUsd": 2000000,
-   "description": "Cloud security visibility and remediation software",
+   "description": "Network traffic fingerprinting and security visibility tools",
    "region": "North America",
    "country": "United States",
    "investors": "",
@@ -14504,7 +14922,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 48,
+   "openings": 45,
    "careersUrl": "https://job-boards.greenhouse.io/huntress"
   },
   {
@@ -14868,30 +15286,6 @@
    "careersUrl": ""
   },
   {
-   "name": "SOCRadar",
-   "category": "Security Operations and Threat Intelligence",
-   "date": "2024-05",
-   "stage": "Series B",
-   "amountUsd": 25000000,
-   "description": "External threat intelligence and attack monitoring",
-   "region": "North America",
-   "country": "United States",
-   "investors": "PeakSpan Capital",
-   "sources": [
-    {
-     "name": "New Market Pitch",
-     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
-    }
-   ],
-   "amount": "$25M",
-   "rounds": 1,
-   "firstSeen": "2026-12-13",
-   "signals": [],
-   "hiring": false,
-   "openings": 0,
-   "careersUrl": ""
-  },
-  {
    "name": "Bolster",
    "category": "Network, Access and Endpoint Defense",
    "date": "2024-05",
@@ -15017,7 +15411,7 @@
    "date": "2024-05",
    "stage": "Seed",
    "amountUsd": 5500000,
-   "description": "Secure processor chips for edge systems",
+   "description": "Hardware accelerators for fully homomorphic encryption",
    "region": "North America",
    "country": "United States",
    "investors": "Fusion Fund",
@@ -15176,7 +15570,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 13,
+   "openings": 16,
    "careersUrl": "https://job-boards.greenhouse.io/corelight"
   },
   {
@@ -15396,10 +15790,34 @@
    "careersUrl": ""
   },
   {
+   "name": "LeakSignal",
+   "category": "Data Security and Cyber Recovery",
+   "date": "2024-03",
+   "stage": "Seed",
+   "amountUsd": 1600000,
+   "description": "Sensitive data leak detection software",
+   "region": "North America",
+   "country": "United States",
+   "investors": "Shasta Ventures",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$1.6M",
+   "rounds": 1,
+   "firstSeen": "2026-12-25",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
    "name": "Coro",
    "category": "Network, Access and Endpoint Defense",
    "date": "2024-03",
-   "stage": "Series D+",
+   "stage": "Series D",
    "amountUsd": 100000000,
    "description": "Cybersecurity protection platform for small businesses",
    "region": "North America",
@@ -15700,6 +16118,30 @@
     }
    ],
    "amount": "$18M",
+   "rounds": 1,
+   "firstSeen": "2026-12-13",
+   "signals": [],
+   "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Clarity",
+   "category": "Identity and Data Security",
+   "date": "2024-02",
+   "stage": "Seed",
+   "amountUsd": 16000000,
+   "description": "Deepfake detection and synthetic media verification",
+   "region": "Middle East",
+   "country": "Israel",
+   "investors": "Walden Catalyst Ventures, Bessemer Venture Partners",
+   "sources": [
+    {
+     "name": "New Market Pitch",
+     "url": "https://newmarketpitch.com/blogs/news/cybersecurity-list-deals"
+    }
+   ],
+   "amount": "$16M",
    "rounds": 1,
    "firstSeen": "2026-12-13",
    "signals": [],
@@ -16023,7 +16465,7 @@
    "name": "Silverfort",
    "category": "Identity and Data Security",
    "date": "2024-01",
-   "stage": "Series D+",
+   "stage": "Series D",
    "amountUsd": 116000000,
    "description": "Unified enterprise identity security",
    "region": "Middle East",
@@ -16047,7 +16489,7 @@
    "name": "Aqua Security",
    "category": "Cloud and Infrastructure Security",
    "date": "2024-01",
-   "stage": "Series D+",
+   "stage": "Series E extension",
    "amountUsd": 60000000,
    "description": "Cloud-native workload security platform",
    "region": "North America",
@@ -16304,37 +16746,6 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 0,
-   "careersUrl": ""
-  },
-  {
-   "name": "Sablefell",
-   "stage": "Pre-Seed",
-   "amountUsd": null,
-   "date": "",
-   "country": "United Kingdom",
-   "founder": "Daniel Pointon",
-   "founderTitle": "Co-founder",
-   "website": "https://sablefell.com/",
-   "linkedin": "",
-   "signals": [
-    "AI-Native",
-    "Enterprise"
-   ],
-   "hiring": false,
-   "sources": [
-    {
-     "name": "Funded Startups Daily",
-     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
-    },
-    {
-     "name": "Announcement",
-     "url": "https://www.eu-startups.com/2026/12/breaking-europes-dependence-on-us-cyber-technology-sablefell-secures-e6-5-million-for-sovereign-ai-defences/"
-    }
-   ],
-   "amount": "Undisclosed",
-   "rounds": 1,
-   "firstSeen": "2026-12-21",
    "openings": 0,
    "careersUrl": ""
   },
@@ -16888,6 +17299,37 @@
     {
      "name": "Announcement",
      "url": "https://www.eu-startups.com/2026/07/leeds-based-xentra-secures-e3-18-million-to-scale-cybersecurity-services-for-smes/"
+    }
+   ],
+   "amount": "Undisclosed",
+   "rounds": 1,
+   "firstSeen": "2026-12-13",
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Prelude",
+   "stage": "Series A",
+   "amountUsd": null,
+   "date": "",
+   "country": "France",
+   "founder": "Matias Berny",
+   "founderTitle": "Co-founder & CEO",
+   "website": "https://prelude.so",
+   "linkedin": "https://www.linkedin.com/in/matiasberny/",
+   "signals": [
+    "Dev Tools",
+    "API-First"
+   ],
+   "hiring": false,
+   "sources": [
+    {
+     "name": "Funded Startups Daily",
+     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
+    },
+    {
+     "name": "Announcement",
+     "url": "https://www.eu-startups.com/2026/05/paris-based-prelude-raises-e17-2-million-series-a-to-scale-its-onboarding-and-trust-infrastructure-platform/"
     }
    ],
    "amount": "Undisclosed",
