@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T19:21:21Z",
+ "updatedAt": "2026-12-29T20:48:36Z",
  "refreshEveryDays": 4,
  "sources": [
   {
@@ -12,10 +12,10 @@
    "name": "Funded Startups Daily",
    "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/",
    "ok": true,
-   "count": 110
+   "count": 112
   }
  ],
- "count": 665,
+ "count": 667,
  "startups": [
   {
    "name": "Formal",
@@ -151,7 +151,7 @@
    "firstSeen": "2026-12-25",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 11,
    "careersUrl": "https://jobs.ashbyhq.com/slide"
   },
   {
@@ -660,7 +660,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 22,
+   "openings": 21,
    "careersUrl": "https://job-boards.greenhouse.io/doppel"
   },
   {
@@ -1422,7 +1422,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 34,
+   "openings": 33,
    "careersUrl": "https://job-boards.greenhouse.io/daylightsecurity"
   },
   {
@@ -2034,7 +2034,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 38,
+   "openings": 33,
    "careersUrl": "https://jobs.ashbyhq.com/armadin"
   },
   {
@@ -3816,7 +3816,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 179,
+   "openings": 174,
    "careersUrl": "https://jobs.ashbyhq.com/horizon3ai"
   },
   {
@@ -3888,7 +3888,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 20,
+   "openings": 22,
    "careersUrl": "https://job-boards.greenhouse.io/obsidiansecurity"
   },
   {
@@ -4725,7 +4725,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 38,
+   "openings": 39,
    "careersUrl": "https://jobs.ashbyhq.com/twenty"
   },
   {
@@ -7241,7 +7241,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 26,
+   "openings": 24,
    "careersUrl": "https://jobs.ashbyhq.com/zafran-security"
   },
   {
@@ -7649,7 +7649,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 39,
+   "openings": 41,
    "careersUrl": "https://job-boards.greenhouse.io/torq"
   },
   {
@@ -7697,7 +7697,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 16,
+   "openings": 17,
    "careersUrl": "https://jobs.ashbyhq.com/outtake"
   },
   {
@@ -7941,7 +7941,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 15,
+   "openings": 18,
    "careersUrl": "https://jobs.ashbyhq.com/netbird"
   },
   {
@@ -8013,7 +8013,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 1,
+   "openings": 3,
    "careersUrl": "https://jobs.ashbyhq.com/cybernut"
   },
   {
@@ -8157,7 +8157,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 364,
+   "openings": 366,
    "careersUrl": "https://job-boards.greenhouse.io/verkada"
   },
   {
@@ -8988,7 +8988,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 8,
+   "openings": 9,
    "careersUrl": "https://job-boards.greenhouse.io/sweetsecurity"
   },
   {
@@ -9060,7 +9060,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 4,
+   "openings": 3,
    "careersUrl": "https://job-boards.greenhouse.io/specterops"
   },
   {
@@ -9132,7 +9132,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 8,
+   "openings": 6,
    "careersUrl": "https://jobs.ashbyhq.com/teleskope"
   },
   {
@@ -9612,7 +9612,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 16,
+   "openings": 18,
    "careersUrl": "https://jobs.ashbyhq.com/filigran"
   },
   {
@@ -9636,7 +9636,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 10,
+   "openings": 8,
    "careersUrl": "https://jobs.ashbyhq.com/oneleet"
   },
   {
@@ -10131,7 +10131,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 107,
+   "openings": 101,
    "careersUrl": "https://job-boards.greenhouse.io/catonetworks"
   },
   {
@@ -10698,7 +10698,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 18,
+   "openings": 19,
    "careersUrl": "https://job-boards.greenhouse.io/axonius"
   },
   {
@@ -10794,7 +10794,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 10,
+   "openings": 11,
    "careersUrl": "https://job-boards.greenhouse.io/dropzoneai"
   },
   {
@@ -11586,7 +11586,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 84,
+   "openings": 87,
    "careersUrl": "https://job-boards.greenhouse.io/chainguard"
   },
   {
@@ -11610,7 +11610,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 102,
+   "openings": 103,
    "careersUrl": "https://job-boards.greenhouse.io/tailscale"
   },
   {
@@ -11658,7 +11658,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 27,
+   "openings": 25,
    "careersUrl": "https://jobs.ashbyhq.com/cyberhaven"
   },
   {
@@ -11898,7 +11898,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 5,
+   "openings": 6,
    "careersUrl": "https://job-boards.greenhouse.io/manifest"
   },
   {
@@ -12234,7 +12234,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 33,
+   "openings": 31,
    "careersUrl": "https://job-boards.greenhouse.io/coalition"
   },
   {
@@ -12474,7 +12474,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 30,
+   "openings": 28,
    "careersUrl": "https://job-boards.greenhouse.io/tines"
   },
   {
@@ -12930,7 +12930,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 4,
+   "openings": 3,
    "careersUrl": "https://job-boards.greenhouse.io/tokensecurity"
   },
   {
@@ -13338,7 +13338,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 9,
+   "openings": 8,
    "careersUrl": "https://job-boards.greenhouse.io/halcyon"
   },
   {
@@ -13578,7 +13578,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 6,
+   "openings": 8,
    "careersUrl": "https://jobs.ashbyhq.com/human"
   },
   {
@@ -13938,7 +13938,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 14,
+   "openings": 13,
    "careersUrl": "https://jobs.lever.co/picus"
   },
   {
@@ -14922,7 +14922,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 45,
+   "openings": 43,
    "careersUrl": "https://job-boards.greenhouse.io/huntress"
   },
   {
@@ -15306,7 +15306,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 2,
+   "openings": 3,
    "careersUrl": "https://jobs.lever.co/bolster"
   },
   {
@@ -15882,7 +15882,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 14,
+   "openings": 13,
    "careersUrl": "https://job-boards.greenhouse.io/bigid"
   },
   {
@@ -16746,6 +16746,69 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "enQase",
+   "stage": "Seed",
+   "amountUsd": 3000000,
+   "date": "",
+   "country": "United States",
+   "founder": "Rajesh Patil",
+   "founderTitle": "CEO",
+   "website": "https://enqase.com",
+   "linkedin": "https://www.linkedin.com/in/rajeshpatil/",
+   "signals": [
+    "Enterprise",
+    "B2B"
+   ],
+   "hiring": false,
+   "sources": [
+    {
+     "name": "Funded Startups Daily",
+     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
+    },
+    {
+     "name": "Announcement",
+     "url": "https://menafn.com/1112171549/Enqase-Completes-3-Million-Seed-Funding-To-Accelerate-Enterprise-Quantum-Safe-Security"
+    }
+   ],
+   "amount": "$3M",
+   "rounds": 1,
+   "firstSeen": "2026-12-29",
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "Trivore",
+   "stage": "Stage undisclosed",
+   "amountUsd": null,
+   "date": "",
+   "country": "Finland",
+   "founder": "Mika Aromaa",
+   "founderTitle": "CEO",
+   "website": "https://www.trivore.com",
+   "linkedin": "https://www.linkedin.com/in/mikaaromaa/",
+   "signals": [
+    "New Market",
+    "B2B",
+    "Enterprise"
+   ],
+   "hiring": false,
+   "sources": [
+    {
+     "name": "Funded Startups Daily",
+     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
+    },
+    {
+     "name": "Announcement",
+     "url": "https://arcticstartup.com/trivore-raises-e9m/"
+    }
+   ],
+   "amount": "Undisclosed",
+   "rounds": 1,
+   "firstSeen": "2026-12-29",
    "openings": 0,
    "careersUrl": ""
   },
