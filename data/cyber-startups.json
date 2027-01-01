@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T20:48:36Z",
+ "updatedAt": "2027-01-01T20:53:11Z",
  "refreshEveryDays": 4,
  "sources": [
   {
@@ -12,10 +12,10 @@
    "name": "Funded Startups Daily",
    "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/",
    "ok": true,
-   "count": 112
+   "count": 113
   }
  ],
- "count": 667,
+ "count": 668,
  "startups": [
   {
    "name": "Formal",
@@ -660,7 +660,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 21,
+   "openings": 22,
    "careersUrl": "https://job-boards.greenhouse.io/doppel"
   },
   {
@@ -1422,7 +1422,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 33,
+   "openings": 30,
    "careersUrl": "https://job-boards.greenhouse.io/daylightsecurity"
   },
   {
@@ -2034,7 +2034,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 33,
+   "openings": 34,
    "careersUrl": "https://jobs.ashbyhq.com/armadin"
   },
   {
@@ -3816,7 +3816,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 174,
+   "openings": 168,
    "careersUrl": "https://jobs.ashbyhq.com/horizon3ai"
   },
   {
@@ -3888,7 +3888,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 22,
+   "openings": 26,
    "careersUrl": "https://job-boards.greenhouse.io/obsidiansecurity"
   },
   {
@@ -4725,7 +4725,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 39,
+   "openings": 38,
    "careersUrl": "https://jobs.ashbyhq.com/twenty"
   },
   {
@@ -6356,7 +6356,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 45,
+   "openings": 43,
    "careersUrl": "https://jobs.ashbyhq.com/tenex"
   },
   {
@@ -7289,7 +7289,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 55,
+   "openings": 58,
    "careersUrl": "https://jobs.ashbyhq.com/cogent-security"
   },
   {
@@ -7457,7 +7457,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 8,
+   "openings": 7,
    "careersUrl": "https://job-boards.greenhouse.io/vulncheck"
   },
   {
@@ -7649,7 +7649,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 41,
+   "openings": 42,
    "careersUrl": "https://job-boards.greenhouse.io/torq"
   },
   {
@@ -9612,7 +9612,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 18,
+   "openings": 19,
    "careersUrl": "https://jobs.ashbyhq.com/filigran"
   },
   {
@@ -10131,7 +10131,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 101,
+   "openings": 98,
    "careersUrl": "https://job-boards.greenhouse.io/catonetworks"
   },
   {
@@ -11658,7 +11658,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 25,
+   "openings": 24,
    "careersUrl": "https://jobs.ashbyhq.com/cyberhaven"
   },
   {
@@ -13578,7 +13578,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 8,
+   "openings": 7,
    "careersUrl": "https://jobs.ashbyhq.com/human"
   },
   {
@@ -13938,7 +13938,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 13,
+   "openings": 12,
    "careersUrl": "https://jobs.lever.co/picus"
   },
   {
@@ -14514,7 +14514,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 65,
+   "openings": 64,
    "careersUrl": "https://jobs.ashbyhq.com/cribl"
   },
   {
@@ -14922,7 +14922,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 43,
+   "openings": 41,
    "careersUrl": "https://job-boards.greenhouse.io/huntress"
   },
   {
@@ -15858,7 +15858,7 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
-   "openings": 25,
+   "openings": 26,
    "careersUrl": "https://job-boards.greenhouse.io/nozominetworks"
   },
   {
@@ -16746,6 +16746,37 @@
    "firstSeen": "2026-12-13",
    "signals": [],
    "hiring": false,
+   "openings": 0,
+   "careersUrl": ""
+  },
+  {
+   "name": "NoxBastion",
+   "stage": "Seed",
+   "amountUsd": 3500000,
+   "date": "",
+   "country": "Canada",
+   "founder": "",
+   "founderTitle": "",
+   "website": "https://noxbastion.com",
+   "linkedin": "",
+   "signals": [
+    "AI-Native",
+    "B2B"
+   ],
+   "hiring": false,
+   "sources": [
+    {
+     "name": "Funded Startups Daily",
+     "url": "https://www.fundedstartupsdaily.com/raises/cybersecurity/"
+    },
+    {
+     "name": "Announcement",
+     "url": "https://www.issuewire.com/noxbastion-raises-us35-million-in-seed-funding-from-frontier-lab-1885825467983904"
+    }
+   ],
+   "amount": "$3.5M",
+   "rounds": 1,
+   "firstSeen": "2027-01-01",
    "openings": 0,
    "careersUrl": ""
   },
